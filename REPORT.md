@@ -29,7 +29,7 @@ _Through the close on **2026-11-27**. Every account started with $100,000 of fak
 ## Holdings and next orders
 
 - **FinBERT reads the news (free AI)**: BA (109.03 sh), DIS (157.02 sh), LLY (13.54 sh), V (46.81 sh), WMT (152.59 sh); cash $0
-  - next open: BA 20%, DIS 20%, LLY 20%, V 20%, WMT 20%
+  - next open: BA 20%, COST 20%, DIS 20%, LLY 20%, WMT 20%
 - **Hybrid (news + momentum)**: COST (18.52 sh), DIS (163.72 sh), LLY (13.26 sh), V (45.78 sh), WMT (157.18 sh); cash $0
   - next open: COST 20%, DIS 20%, LLY 20%, V 20%, WMT 20%
 - **News (word-list sentiment)**: DIS (172.58 sh), WMT (168.69 sh); cash $61,483
@@ -43,29 +43,29 @@ _Through the close on **2026-11-27**. Every account started with $100,000 of fak
 
 ## Strongest news signals
 
-- **MSFT** (Microsoft) news score -0.12
-  - Microsoft Shares Hold Near $496 Pivot as Technical Pullback Persists _(www.tokenpost.com; words -0.24)_
-  - Microsoft (MSFT) Stock Price Prediction: AI-strength narrative meets a technically fragile pullback _(Blockchain News; words -0.24)_
-  - Q3 Automation Software Stocks Analysis: Microsoft vs Competitors _(RS Web Solutions; words +0.00)_
-- **META** (Meta) news score +0.11
-  - Meta Platforms (META) Stock Price Prediction: Shares Hold Above Key Support as Analysts Split Over AI Spend _(Blockchain News; words +0.00)_
-  - Meta Stock Price Jumps 3.13% to $628.96 on Two-Day Rally _(JournalArta; words +0.76)_
-  - Meta Platforms: Looking Beyond Capex, At Efficiency Gains For 2027 (Upgrade) _(Seeking Alpha; words +0.80)_
-- **GOOGL** (Alphabet) news score -0.09
-  - Elon Musk Says GOOGL Has ‘Expressed Interest’ In Renting More Compute From SPCX _(unknown; words +0.00)_
-  - Form 4 Alphabet Inc Class A For: 27 November By Investing.com _(Investing.com India; words +0.00)_
-  - Class action lawsuit filed against Alphabet ove... _(Pluang; words -0.85)_
-- **LLY** (Eli Lilly) news score +0.09
-  - Eli Lilly and Company Stock: Is LLY Outperforming the Healthcare Sector? _(Barchart.com; words +0.00)_
-  - Biotech Dealmaker: Sanofi’s $41B Insmed Buyout Anchors Holiday Week As Lilly Continues Buying Spree _(unknown; words +0.00)_
-  - Moody's Hands Eli Lilly a Two-Notch Credit Boost as Buyouts and Label Changes Reshape the Story _(ad-hoc-news.de; words +0.29)_
-- **UNH** (UnitedHealth) news score +0.08
-  - Brianne Gardner’s Top Picks: Amazon.com, BlackRock & UnitedHealth _(BNN Bloomberg; words +0.00)_
-  - Can UnitedHealth Group (NYSE:UNH) Overcome Its Operational Challenges? _(Kalkine Media; words +0.00)_
-  - Is UnitedHealth Group Stock Underperforming the S&P 500? _(unknown; words +0.00)_
-- **AMZN** (Amazon) news score +0.07
-  - Amazon takes its car store abroad for the first time in 2027 _(unknown; words +0.00)_
-  - Amazon Stocks Climb 2.96% as Thanksgiving Online Spending Hits $7.1 Billion _(GuruFocus; words +0.34)_
-  - Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip _(unknown; words +0.00)_
+- **DIS** (Disney) news score +0.21
+  - Disney Flops at Holiday Box Office. Movie Studios Are Still Eyeing a Record Year. _(unknown; words +0.38)_
+  - DIS vs FUN stock comparison - side by side _(Quantisnow; words +0.00)_
+  - Disney's fiscal 2026 revenue and profits rise; dividend up 33%, $9B buybacks boost shareholder value. _(Pluang; words +0.57)_
+- **LLY** (Eli Lilly) news score +0.15
+  - One Eli Lilly Drug Is “Outselling the Top AI Lab on the Planet.” And It Actually Makes Money _(TIKR.com; words +0.00)_
+  - Biotech Loses Ground In November’s Market Slide — These 5 Stocks Bucked The Selloff As Lilly, AbbVie And Amgen Fell _(Stocktwits; words -0.87)_
+  - Eli Lilly's oncology pipeline growth boosts fut... _(Pluang; words +0.50)_
+- **WMT** (Walmart) news score +0.12
+  - Walmart price-to-earnings ratio rises to 50 while shares climb, Dave Collum notes _(Traders Union; words +0.60)_
+  - What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board? _(unknown; words +0.34)_
+  - Amazon bets on AI growth while Walmart focuses on retail stability and dividends. _(Pluang; words +0.24)_
+- **INTC** (Intel) news score +0.11
+  - Intel Stock $57.40: Down 12.7% in November Into Month-End _(FinanceFeeds; words +0.00)_
+  - Intel (INTC) Stock Trades Below Fair Value After Its 46% Rise _(Simply Wall St; words +0.34)_
+  - Aspex Management HK Ltd Makes New $109.51 Million Investment in Intel Corporation $INTC _(MarketBeat; words +0.00)_
+- **BA** (Boeing) news score +0.11
+  - Boeing (BA) Is Poised To Win Most Of A Major Long Range Jet Order _(unknown; words +0.29)_
+  - 760,000 Shares of The Boeing Company $BA Purchased by Appaloosa LP _(MarketBeat; words +0.00)_
+  - Boeing (BA) Could Be 5% Above Fair Value After Fresh Contract Wins _(Simply Wall St; words +0.38)_
+- **TSLA** (Tesla) news score +0.11
+  - Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close. _(unknown; words +0.69)_
+  - SpaceX, Tesla Evaluate All-Stock Merger Valued at $3.4 Trillion _(www.tokenpost.com; words +0.00)_
+  - If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares _(unknown; words +0.00)_
 
 See `docs/index.html` for the chart and full tables.

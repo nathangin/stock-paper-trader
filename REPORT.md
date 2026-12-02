@@ -1,15 +1,15 @@
 # Paper trading report
 
-_Through the close on **2026-11-30**. Every account started with $100,000 of fake money. This file is rewritten by every run._
+_Through the close on **2026-12-01**. Every account started with $100,000 of fake money. This file is rewritten by every run._
 
 | Strategy | Equity | Return | vs SPY | vs equal weight | Max drawdown | Trades | Hit rate | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| FinBERT reads the news (free AI) | $97,426 | -2.57% | +2.89% | +2.41% | -8.23% | 48 | 51.6% ± 4.3 (523) | Too early to tell (33/60 days) |
-| Hybrid (news + momentum) | $99,603 | -0.40% | +5.07% | +4.59% | -4.65% | 26 | 49.6% ± 4.2 (554) | Too early to tell (33/60 days) |
-| News (word-list sentiment) | $105,610 | +5.61% | +11.08% | +10.60% | -5.49% | 30 | 50.0% ± 5.1 (366) | Too early to tell (33/60 days) |
-| Momentum (prices only) | $98,822 | -1.18% | +4.29% | +3.81% | -4.65% | 23 | 48.3% ± 4.0 (611) | Too early to tell (33/60 days) |
-| Equal weight, whole list | $95,013 | -4.99% | +0.48% | – | -10.94% | 26 | – |  |
-| Buy & hold SPY | $94,533 | -5.47% | – | – | -11.03% | 1 | – |  |
+| FinBERT reads the news (free AI) | $97,388 | -2.61% | +2.06% | +1.44% | -8.23% | 48 | 52.1% ± 4.2 (536) | Too early to tell (34/60 days) |
+| Hybrid (news + momentum) | $99,120 | -0.88% | +3.80% | +3.18% | -4.65% | 26 | 49.5% ± 4.1 (572) | Too early to tell (34/60 days) |
+| News (word-list sentiment) | $106,152 | +6.15% | +10.83% | +10.21% | -5.49% | 31 | 50.7% ± 5.1 (373) | Too early to tell (34/60 days) |
+| Momentum (prices only) | $98,360 | -1.64% | +3.04% | +2.42% | -4.65% | 24 | 47.9% ± 3.9 (631) | Too early to tell (34/60 days) |
+| Equal weight, whole list | $95,943 | -4.06% | +0.62% | – | -10.94% | 26 | – |  |
+| Buy & hold SPY | $95,323 | -4.68% | – | – | -11.03% | 1 | – |  |
 
 **Hit rate** is the share of up/down calls that were right, ± its 95% margin of error, with the number of graded calls in brackets. The **baseline** is the hit rate of always guessing the more common direction, never below 50%. No verdict is given before 60 graded trading days: calls on the same day move together, so a few weeks of good calls can be one lucky market move.
 
@@ -19,27 +19,21 @@ _Through the close on **2026-11-30**. Every account started with $100,000 of fak
 
 | Strategy | Graded calls | Hit rate | Baseline | Avg. edge per call | Rank IC (days) |
 |---|---:|---:|---:|---:|---:|
-| FinBERT reads the news (free AI) | 523 | 51.6% | 51.6% | +2.6 bp | +0.039 (33) |
-| Hybrid (news + momentum) | 554 | 49.6% | 51.3% | +3.6 bp | +0.023 (33) |
-| News (word-list sentiment) | 366 | 50.0% | 51.4% | -1.4 bp | +0.022 (33) |
-| Momentum (prices only) | 611 | 48.3% | 50.1% | -6.5 bp | +0.019 (33) |
+| FinBERT reads the news (free AI) | 536 | 52.1% | 51.3% | +5.9 bp | +0.046 (34) |
+| Hybrid (news + momentum) | 572 | 49.5% | 51.0% | +2.7 bp | +0.020 (34) |
+| News (word-list sentiment) | 373 | 50.7% | 50.7% | +2.4 bp | +0.030 (34) |
+| Momentum (prices only) | 631 | 47.9% | 50.2% | -9.3 bp | +0.016 (34) |
 
 *Baseline*: the hit rate of always calling whichever direction those stocks moved more often (in hindsight, so it is a tough bar). *Edge*: average next-day return in the called direction, in basis points. *Rank IC*: daily rank correlation between scores and next-day returns across all stocks, averaged; above about 0.03 sustained is useful.
 
 ## Holdings and next orders
 
 - **FinBERT reads the news (free AI)**: BA (109.03 sh), COST (17.84 sh), DIS (157.02 sh), LLY (13.54 sh), WMT (152.59 sh); cash $605
-  - next open: BA 20%, COST 20%, DIS 20%, LLY 20%, WMT 20%
 - **Hybrid (news + momentum)**: COST (18.52 sh), DIS (163.72 sh), LLY (13.26 sh), V (45.78 sh), WMT (157.18 sh); cash $0
-  - next open: COST 20%, DIS 20%, LLY 20%, V 20%, WMT 20%
-- **News (word-list sentiment)**: DIS (172.58 sh), WMT (168.69 sh); cash $61,483
-  - next open: AVGO 20%, DIS 20%, WMT 20%
-- **Momentum (prices only)**: AAPL (52.40 sh), COST (18.95 sh), DIS (170.08 sh), LLY (13.07 sh), WMT (147.22 sh); cash $569
-  - next open: AAPL 20%, COST 20%, DIS 20%, LLY 20%, WMT 20%
+- **News (word-list sentiment)**: AVGO (63.39 sh), DIS (172.58 sh), WMT (168.69 sh); cash $40,394
+- **Momentum (prices only)**: AAPL (52.40 sh), COST (18.95 sh), DIS (153.84 sh), LLY (13.07 sh), WMT (147.22 sh); cash $2,647
 - **Equal weight, whole list**: AAPL (14.50 sh), AMD (8.48 sh), AMZN (19.37 sh), AVGO (14.19 sh), BA (26.93 sh), COST (5.19 sh), DIS (46.06 sh), GOOGL (14.05 sh), INTC (54.41 sh), JPM (15.27 sh), LLY (4.24 sh), META (6.57 sh), MSFT (9.17 sh), NFLX (70.47 sh), NVDA (22.15 sh), TSLA (13.46 sh), UNH (13.07 sh), V (12.62 sh), WMT (43.96 sh), XOM (28.55 sh); cash $0
-  - next open: AAPL 5%, AMD 5%, AMZN 5%, AVGO 5%, BA 5%, COST 5%, DIS 5%, GOOGL 5%, INTC 5%, JPM 5%, LLY 5%, META 5%, MSFT 5%, NFLX 5%, NVDA 5%, TSLA 5%, UNH 5%, V 5%, WMT 5%, XOM 5%
 - **Buy & hold SPY**: SPY (128.98 sh); cash $0
-  - next open: SPY 100%
 
 ## Strongest news signals
 

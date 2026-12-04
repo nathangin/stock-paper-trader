@@ -9,7 +9,7 @@ Each cell is the average daily **rank IC** between the news score and the next d
 | Scorer | IC close→close | IC tradable |
 |---|---:|---:|
 | lexicon | +0.0224 (+0.6) | +0.0089 (+0.2) |
-| finbert | +0.0135 (+0.4) | -0.0139 (-0.4) |
+| finbert | +0.0136 (+0.4) | -0.0139 (-0.4) |
 
 ## Settings: half-life and opinion weight (tradable IC)
 
@@ -45,9 +45,9 @@ Each cell is the average daily **rank IC** between the news score and the next d
 
 | Portfolio | Return | Sharpe | Max drawdown | Turnover/yr |
 |---|---:|---:|---:|---:|
-| News strategy, lexicon | -0.91% | -0.08 | -7.3% | 26.0x |
-| News strategy, finbert | -1.21% | -0.11 | -11.7% | 39.9x |
-| Equal weight universe (buy & hold) | -1.13% | -0.07 | -11.1% | 1.3x |
-| SPY buy & hold | -2.10% | -0.23 | -11.5% | 1.3x |
+| News strategy, lexicon | -1.07% | -0.11 | -7.3% | 26.0x |
+| News strategy, finbert | -1.94% | -0.22 | -11.7% | 39.9x |
+| Equal weight universe (buy & hold) | -1.63% | -0.14 | -11.1% | 1.3x |
+| SPY buy & hold | -2.49% | -0.29 | -11.5% | 1.3x |
 
 About 60 trading days is a small sample: a Sharpe ratio over a few months is mostly noise. Use the IC t-statistics to judge the signal, and the live accounts to judge the bot.

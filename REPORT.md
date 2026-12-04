@@ -1,15 +1,15 @@
 # Paper trading report
 
-_Through the close on **2026-12-02**. Every account started with $100,000 of fake money. This file is rewritten by every run._
+_Through the close on **2026-12-03**. Every account started with $100,000 of fake money. This file is rewritten by every run._
 
 | Strategy | Equity | Return | vs SPY | vs equal weight | Max drawdown | Trades | Hit rate | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| FinBERT reads the news (free AI) | $97,956 | -2.04% | +2.66% | +2.05% | -8.23% | 48 | 52.1% ± 4.2 (536) | Too early to tell (34/60 days) |
-| Hybrid (news + momentum) | $100,132 | +0.13% | +4.83% | +4.22% | -4.65% | 26 | 49.5% ± 4.1 (572) | Too early to tell (34/60 days) |
-| News (word-list sentiment) | $106,001 | +6.00% | +10.70% | +10.09% | -5.49% | 31 | 50.7% ± 5.1 (373) | Too early to tell (34/60 days) |
-| Momentum (prices only) | $98,990 | -1.01% | +3.69% | +3.08% | -4.65% | 24 | 47.9% ± 3.9 (631) | Too early to tell (34/60 days) |
-| Equal weight, whole list | $95,910 | -4.09% | +0.61% | – | -10.94% | 26 | – |  |
-| Buy & hold SPY | $95,299 | -4.70% | – | – | -11.03% | 1 | – |  |
+| FinBERT reads the news (free AI) | $97,541 | -2.46% | +2.20% | +1.78% | -8.23% | 48 | 52.0% ± 4.2 (552) | Too early to tell (35/60 days) |
+| Hybrid (news + momentum) | $99,514 | -0.49% | +4.17% | +3.76% | -4.65% | 26 | 49.2% ± 4.0 (589) | Too early to tell (35/60 days) |
+| News (word-list sentiment) | $105,894 | +5.89% | +10.55% | +10.14% | -5.49% | 31 | 50.9% ± 5.0 (385) | Too early to tell (35/60 days) |
+| Momentum (prices only) | $98,310 | -1.69% | +2.97% | +2.55% | -4.65% | 24 | 47.5% ± 3.8 (650) | Too early to tell (35/60 days) |
+| Equal weight, whole list | $95,758 | -4.24% | +0.42% | – | -10.94% | 26 | – |  |
+| Buy & hold SPY | $95,340 | -4.66% | – | – | -11.03% | 1 | – |  |
 
 **Hit rate** is the share of up/down calls that were right, ± its 95% margin of error, with the number of graded calls in brackets. The **baseline** is the hit rate of always guessing the more common direction, never below 50%. No verdict is given before 60 graded trading days: calls on the same day move together, so a few weeks of good calls can be one lucky market move.
 
@@ -19,17 +19,17 @@ _Through the close on **2026-12-02**. Every account started with $100,000 of fak
 
 | Strategy | Graded calls | Hit rate | Baseline | Avg. edge per call | Rank IC (days) |
 |---|---:|---:|---:|---:|---:|
-| FinBERT reads the news (free AI) | 536 | 52.1% | 51.3% | +5.9 bp | +0.046 (34) |
-| Hybrid (news + momentum) | 572 | 49.5% | 51.0% | +2.7 bp | +0.020 (34) |
-| News (word-list sentiment) | 373 | 50.7% | 50.7% | +2.4 bp | +0.030 (34) |
-| Momentum (prices only) | 631 | 47.9% | 50.2% | -9.3 bp | +0.016 (34) |
+| FinBERT reads the news (free AI) | 552 | 52.0% | 51.4% | +5.7 bp | +0.046 (35) |
+| Hybrid (news + momentum) | 589 | 49.2% | 51.4% | +1.2 bp | +0.016 (35) |
+| News (word-list sentiment) | 385 | 50.9% | 50.6% | +2.5 bp | +0.029 (35) |
+| Momentum (prices only) | 650 | 47.5% | 50.2% | -11.4 bp | +0.013 (35) |
 
 *Baseline*: the hit rate of always calling whichever direction those stocks moved more often (in hindsight, so it is a tough bar). *Edge*: average next-day return in the called direction, in basis points. *Rank IC*: daily rank correlation between scores and next-day returns across all stocks, averaged; above about 0.03 sustained is useful.
 
 ## Holdings and next orders
 
 - **FinBERT reads the news (free AI)**: BA (109.03 sh), COST (17.84 sh), DIS (157.02 sh), LLY (13.54 sh), WMT (152.59 sh); cash $605
-  - next open: BA 20%, COST 20%, DIS 20%, LLY 20%, WMT 20%
+  - next open: BA 20%, COST 20%, DIS 20%, LLY 20%, XOM 20%
 - **Hybrid (news + momentum)**: COST (18.52 sh), DIS (163.72 sh), LLY (13.26 sh), V (45.78 sh), WMT (157.18 sh); cash $0
   - next open: COST 20%, DIS 20%, LLY 20%, V 20%, WMT 20%
 - **News (word-list sentiment)**: AVGO (63.39 sh), DIS (172.58 sh), WMT (168.69 sh); cash $40,394
@@ -43,29 +43,29 @@ _Through the close on **2026-12-02**. Every account started with $100,000 of fak
 
 ## Strongest news signals
 
-- **DIS** (Disney) news score +0.15
-  - Disney (DIS) Extends Winning Streak to Seven Sessions as Shares Near 52-Week High _(GuruFocus; words +0.66)_
-  - Walt Disney (DIS) Integrates Hulu And Live TV Into Disney+ _(unknown; words +0.00)_
-  - After exercising 2,400 options at Walt Disney (DIS), Brent Woodford sold 2,400 shares at $131.505 each. _(Stock Titan; words +0.00)_
-- **XOM** (ExxonMobil) news score +0.13
-  - ExxonMobil Unleashes Its Next Wave of Oil Production Growth _(Yahoo Finance; words +0.24)_
-  - Will ExxonMobil's Growth Strategy Boost Cash Flows Through 2030? _(The Globe and Mail; words +0.50)_
-  - Is ExxonMobil's Next Big Thing Already Here? _(unknown; words +0.00)_
-- **AVGO** (Broadcom) news score +0.12
-  - Broadcom Poised for Quarterly Beat Amid Robust AI Demand, Oppenheimer Says _(unknown; words +0.46)_
-  - AVGO vs MCHP stock comparison - side by side _(Quantisnow; words +0.00)_
-  - Broadcom's Custom Chip Ramp Seen Driving Upside to Results and Outlook, Oppenheimer Says _(unknown; words +0.24)_
-- **MSFT** (Microsoft) news score -0.11
-  - Microsoft announces quarterly dividend _(Quantisnow; words +0.00)_
-  - Snowflake Stock Surges After a Revenue Beat. Its Microsoft Deal Just Got Bigger. _(Barron's; words +0.85)_
-  - Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal _(unknown; words +0.64)_
-- **META** (Meta) news score +0.11
-  - Meta Eyes Massive Google TPU Capacity Through Crux AI And Google Cloud: Report _(unknown; words +0.00)_
-  - Meta declares $0.525 per share quarterly cash dividend _(scanx.trade; words +0.00)_
-  - Meta plans to rent capacity from Crux AI in multi-billion dollar deal: report _(Seeking Alpha; words +0.00)_
-- **INTC** (Intel) news score -0.09
-  - Intel (NASDAQ:INTC) Stock Falls 3.3% - Should You Sell? _(MarketBeat; words -0.34)_
-  - INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help _(Barchart.com; words +0.29)_
-  - Intel Shares Drop 3.3% as Regulatory Jitters Hit Chip Sector Despite Tesla Foundry Talks : Finance : JKN _(재경일보; words -0.34)_
+- **COST** (Costco) news score +0.13
+  - The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club _(The Globe and Mail; words +0.00)_
+  - Costco Wholesale Corp Stock Fut (SCOST=F) _(Yahoo! Finance Canada; words +0.00)_
+  - As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25% _(Barchart.com; words +0.00)_
+- **DIS** (Disney) news score +0.10
+  - The Disney family’s Irish castle sold to American buyers for $6.8 million after a year on the market _(unknown; words +0.00)_
+  - Disney Is Up 23% in a Year. Is It Really “an Earnings Compounder”? _(TIKR.com; words +0.00)_
+  - Disney (DIS) Stock Looks Fully Priced On Its 48% Run _(unknown; words +0.00)_
+- **XOM** (ExxonMobil) news score +0.09
+  - ExxonMobil Sets 2027 Capex at $28B to $30B _(Wisevoter; words +0.00)_
+  - ExxonMobil (NYSE:XOM) Stock Price Down 1% - What's Next? _(MarketBeat; words +0.00)_
+  - ExxonMobil (XOM) Targets Data Center Power With Carbon Capture _(unknown; words +0.00)_
+- **AMD** (AMD) news score +0.08
+  - AMD Shares Close Above Short-Term Averages After 7.14% Gain _(www.tokenpost.com; words +0.34)_
+  - AMD Stock Price Prediction: Shares hold above the 20-day average as Wall Street stays anchored to $646.82 _(Blockchain News; words +0.00)_
+  - NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target _(unknown; words -0.72)_
+- **UNH** (UnitedHealth) news score +0.08
+  - UNH, HUM: Raymond James Sees “Compelling Entry Point” in UnitedHealth and Humana After Recent Selloff _(TipRanks; words -0.54)_
+  - Here’s How Much You Would Have Made Owning UnitedHealth Group Stock In The Last 20 Years _(Benzinga; words +0.00)_
+  - UnitedHealth Group (NYSE:UNH) Focuses on Stronger Hospital Partnerships _(Kalkine Media; words +0.00)_
+- **META** (Meta) news score +0.06
+  - Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook _(Investing.com; words +0.00)_
+  - Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning _(unknown; words +0.00)_
+  - Meta Shares Fall 4.4% Despite Scotiabank Upgrade _(Wisevoter; words -0.34)_
 
 See `docs/index.html` for the chart and full tables.

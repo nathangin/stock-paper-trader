@@ -114,3 +114,39 @@ def test_bank_research_on_other_companies_is_not_bank_news(title):
 def test_news_about_the_bank_itself_is_kept(title):
     assert kind("JPM", title) == "news"
     assert kind("NVDA", "Nvidia stock rises after JPMorgan upgrade") == "news"   # still news for the rated stock
+
+
+# Real headlines from Nov 28-Dec 5 2026.
+@pytest.mark.parametrize("ticker,title", [
+    ("GOOGL", "GOOGL CLASS ACTION DEADLINE TONIGHT: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities "
+              "Class Action Lawsuit Deadline on December 1"),
+    ("GOOGL", "Alphabet, Inc. (NASDAQ: GOOG) SHAREHOLDER ALERT: Investors With Losses May Seek to Lead the Class Action "
+              "in Alphabet, Inc. Securities Litigation"),
+    ("GOOGL", "Alphabet Inc. (GOOGL) Shareholders Who Lost Money Have Opportunity to Lead Securities Fraud Lawsuit"),
+    ("BA", "The Boeing Company (NYSE: BA) Investors: Kaplan Fox Files Securities Class Action and Announces Opportunity "
+           "for Investors With Substantial Losses to Lead the Boeing Class Action Lawsuit"),
+])
+def test_law_firm_ads_are_junk(ticker, title):
+    assert kind(ticker, title) == "junk"
+
+
+def test_a_lawsuit_report_is_still_news():
+    assert kind("GOOGL", "Class action lawsuit filed against Alphabet over ad tracking") == "news"
+    assert kind("BA", "Boeing faces securities fraud probe after FAA delays 737 MAX 10") == "news"
+
+
+@pytest.mark.parametrize("ticker,title", [
+    ("META", "Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, "
+             "Meta Holds Steady"),
+    ("NVDA", "Intel and AMD Drop 3% as Rotation Out of AI Chip Stocks Continues; NVIDIA Holds Steady"),
+])
+def test_company_listed_as_holding_steady_is_not_its_news(ticker, title):
+    assert kind(ticker, title) == "offtopic"
+
+
+@pytest.mark.parametrize("title", [
+    "JPMorgan Drops Stark Warning on Adidas, Puma Stocks",
+    "JPMorgan warns of Korean market volatility as chip margins face decline",
+])
+def test_bank_warnings_about_others_are_not_bank_news(title):
+    assert kind("JPM", title) == "offtopic"

@@ -57,7 +57,22 @@ score from 0.15 to 0.11, under the 0.15 needed to buy (the trade happened to
 gain 3%). Analyst notes, market calls and fund listings now count as off-topic,
 unless the headline names the bank's own stock, results or rating ("JPMorgan
 shares", "(NYSE:JPM)", "JPMorgan Q3 profit", "Wells Fargo upgrades JPMorgan").
-The filter runs again on stored headlines on every run, so the fix applies to
+
+Four more fixes came from the week of Nov 28-Dec 5. Each was checked against all 32,629 stored
+headlines:
+- Law firms' adverts for class-action plaintiffs ("Faruqi & Faruqi Reminds Alphabet Investors of
+  Securities Class Action Lawsuit Deadline") now count as junk. Dozens follow every fall in a stock,
+  and none is new information: 90 stored headlines, mostly Alphabet and Intel. A report that a suit
+  was filed still counts as news.
+- A company that only "holds steady" in a list of other movers ("Nio slides 5%; XPeng drops 6%,
+  Tesla holds steady") is off-topic.
+- JPMorgan's warnings about other companies or markets ("JPMorgan Drops Stark Warning on Adidas, Puma
+  Stocks", "JPMorgan warns of Korean market volatility") now count as research too.
+- Fraud as the business a payments company sells ("Visa blocked 60% more presumed fraud", "fraud
+  intelligence firm BioCatch") no longer reads as an accusation. "Boeing faces securities fraud probe"
+  still does.
+
+The filter runs again on stored headlines on every run, so each fix applies to
 the whole history at once.
 
 ## How a trading day works

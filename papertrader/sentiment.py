@@ -53,6 +53,13 @@ PHRASES = {
     "from its peak": -0.5, "off its peak": -0.5, "worst day": -1.5, "worst week": -1.5,
     "best day": 1.5, "best week": 1.5, "edges higher": 0.4, "edge higher": 0.4,
     "edges lower": -0.4, "edge lower": -0.4, "buying opportunity": 1.0, "remains a buy": 0.8,
+    # fraud as the business a payments company sells rather than an accusation ("Visa blocked 60% more
+    # presumed fraud", "Visa completes acquisition of fraud intelligence firm BioCatch")
+    "fraud prevention": 0.0, "fraud detection": 0.0, "fraud defenses": 0.0, "fraud defense": 0.0,
+    "fraud protection": 0.0, "fraud intelligence": 0.0, "fraud tools": 0.0, "anti-fraud": 0.0,
+    "fight fraud": 0.0, "fights fraud": 0.0, "fighting fraud": 0.0, "combat fraud": 0.0, "presumed fraud": 0.0,
+    "fraud attempts surge": 0.0, "fraud attempts": 0.0, "ai-enabled fraud": 0.0,
+    "avoid a decline": 1.0, "avoided a decline": 1.0, "avoids a decline": 1.0,
     # direction words whose meaning flips with the subject ("costs surged" is bad news)
     "costs surged": -1.0, "costs surge": -1.0, "costs soar": -1.0, "costs rise": -0.8,
     "costs jump": -0.8, "expenses rise": -0.8, "expenses surge": -1.0, "spending surges": -0.5,

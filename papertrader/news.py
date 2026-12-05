@@ -102,9 +102,10 @@ _ANALYST = re.compile(
     r"issues \w+ forecast|expectations for|analysts? says?|strategists?|bullish|bearish|stance|favou?rite stock|"
     r"top pick|sees (?:[$€£]|USD |EUR )?\d+|sees (?:scope|potential)|upside|downside|(?:negative|positive) watch)\b",
     re.I)
-_COMMENTARY = re.compile(r"\b(?:says?|said|warns?|expects?|projects?|predicts?|flags?|forecasts?|sees?|weighs in|"
-                         r"insists?|according to)\b", re.I)
-_MARKETS = re.compile(r"\b(?:stocks?|bitcoin|btc|crypto|gold|bonds|yields?|sell-?off|rally|rebound)\b", re.I)
+_COMMENTARY = re.compile(r"\b(?:says?|said|warns?|warning|expects?|projects?|predicts?|flags?|forecasts?|sees?|"
+                         r"weighs in|insists?|according to)\b", re.I)
+_MARKETS = re.compile(r"\b(?:stocks?|bitcoin|btc|crypto|gold|bonds|yields?|sell-?off|rally|rebound|"
+                      r"market volatility|volatility)\b", re.I)
 
 
 def _broker_patterns(ticker, names):
@@ -135,13 +136,35 @@ def _broker_view(title, ticker):
                 or funds.search(title))
 
 
+# Law firms' advertisements for class-action plaintiffs ("Faruqi & Faruqi Reminds Alphabet Investors of
+# Securities Class Action Lawsuit Deadline"): dozens follow every fall in a stock and none is new information.
+# A report that a suit was filed ("Class action lawsuit filed against Alphabet over ...") stays news.
+_LAW_AD = re.compile(
+    r"\b(?:faruqi|pomerantz|rosen law|bronstein|robbins llp|robbins geller|hagens berman|kaplan fox|"
+    r"levi & korsinsky|bragar eagel|glancy prongay|kessler topaz|schall law|gross law firm|portnoy law|kahn swick|"
+    r"johnson fistel|holzer & holzer|bernstein liebhard|berger montague|block & leviton|claimsfiler|"
+    r"law offices of)\b"
+    r"|\b(?:lead plaintiff deadline|class action (?:lawsuit )?deadline|(?:investors|shareholders|stockholders) who "
+    r"lost money|(?:shareholder|investor) alert|opportunity (?:for investors|to lead)|investors with (?:substantial )?"
+    r"losses|reminds (?:\S+ ){1,6}investors|contact the firm)\b",
+    re.I)
+# "Nio slides 5% ...; XPeng drops 6%, Tesla holds steady": the company only appears as the one that didn't move.
+_STEADY = re.compile(r"\s+(?:holds?|held|stays?|stayed|remains?|remained)\s+(?:steady|flat|unchanged)\b", re.I)
+
+
+def _bystander(title, patterns):
+    return any(_STEADY.match(title, m.end()) for p in patterns for m in p.finditer(title))
+
+
 def classify(title, ticker, patterns):
-    """"news", "opinion", "offtopic" (doesn't name the company) or "junk" (filings, wraps)."""
+    """"news", "opinion", "offtopic" (doesn't name the company) or "junk" (filings, wraps, law-firm ads)."""
     if not any(p.search(title) for p in patterns):
         return "offtopic"
     if ticker in _BROKER_RES and _broker_view(title, ticker):
         return "offtopic"   # the bank's analysts on another company or the market
-    if _HOLDINGS.search(title) or _WRAP.search(title):
+    if _bystander(title, patterns):
+        return "offtopic"
+    if _HOLDINGS.search(title) or _WRAP.search(title) or _LAW_AD.search(title):
         return "junk"
     if _OPINION.search(title):
         return "opinion"

@@ -106,3 +106,21 @@ def test_mixed_results_with_a_disappointment_are_not_good_news():
     assert score_text("Boeing Third-Quarter Loss Narrows Less Than Expected as Commercial Airplane Revenue "
                       "Disappoints") <= 0
     assert score_text("Netflix doesn't disappoint as subscribers jump") > 0
+
+
+# Real headlines from Nov 28-Dec 5 2026: fraud as the business a payments company sells is not an accusation.
+@pytest.mark.parametrize("text", [
+    "Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch",
+    "Visa blocked 60% more presumed fraud by value in U.S. | V Stock News",
+    "Visa’s AI-Powered Fraud Defenses Help Protect Holiday Shoppers as Fraud Attempts Surge During Black Friday "
+    "and Cyber Monday",
+    "Broadcom (AVGO) Debuts Arcot Scam Defense For Real Time Payment Fraud Detection",
+])
+def test_fraud_prevention_is_not_bad_news(text):
+    assert score_text(text) >= 0
+
+
+def test_fraud_accusations_stay_bad_news():
+    assert score_text("Boeing faces securities fraud probe after FAA delays 737 MAX 10") < 0
+    assert score_text("Apple was the only company to avoid a decline in smartphone shipments in the declining "
+                      "U.S. market") > 0

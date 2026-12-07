@@ -4,7 +4,7 @@
     "last_processed": "2026-12-04",
     "name": "benchmark",
     "pending": {
-      "decided_at": "2026-12-05T09:07:57.722057+00:00",
+      "decided_at": "2026-12-07T02:56:20.373047+00:00",
       "decided_on": "2026-12-04",
       "targets": {
         "SPY": 1.0
@@ -23,7 +23,7 @@
     "last_processed": "2026-12-04",
     "name": "equal_weight",
     "pending": {
-      "decided_at": "2026-12-05T09:07:57.722057+00:00",
+      "decided_at": "2026-12-07T02:56:20.373047+00:00",
       "decided_on": "2026-12-04",
       "targets": {
         "AAPL": 0.05,
@@ -80,14 +80,13 @@
     "last_processed": "2026-12-04",
     "name": "finbert",
     "pending": {
-      "decided_at": "2026-12-05T09:07:57.722057+00:00",
+      "decided_at": "2026-12-07T02:56:20.373047+00:00",
       "decided_on": "2026-12-04",
       "targets": {
         "COST": 0.2,
         "DIS": 0.2,
         "LLY": 0.2,
-        "UNH": 0.2,
-        "XOM": 0.2
+        "V": 0.2
       }
     },
     "positions": {
@@ -107,7 +106,7 @@
     "last_processed": "2026-12-04",
     "name": "hybrid",
     "pending": {
-      "decided_at": "2026-12-05T09:07:57.722057+00:00",
+      "decided_at": "2026-12-07T02:56:20.373047+00:00",
       "decided_on": "2026-12-04",
       "targets": {
         "COST": 0.2,
@@ -134,7 +133,7 @@
     "last_processed": "2026-12-04",
     "name": "momentum",
     "pending": {
-      "decided_at": "2026-12-05T09:07:57.722057+00:00",
+      "decided_at": "2026-12-07T02:56:20.373047+00:00",
       "decided_on": "2026-12-04",
       "targets": {
         "AAPL": 0.2,
@@ -161,11 +160,10 @@
     "last_processed": "2026-12-04",
     "name": "news",
     "pending": {
-      "decided_at": "2026-12-05T09:07:57.722057+00:00",
+      "decided_at": "2026-12-07T02:56:20.373047+00:00",
       "decided_on": "2026-12-04",
       "targets": {
         "DIS": 0.2,
-        "UNH": 0.2,
         "WMT": 0.2
       }
     },

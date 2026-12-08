@@ -43,29 +43,29 @@ _Through the close on **2026-12-07**. Every account started with $100,000 of fak
 
 ## Strongest news signals
 
-- **LLY** (Eli Lilly) news score +0.25
-  - Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally _(BeInCrypto; words +0.72)_
-  - Eli Lilly Authorizes $30 Billion Buyback, Raises Quarterly Dividend 15% _(The Globe and Mail; words +0.38)_
-  - Eli Lilly shares hold near $1,426 after retatrutide delivers 25.7% weight loss _(JournalArta; words -0.29)_
-- **INTC** (Intel) news score -0.19
+- **LLY** (Eli Lilly) news score +0.26
+  - Eli Lilly could split its stock in 2027 if shar... _(Pluang; words +0.00)_
+  - Lilly’s New Drug Beat Zepbound. Buy The Stock Now? _(Trefis; words +0.46)_
+  - Stock Split Watch: Will Eli Lilly, Trading at More Than $1,400, Make the Move in 2027? _(unknown; words +0.00)_
+- **TSLA** (Tesla) news score -0.18
+  - Tesla stock falls after SpaceX merger cancellation triggers downgrade By Investing.com _(Investing.com Canada; words -0.80)_
+  - Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers _(unknown; words -0.24)_
+  - Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock _(Reuters; words +0.00)_
+- **NVDA** (Nvidia) news score -0.16
+  - Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers _(unknown; words -0.24)_
+  - Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group _(unknown; words +0.00)_
+  - HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off _(unknown; words -0.10)_
+- **INTC** (Intel) news score -0.16
+  - Intel (INTC) Stock Could Be Worth More Than Today’s Price _(Simply Wall St; words +0.00)_
+  - Intel (INTC) Stock Price Prediction: $57.19 holds near the $57 pivot as analysts keep a $89.21 average target in view _(Blockchain News; words +0.00)_
   - Intel shares have fallen 62% from their June pe... _(Pluang; words +0.00)_
-  - Intel Stock Is Up 48% This Year. Is It Too Late to Buy? _(unknown; words +0.00)_
-  - Intel Stock (NASDAQ:INTC) Slides as it Beats Nvidia to the Naming Punch _(TipRanks; words +0.10)_
-- **NVDA** (Nvidia) news score -0.18
-  - Where Will Nvidia Stock Be in 5 Years? _(The Globe and Mail; words +0.00)_
-  - Jensen Huang Moves $26 Billion of Nvidia Stock Into Six LLCs; New York Times Estimates $8 Billion in Estate Tax Savings _(BigGo Finance; words +0.00)_
-  - Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report _(unknown; words +0.00)_
-- **MSFT** (Microsoft) news score -0.15
-  - IT sure Joins PSG-backed Be-Cloud and QualityHosting Group, Strengthening Microsoft Cloud and AI Capabilities Across Europe _(unknown; words +0.00)_
-  - Microsoft Faces Twin Reckoning: Shareholder Human-Rights Votes and an Exploited Outlook Flaw _(ad-hoc-news.de; words +0.00)_
-  - MSFT stock at risk of a deeper slide below 450 after a 1.9% rebound _(JournalArta; words -0.15)_
 - **META** (Meta) news score +0.14
-  - META Dec 2026 502.500 put (META261209P00502500) Stock Price, News, Quote & History _(Yahoo! Finance Canada; words +0.00)_
-  - ‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs _(unknown; words +0.64)_
-  - Meta Stock Rises 4.0% on EU Launch of Muse Agent (Dec 7) _(Gotrade; words +0.50)_
-- **BA** (Boeing) news score -0.12
+  - Meta Platforms: MTIA Just Got A $20 Billion Price Tag _(Seeking Alpha; words +0.00)_
+  - Cathie Wood Buys the Dip in SPCX and AMD Stocks, Sells $8.3M of META _(TipRanks; words -0.24)_
+  - Meta reports record Q3 revenue of $64.6 billion amid rising capital costs _(Crypto Briefing; words +0.64)_
+- **BA** (Boeing) news score -0.14
+  - Boeing: Not As Cheap As The $10 Billion Target Suggests (NYSE:BA) _(Seeking Alpha; words +0.00)_
+  - Boeing (BA) Could Be 55% Below Fair Value After New Class Action _(Simply Wall St; words -0.64)_
   - Boeing Company (BA) stock drops 2.66% to $164.99 as 737 doubts weigh _(JournalArta; words -0.34)_
-  - Boeing Investor Alleges Production Snags Sank Stock Value _(Law360; words -0.54)_
-  - South Korea’s Jeju Air to add eight Boeing jets _(unknown; words +0.00)_
 
 See `docs/index.html` for the chart and full tables.

@@ -1,15 +1,15 @@
 # Paper trading report
 
-_Through the close on **2026-12-07**. Every account started with $100,000 of fake money. This file is rewritten by every run._
+_Through the close on **2026-12-08**. Every account started with $100,000 of fake money. This file is rewritten by every run._
 
 | Strategy | Equity | Return | vs SPY | vs equal weight | Max drawdown | Trades | Hit rate | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| FinBERT reads the news (free AI) | $98,087 | -1.91% | +5.07% | +5.00% | -8.23% | 53 | 52.5% ± 4.1 (583) | Too early to tell (37/60 days) |
-| Hybrid (news + momentum) | $100,627 | +0.63% | +7.61% | +7.54% | -4.65% | 26 | 50.4% ± 3.9 (619) | Too early to tell (37/60 days) |
-| News (word-list sentiment) | $103,973 | +3.97% | +10.96% | +10.89% | -5.49% | 32 | 51.4% ± 4.9 (401) | Too early to tell (37/60 days) |
-| Momentum (prices only) | $99,378 | -0.62% | +6.36% | +6.29% | -4.65% | 24 | 48.7% ± 3.7 (684) | Too early to tell (37/60 days) |
-| Equal weight, whole list | $93,088 | -6.91% | +0.07% | – | -10.94% | 26 | – |  |
-| Buy & hold SPY | $93,013 | -6.99% | – | – | -11.03% | 1 | – |  |
+| FinBERT reads the news (free AI) | $98,039 | -1.96% | +4.61% | +4.74% | -8.23% | 54 | 53.0% ± 4.0 (600) | Too early to tell (38/60 days) |
+| Hybrid (news + momentum) | $100,659 | +0.66% | +7.23% | +7.36% | -4.65% | 26 | 50.8% ± 3.9 (636) | Too early to tell (38/60 days) |
+| News (word-list sentiment) | $103,819 | +3.82% | +10.39% | +10.52% | -5.49% | 35 | 52.2% ± 4.8 (416) | Too early to tell (38/60 days) |
+| Momentum (prices only) | $99,462 | -0.54% | +6.03% | +6.16% | -4.65% | 24 | 49.0% ± 3.7 (702) | Too early to tell (38/60 days) |
+| Equal weight, whole list | $93,300 | -6.70% | -0.13% | – | -10.94% | 26 | – |  |
+| Buy & hold SPY | $93,429 | -6.57% | – | – | -11.03% | 1 | – |  |
 
 **Hit rate** is the share of up/down calls that were right, ± its 95% margin of error, with the number of graded calls in brackets. The **baseline** is the hit rate of always guessing the more common direction, never below 50%. No verdict is given before 60 graded trading days: calls on the same day move together, so a few weeks of good calls can be one lucky market move.
 
@@ -19,20 +19,20 @@ _Through the close on **2026-12-07**. Every account started with $100,000 of fak
 
 | Strategy | Graded calls | Hit rate | Baseline | Avg. edge per call | Rank IC (days) |
 |---|---:|---:|---:|---:|---:|
-| FinBERT reads the news (free AI) | 583 | 52.5% | 51.8% | +11.0 bp | +0.066 (37) |
-| Hybrid (news + momentum) | 619 | 50.4% | 51.9% | +5.8 bp | +0.035 (37) |
-| News (word-list sentiment) | 401 | 51.4% | 51.6% | +8.5 bp | +0.053 (37) |
-| Momentum (prices only) | 684 | 48.7% | 50.7% | -7.1 bp | +0.028 (37) |
+| FinBERT reads the news (free AI) | 600 | 53.0% | 51.7% | +11.8 bp | +0.070 (38) |
+| Hybrid (news + momentum) | 636 | 50.8% | 51.7% | +6.1 bp | +0.039 (38) |
+| News (word-list sentiment) | 416 | 52.2% | 51.4% | +9.5 bp | +0.060 (38) |
+| Momentum (prices only) | 702 | 49.0% | 50.7% | -6.6 bp | +0.029 (38) |
 
 *Baseline*: the hit rate of always calling whichever direction those stocks moved more often (in hindsight, so it is a tough bar). *Edge*: average next-day return in the called direction, in basis points. *Rank IC*: daily rank correlation between scores and next-day returns across all stocks, averaged; above about 0.03 sustained is useful.
 
 ## Holdings and next orders
 
-- **FinBERT reads the news (free AI)**: COST (17.84 sh), DIS (157.02 sh), LLY (13.54 sh), V (45.26 sh); cash $18,683
+- **FinBERT reads the news (free AI)**: COST (17.84 sh), DIS (157.02 sh), LLY (13.54 sh), META (28.29 sh), V (45.26 sh); cash $0
   - next open: COST 20%, DIS 20%, LLY 20%, META 20%, V 20%
 - **Hybrid (news + momentum)**: COST (18.52 sh), DIS (163.72 sh), LLY (13.26 sh), V (45.78 sh), WMT (157.18 sh); cash $0
   - next open: COST 20%, DIS 20%, LLY 20%, V 20%, WMT 20%
-- **News (word-list sentiment)**: DIS (172.58 sh), WMT (168.69 sh); cash $59,822
+- **News (word-list sentiment)**: DIS (155.80 sh), LLY (14.55 sh); cash $62,374
   - next open: DIS 20%, LLY 20%
 - **Momentum (prices only)**: AAPL (52.40 sh), COST (18.95 sh), DIS (153.84 sh), LLY (13.07 sh), WMT (147.22 sh); cash $2,647
   - next open: AAPL 20%, COST 20%, DIS 20%, LLY 20%, WMT 20%
@@ -43,29 +43,29 @@ _Through the close on **2026-12-07**. Every account started with $100,000 of fak
 
 ## Strongest news signals
 
-- **LLY** (Eli Lilly) news score +0.26
-  - Eli Lilly could split its stock in 2027 if shar... _(Pluang; words +0.00)_
-  - Lilly’s New Drug Beat Zepbound. Buy The Stock Now? _(Trefis; words +0.46)_
-  - Stock Split Watch: Will Eli Lilly, Trading at More Than $1,400, Make the Move in 2027? _(unknown; words +0.00)_
-- **TSLA** (Tesla) news score -0.18
-  - Tesla stock falls after SpaceX merger cancellation triggers downgrade By Investing.com _(Investing.com Canada; words -0.80)_
-  - Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers _(unknown; words -0.24)_
-  - Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock _(Reuters; words +0.00)_
-- **NVDA** (Nvidia) news score -0.16
-  - Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers _(unknown; words -0.24)_
-  - Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group _(unknown; words +0.00)_
-  - HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off _(unknown; words -0.10)_
-- **INTC** (Intel) news score -0.16
-  - Intel (INTC) Stock Could Be Worth More Than Today’s Price _(Simply Wall St; words +0.00)_
-  - Intel (INTC) Stock Price Prediction: $57.19 holds near the $57 pivot as analysts keep a $89.21 average target in view _(Blockchain News; words +0.00)_
-  - Intel shares have fallen 62% from their June pe... _(Pluang; words +0.00)_
-- **META** (Meta) news score +0.14
-  - Meta Platforms: MTIA Just Got A $20 Billion Price Tag _(Seeking Alpha; words +0.00)_
-  - Cathie Wood Buys the Dip in SPCX and AMD Stocks, Sells $8.3M of META _(TipRanks; words -0.24)_
-  - Meta reports record Q3 revenue of $64.6 billion amid rising capital costs _(Crypto Briefing; words +0.64)_
-- **BA** (Boeing) news score -0.14
-  - Boeing: Not As Cheap As The $10 Billion Target Suggests (NYSE:BA) _(Seeking Alpha; words +0.00)_
-  - Boeing (BA) Could Be 55% Below Fair Value After New Class Action _(Simply Wall St; words -0.64)_
-  - Boeing Company (BA) stock drops 2.66% to $164.99 as 737 doubts weigh _(JournalArta; words -0.34)_
+- **LLY** (Eli Lilly) news score +0.27
+  - Eli Lilly Lifts Payout 15% and Clears $30 Billion for Buybacks as Wall Street Races to Raise Targets _(ad-hoc-news.de; words +0.00)_
+  - Eli Lilly Doubles Buyback Authorization to $30 Billion, But the Cash Won't Flow Until the Old Progra _(ad-hoc-news.de; words +0.20)_
+  - Eli Lilly's 77-pound breakthrough raises big question _(unknown; words +0.54)_
+- **TSLA** (Tesla) news score -0.16
+  - Tesla Has to Sell Its Roadmap Without SpaceX _(The Daily Upside; words +0.00)_
+  - The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027. _(unknown; words +0.00)_
+  - Tesla CFO Vaibhav Taneja sells $1.06 million in common stock _(Investing.com; words +0.00)_
+- **NVDA** (Nvidia) news score -0.13
+  - Nvidia 10-Q filing risks: delay, disclosure, and governance concerns _(unknown; words -0.57)_
+  - INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity _(unknown; words -0.20)_
+  - Cathie Wood Dumps $4.8M of Nvidia Stock, Loads Up on Tesla and Rocket Lab _(BigGo Finance; words -0.38)_
+- **DIS** (Disney) news score +0.13
+  - Form 4 Walt Disney: Brent Woodford (EVP, Control, Fin Plan & Tax) For: 7 December _(Investing.com Canada; words +0.00)_
+  - Disney EVP Brent Woodford sells $317,520 in common stock _(Investing.com; words +0.00)_
+  - Disney (DIS) Stock May Look Fully Valued As Streaming App Merger Lands _(Simply Wall St; words +0.00)_
+- **META** (Meta) news score +0.13
+  - Meta Stock Rises 1.5% to $660.62, Then Unveils Cheaper Muse Ember 1.1 AI Model _(JournalArta; words +0.34)_
+  - Meta Platforms, Inc. Reports Leadership Designation Update for Chief Technology Officer _(Nasdaq; words +0.00)_
+  - Meta Platforms (NASDAQ:META) Shares Up 1.5% - Here's What Happened _(MarketBeat; words +0.00)_
+- **INTC** (Intel) news score -0.11
+  - INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity _(unknown; words -0.20)_
+  - Intel Stock (INTC) Falls 0.5% for 3rd Straight Session (Dec 8) _(Gotrade; words -0.34)_
+  - Intel Balances Courtroom Wins Against Fresh Securities Litigation as Foundry Draws Customer Interest _(ad-hoc-news.de; words +0.38)_
 
 See `docs/index.html` for the chart and full tables.

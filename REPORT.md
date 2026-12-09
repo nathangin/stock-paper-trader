@@ -43,29 +43,29 @@ _Through the close on **2026-12-08**. Every account started with $100,000 of fak
 
 ## Strongest news signals
 
-- **LLY** (Eli Lilly) news score +0.27
-  - Eli Lilly Lifts Payout 15% and Clears $30 Billion for Buybacks as Wall Street Races to Raise Targets _(ad-hoc-news.de; words +0.00)_
-  - Eli Lilly Doubles Buyback Authorization to $30 Billion, But the Cash Won't Flow Until the Old Progra _(ad-hoc-news.de; words +0.20)_
-  - Eli Lilly's 77-pound breakthrough raises big question _(unknown; words +0.54)_
-- **TSLA** (Tesla) news score -0.16
-  - Tesla Has to Sell Its Roadmap Without SpaceX _(The Daily Upside; words +0.00)_
-  - The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027. _(unknown; words +0.00)_
-  - Tesla CFO Vaibhav Taneja sells $1.06 million in common stock _(Investing.com; words +0.00)_
-- **NVDA** (Nvidia) news score -0.13
-  - Nvidia 10-Q filing risks: delay, disclosure, and governance concerns _(unknown; words -0.57)_
-  - INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity _(unknown; words -0.20)_
-  - Cathie Wood Dumps $4.8M of Nvidia Stock, Loads Up on Tesla and Rocket Lab _(BigGo Finance; words -0.38)_
-- **DIS** (Disney) news score +0.13
+- **LLY** (Eli Lilly) news score +0.26
+  - Is Lilly Stock Paying You Enough For The Swings? _(unknown; words +0.00)_
+  - Guggenheim reiterates Eli Lilly stock Buy rating after Innovation Day pipeline showcase _(Investing.com; words +0.20)_
+  - LLY vs. JNJ: Which Healthcare Giant is Worth Buying in 2027? _(unknown; words +0.00)_
+- **TSLA** (Tesla) news score -0.17
+  - Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn' _(unknown; words +0.00)_
+  - Tesla Stock: With No SpaceX Merger, Tesla Faces 'Immense Future Cash Burn' _(Investor's Business Daily; words +0.00)_
+  - Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla’s Long-Term Revenue. Asked When Friends Can Have One, He Said “Probably In About A Year” _(unknown; words +0.00)_
+- **DIS** (Disney) news score +0.15
+  - Disney Stock: The Critical Netflix Lesson (Rating Upgrade) (NYSE:DIS) _(Seeking Alpha; words +0.64)_
   - Form 4 Walt Disney: Brent Woodford (EVP, Control, Fin Plan & Tax) For: 7 December _(Investing.com Canada; words +0.00)_
   - Disney EVP Brent Woodford sells $317,520 in common stock _(Investing.com; words +0.00)_
-  - Disney (DIS) Stock May Look Fully Valued As Streaming App Merger Lands _(Simply Wall St; words +0.00)_
-- **META** (Meta) news score +0.13
-  - Meta Stock Rises 1.5% to $660.62, Then Unveils Cheaper Muse Ember 1.1 AI Model _(JournalArta; words +0.34)_
-  - Meta Platforms, Inc. Reports Leadership Designation Update for Chief Technology Officer _(Nasdaq; words +0.00)_
-  - Meta Platforms (NASDAQ:META) Shares Up 1.5% - Here's What Happened _(MarketBeat; words +0.00)_
-- **INTC** (Intel) news score -0.11
-  - INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity _(unknown; words -0.20)_
-  - Intel Stock (INTC) Falls 0.5% for 3rd Straight Session (Dec 8) _(Gotrade; words -0.34)_
-  - Intel Balances Courtroom Wins Against Fresh Securities Litigation as Foundry Draws Customer Interest _(ad-hoc-news.de; words +0.38)_
+- **NVDA** (Nvidia) news score -0.13
+  - Fed, Nvidia, Micron? The Stock Market Is Primed for a Festive Twist. _(Barron's; words +0.00)_
+  - Cisco stock vs Nvidia: 82 percentage point gap this year _(Opening Bell Daily; words +0.00)_
+  - Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia _(unknown; words +0.00)_
+- **BA** (Boeing) news score -0.11
+  - Boeing stock in focus as November deliveries total 45 jets _(ad-hoc-news.de; words +0.00)_
+  - What Is Going On With Cheap Boeing Stock? _(unknown; words +0.00)_
+  - Boeing Stock Falls on 5% Workforce Cut Plans and 737 MAX Production Delays _(TipRanks; words -0.74)_
+- **META** (Meta) news score +0.11
+  - Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing? _(unknown; words +0.00)_
+  - Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong? _(TIKR.com; words +0.34)_
+  - Meta 'disappointed' after fresh EU setback over personalized advertising _(Invezz; words -0.38)_
 
 See `docs/index.html` for the chart and full tables.

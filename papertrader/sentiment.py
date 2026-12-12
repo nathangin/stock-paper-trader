@@ -60,6 +60,15 @@ PHRASES = {
     "fight fraud": 0.0, "fights fraud": 0.0, "fighting fraud": 0.0, "combat fraud": 0.0, "presumed fraud": 0.0,
     "fraud attempts surge": 0.0, "fraud attempts": 0.0, "ai-enabled fraud": 0.0,
     "avoid a decline": 1.0, "avoided a decline": 1.0, "avoids a decline": 1.0,
+    # moves the word list missed (Dec 2026): "TSLA stock dives", "Nvidia stock nose-dives at opening bell",
+    # "Eli Lilly Stocks Move Lower"; but a "deep dive" is an article and "dives into AI" is a plan
+    "deep dive": 0.0, "deep-dive": 0.0, "dives into": 0.0, "dive into": 0.0, "dived into": 0.0,
+    "yields dive": 0.0, "dive deposits": 0.0, "banking dive": 0.0, "retail dive": 0.0, "grocery dive": 0.0,
+    "payments dive": 0.0, "utility dive": 0.0, "healthcare dive": 0.0, "supply chain dive": 0.0, "cfo dive": 0.0,
+    "moves lower": -0.6, "move lower": -0.6, "heads lower": -0.6, "trades lower": -0.5, "trade lower": -0.5,
+    "creeps lower": -0.4, "drifts lower": -0.4,
+    # history lessons are not news ("The Advice Amazon Got During the Dot-Com Crash")
+    "dot-com crash": 0.0, "dotcom crash": 0.0, "dot-com bubble": 0.0, "dotcom bubble": 0.0,
     # direction words whose meaning flips with the subject ("costs surged" is bad news)
     "costs surged": -1.0, "costs surge": -1.0, "costs soar": -1.0, "costs rise": -0.8,
     "costs jump": -0.8, "expenses rise": -0.8, "expenses surge": -1.0, "spending surges": -0.5,
@@ -106,6 +115,8 @@ WORDS = {
     "underperform": -1.0, "bearish": -1.2, "weak": -0.8, "weaker": -0.8, "loss": -0.6,
     "losses": -0.7, "lawsuit": -1.0, "sued": -1.0, "probe": -1.0, "investigation": -1.0,
     "recall": -1.2, "recalls": -1.2, "layoffs": -0.8, "cuts": -0.5, "warning": -1.0,
+    "dive": -1.5, "dives": -1.5, "dived": -1.5, "nosedive": -1.8, "nosedives": -1.8, "nose-dive": -1.8,
+    "nose-dives": -1.8, "torpedoed": -1.2,
     "warns": -1.0, "fraud": -2.0, "antitrust": -0.8, "fined": -1.0,
     "penalty": -0.8, "penalties": -0.8, "delay": -0.8, "delays": -0.8, "delayed": -0.8, "halt": -1.0,
     "halts": -1.0, "bankruptcy": -3.0, "selloff": -1.2, "sell-off": -1.2,

@@ -64,7 +64,9 @@ _WRAP = re.compile(
     r"\b(?:stock market today|market (?:midday|update|wrap|recap)|company news for|"
     r"stocks to watch|movers? (?:today|premarket|after hours)|biggest (?:stock )?movers|"
     r"morning brief|evening brief|what to watch|stocks? that explain|and more stocks|"
-    r"stocks? making (?:the )?biggest moves|price today|live price|stock quote|sector update)\b",
+    r"stocks? making (?:the )?biggest moves|price today|live price|stock quote|sector update|"
+    r"dow jones (?:futures|today|soars|surges|jumps|rallies|rises|gains|falls|drops|slides|tumbles|sinks|plunges)|"
+    r"stock market week|weekly review)\b",
     re.I,
 )
 # Opinion, comparisons and listicles: weak evidence about tomorrow.
@@ -100,7 +102,8 @@ _ANALYST = re.compile(
     r"\b(?:targets?|ratings?|rated|overweight|underweight|neutral|outperform|underperform|equal[- ]weight|"
     r"upgrades?|upgraded|downgrades?|downgraded|double-upgrade|coverage|forecasts? (?:strong|for)|"
     r"issues \w+ forecast|expectations for|analysts? says?|strategists?|bullish|bearish|stance|favou?rite stock|"
-    r"top pick|sees (?:[$€£]|USD |EUR )?\d+|sees (?:scope|potential)|upside|downside|(?:negative|positive) watch)\b",
+    r"top pick|sees (?:[$€£]|USD |EUR )?\d+|sees (?:scope|potential)|upside|downside|(?:negative|positive) watch|"
+    r"turns? (?:cautious|constructive))\b",
     re.I)
 _COMMENTARY = re.compile(r"\b(?:says?|said|warns?|warning|expects?|projects?|predicts?|flags?|forecasts?|sees?|"
                          r"weighs in|insists?|according to)\b", re.I)
@@ -120,7 +123,7 @@ def _broker_patterns(ticker, names):
         re.I)
     # the fund words are case-sensitive so that "JPMorgan to fund" stays news
     funds = re.compile(r"\b(?i:" + name + r")\b.{0,60}?\b(?:ETFs?|Etfs?|ETPs?|ICAV|Warrant|Mortgage Trust|"
-                       r"Asset Mngt|Securities \(Thailand\)|BetaBuilders|Betabuilders)\b")
+                       r"Investment Trust|Income Trust|Asset Mngt|Securities \(Thailand\)|BetaBuilders|Betabuilders)\b")
     return own, funds
 
 
@@ -144,7 +147,8 @@ _LAW_AD = re.compile(
     r"levi & korsinsky|bragar eagel|glancy prongay|kessler topaz|schall law|gross law firm|portnoy law|kahn swick|"
     r"johnson fistel|holzer & holzer|bernstein liebhard|berger montague|block & leviton|claimsfiler|"
     r"law offices of)\b"
-    r"|\b(?:lead plaintiff deadline|class action (?:lawsuit )?deadline|(?:investors|shareholders|stockholders) who "
+    r"|\b(?:a leading law firm|secure counsel|lead plaintiff deadline|class action (?:lawsuit )?deadline|"
+    r"(?:investors|shareholders|stockholders) who "
     r"lost money|(?:shareholder|investor) alert|opportunity (?:for investors|to lead)|investors with (?:substantial )?"
     r"losses|reminds (?:\S+ ){1,6}investors|contact the firm)\b",
     re.I)
@@ -152,8 +156,15 @@ _LAW_AD = re.compile(
 _STEADY = re.compile(r"\s+(?:holds?|held|stays?|stayed|remains?|remained)\s+(?:steady|flat|unchanged)\b", re.I)
 
 
+# "Post Recalls 22 Cereals Sold at Walmart, Aldi and Amazon": the retailer only sold the product.
+_SOLD_AT = re.compile(r"\b(?:sold|available) (?:at|by|through)\b[^.;:!?]{0,60}$", re.I)
+
+
 def _bystander(title, patterns):
-    return any(_STEADY.match(title, m.end()) for p in patterns for m in p.finditer(title))
+    matches = [m for p in patterns for m in p.finditer(title)]
+    if any(_STEADY.match(title, m.end()) for m in matches):
+        return True
+    return bool(matches) and all(_SOLD_AT.search(title[:m.start()]) for m in matches)
 
 
 def classify(title, ticker, patterns):

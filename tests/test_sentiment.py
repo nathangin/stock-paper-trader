@@ -124,3 +124,23 @@ def test_fraud_accusations_stay_bad_news():
     assert score_text("Boeing faces securities fraud probe after FAA delays 737 MAX 10") < 0
     assert score_text("Apple was the only company to avoid a decline in smartphone shipments in the declining "
                       "U.S. market") > 0
+
+
+# Real headlines from Dec 6-12 2026: moves the word list missed, and dives that aren't moves.
+@pytest.mark.parametrize("text", [
+    "SpaceX, Tesla end merger talks after price disagreements, TSLA stock dives",
+    "Fox Business correspondent mocks Trump when Nvidia stock nose-dives at opening bell",
+    "Eli Lilly Stocks Move Lower Despite Retatrutide Beating Zepbound Head-to-Head",
+    "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
+])
+def test_dives_and_moves_lower_are_bad_news(text):
+    assert score_text(text) < 0
+
+
+@pytest.mark.parametrize("text", [
+    "The Advice Amazon Got During the Dot-Com Crash",
+    "Dive Deposits: JPMorgan denies Trump’s ‘bare’ blacklist claim",
+    "A Deep Dive Into Nvidia's Data Center Business",
+])
+def test_history_and_names_are_not_moves(text):
+    assert score_text(text) == 0

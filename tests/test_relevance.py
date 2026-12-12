@@ -150,3 +150,29 @@ def test_company_listed_as_holding_steady_is_not_its_news(ticker, title):
 ])
 def test_bank_warnings_about_others_are_not_bank_news(title):
     assert kind("JPM", title) == "offtopic"
+
+
+# Real headlines from Dec 6-12 2026.
+@pytest.mark.parametrize("ticker,title", [
+    ("GOOGL", "ROSEN, A LEADING LAW FIRM, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class "
+              "Action - GOOGL, GOOG"),
+    ("NVDA", "Dow Jones Futures: Micron, Nvidia Lead AI Trade Lower; Apple, Meta Rally Near Buy Points"),
+    ("NVDA", "Dow Jones Soars 1,132 Points As Amazon, Tesla Rally, But Nvidia Dives; CPI Inflation Report Next"),
+    ("META", "Stock Market Week: Chips, AI Sector Dive But Other Sectors Healthy; SpaceX, Tesla, Meta In Focus"),
+])
+def test_more_ads_and_market_wraps_are_junk(ticker, title):
+    assert kind(ticker, title) == "junk"
+
+
+@pytest.mark.parametrize("ticker,title", [
+    ("JPM", "J.P. Morgan turns cautious on Renk as battlefield technology shifts; stock down 5%"),
+    ("JPM", "JPMorgan Global Markets Emerging Income Trust (LSE:JEMI) Extends Its Market Narrative With treasury share "
+            "activity"),
+    ("COST", "Post Recalls 22 Cereals Sold at Walmart, Aldi and Costco, Stock Falls"),
+])
+def test_research_funds_and_retail_bystanders_are_offtopic(ticker, title):
+    assert kind(ticker, title) == "offtopic"
+
+
+def test_a_retailers_own_recall_is_news():
+    assert kind("COST", "Costco recalls Kirkland Signature cold brew over packaging defect") == "news"

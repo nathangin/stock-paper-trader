@@ -72,6 +72,12 @@ headlines:
   intelligence firm BioCatch") no longer reads as an accusation. "Boeing faces securities fraud probe"
   still does.
 
+From Dec 6-12, checked against 36,952 stored headlines: index and market roundups ("Dow Jones Futures:
+Microsoft Rises, But Google ... Dive", "Stock Market Week:", "Weekly Review"; 123 headlines) are junk,
+because one headline carries several companies' opposite moves; a retailer that only sold a recalled
+product is off-topic; and the word list now reads "dives", "nose-dives", "torpedoed" and "moves lower"
+(68 headlines rescored), while "deep dive", "yields dive" and the "Dive Deposits" newsletter stay neutral.
+
 The filter runs again on stored headlines on every run, so each fix applies to
 the whole history at once.
 

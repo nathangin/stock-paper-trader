@@ -29,11 +29,11 @@ _Through the close on **2026-12-11**. Every account started with $100,000 of fak
 ## Holdings and next orders
 
 - **FinBERT reads the news (free AI)**: AMZN (75.14 sh), AVGO (55.88 sh), COST (17.84 sh), DIS (157.02 sh), LLY (13.54 sh); cash $0
-  - next open: AMZN 20%, AVGO 20%, COST 20%, DIS 20%, LLY 20%
+  - next open: AMZN 20%, AVGO 20%, DIS 20%, LLY 20%, V 20%
 - **Hybrid (news + momentum)**: COST (18.52 sh), DIS (163.72 sh), LLY (13.26 sh), V (45.78 sh), WMT (157.18 sh); cash $39
   - next open: COST 20%, DIS 20%, LLY 20%, V 20%, WMT 20%
 - **News (word-list sentiment)**: COST (19.11 sh), DIS (155.80 sh), LLY (14.55 sh); cash $41,172
-  - next open: AVGO 20%, COST 20%, DIS 20%, LLY 20%
+  - next open: COST 20%, DIS 20%, LLY 20%
 - **Momentum (prices only)**: COST (18.95 sh), DIS (153.84 sh), LLY (13.07 sh), V (45.79 sh), WMT (147.22 sh); cash $1,059
   - next open: COST 20%, DIS 20%, LLY 20%, V 20%, WMT 20%
 - **Equal weight, whole list**: AAPL (14.50 sh), AMD (8.48 sh), AMZN (19.37 sh), AVGO (14.19 sh), BA (26.93 sh), COST (5.19 sh), DIS (46.06 sh), GOOGL (14.05 sh), INTC (54.41 sh), JPM (15.27 sh), LLY (4.24 sh), META (6.57 sh), MSFT (9.17 sh), NFLX (70.47 sh), NVDA (22.15 sh), TSLA (13.46 sh), UNH (13.07 sh), V (12.62 sh), WMT (43.96 sh), XOM (28.55 sh); cash $44
@@ -43,29 +43,29 @@ _Through the close on **2026-12-11**. Every account started with $100,000 of fak
 
 ## Strongest news signals
 
-- **XOM** (ExxonMobil) news score -0.24
-  - Exxon and Chevron Stock Just Had Their Worst Day Since the Tariff Crash _(24/7 Wall St.; words -0.96)_
-  - “Lasting Improvements”? ExxonMobil Is Up 27% in 2026, but Oil Is Sliding. Take Profits, or Buy More? _(TIKR.com; words -0.54)_
-  - XOM Stock Thesis: $152.54 Setup & Risk Levels _(JournalArta; words -0.15)_
-- **AVGO** (Broadcom) news score +0.15
-  - Broadcom: Rarely Been Cheaper, Yet Headwinds Mount; Contrarian Strong Buy (NASDAQ:AVGO) _(Seeking Alpha; words +0.05)_
-  - Broadcom (AVGO) Lifts AI Outlook, Is It Still 42% Undervalued? _(Simply Wall St; words +0.00)_
-  - Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle _(TIKR.com; words +0.46)_
-- **BA** (Boeing) news score -0.15
-  - Archer registers Boeing's 155 million shares for resale; lock-up runs to 2027 _(MLQ.ai; words +0.00)_
-  - Boeing stock falls from EUR 158.28 to EUR 149.18 as Everett line clears FAA checks _(ad-hoc-news.de; words -0.34)_
-  - Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock. _(The Globe and Mail; words -0.38)_
-- **INTC** (Intel) news score -0.14
-  - Intel Stock $54.65: Lagged Chip Rally After 6.6% Weekly Loss _(FinanceFeeds; words -0.10)_
-  - Intel stock drops 6.44% as week ends below prior Xetra close _(ad-hoc-news.de; words -0.34)_
-  - Intel had 40 daily moves of at least 7% in 2026, the most in any year since at least 1980. _(Pluang; words +0.00)_
-- **LLY** (Eli Lilly) news score +0.13
-  - Warren Buffett's 27-Year-Old Investing Rule Could Change How You View Eli Lilly and Novo Nordisk _(The Motley Fool; words +0.00)_
-  - Eli Lilly's Foundayo obesity pill approved in U.S. for diabetes _(Seeking Alpha; words +0.46)_
-  - Eli Lilly Stock Puts Diabetes Drug Makers Back In Focus _(Simply Wall St; words +0.00)_
-- **NVDA** (Nvidia) news score -0.11
-  - SpaceX Is the Real Loser in Nvidia’s Rent-Not-Sell Plan. Here’s the $40 Billion Problem _(unknown; words +0.00)_
-  - Hyperscaler Capex Growth Slows to “About 45%” After 110% This Year, per an Investor on Bloomberg. Nvidia Feels the Downshift _(unknown; words -0.46)_
-  - Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? _(The Motley Fool; words +0.00)_
+- **LLY** (Eli Lilly) news score +0.20
+  - Is Eli Lilly Stock’s Winning Streak Skill Or Luck? _(Trefis; words +0.29)_
+  - S&P 500 Stock in Focus: Eli Lilly (NYSE:LLY) Extends Foundayo Pill Into Diabetes Care _(Kalkine Media; words +0.00)_
+  - Lilly’s Foundayo Pill Wins FDA Approval for Type 2 Diabetes _(AskTraders.com; words +0.89)_
+- **MSFT** (Microsoft) news score -0.18
+  - Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI” _(unknown; words +0.00)_
+  - Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India _(unknown; words -0.46)_
+  - IndiGo shares fall after Microsoft outage disrupts flights _(NewsBytes; words -0.69)_
+- **XOM** (ExxonMobil) news score -0.16
+  - Is ExxonMobil Stock’s Dividend Safe After Oil’s Drop? _(Trefis; words -0.34)_
+  - S&P 500 Stock in Focus: Exxon Mobil (NYSE:XOM) Steps Into Guyana's Roraima Area _(Kalkine Media; words +0.00)_
+  - Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo _(unknown; words +0.00)_
+- **AVGO** (Broadcom) news score +0.10
+  - Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI” _(TIKR.com; words +0.00)_
+  - Will Broadcom Stock Rejoin the $2 Trillion Club in 2027? _(The Motley Fool; words +0.00)_
+  - Broadcom Paid 544M Shares for VMware; Now Worth $191B _(FourWeekMBA; words +0.00)_
+- **NFLX** (Netflix) news score +0.07
+  - Netflix director Richard Barton sells $55,871 in stock By Investing.com _(Investing.com Nigeria; words +0.00)_
+  - Netflix stock rises 2.17% before Xetra _(ad-hoc-news.de; words +0.34)_
+  - S&P 500 Stock in Focus: Netflix (NASDAQ:NFLX) Details TV-Led Plans for Film and Sports _(Kalkine Media; words +0.00)_
+- **INTC** (Intel) news score +0.07
+  - Intel Stock (INTC): Revenue, Foundry, Government Stake and News, Tracked _(FourWeekMBA; words +0.00)_
+  - What Could Go Wrong With Intel Stock? _(Trefis; words +0.00)_
+  - What Is Intel (INTC) Telling Investors About Alleged Government Pressure? _(unknown; words +0.00)_
 
 See `docs/index.html` for the chart and full tables.

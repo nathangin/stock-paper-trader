@@ -1,7 +1,7 @@
 {
   "benchmark": {
     "cash": 1.4551915228366852e-11,
-    "last_processed": "2026-12-14",
+    "last_processed": "2026-12-15",
     "name": "benchmark",
     "pending": null,
     "positions": {
@@ -14,7 +14,7 @@
   },
   "equal_weight": {
     "cash": 47.77111648706934,
-    "last_processed": "2026-12-14",
+    "last_processed": "2026-12-15",
     "name": "equal_weight",
     "pending": null,
     "positions": {
@@ -46,7 +46,7 @@
   },
   "finbert": {
     "cash": 0.0,
-    "last_processed": "2026-12-14",
+    "last_processed": "2026-12-15",
     "name": "finbert",
     "pending": null,
     "positions": {
@@ -63,7 +63,7 @@
   },
   "hybrid": {
     "cash": 2021.1210473473066,
-    "last_processed": "2026-12-14",
+    "last_processed": "2026-12-15",
     "name": "hybrid",
     "pending": null,
     "positions": {
@@ -80,7 +80,7 @@
   },
   "momentum": {
     "cash": 1058.7688234262787,
-    "last_processed": "2026-12-14",
+    "last_processed": "2026-12-15",
     "name": "momentum",
     "pending": null,
     "positions": {
@@ -97,7 +97,7 @@
   },
   "news": {
     "cash": 41172.02508921425,
-    "last_processed": "2026-12-14",
+    "last_processed": "2026-12-15",
     "name": "news",
     "pending": null,
     "positions": {

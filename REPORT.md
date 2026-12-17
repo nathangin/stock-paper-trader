@@ -1,15 +1,15 @@
 # Paper trading report
 
-_Through the close on **2026-12-14**. Every account started with $100,000 of fake money. This file is rewritten by every run._
+_Through the close on **2026-12-15**. Every account started with $100,000 of fake money. This file is rewritten by every run._
 
 | Strategy | Equity | Return | vs SPY | vs equal weight | Max drawdown | Trades | Hit rate | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| FinBERT reads the news (free AI) | $96,335 | -3.67% | +6.38% | +6.15% | -8.23% | 62 | 52.6% ± 3.8 (661) | Too early to tell (42/60 days) |
-| Hybrid (news + momentum) | $97,857 | -2.14% | +7.90% | +7.67% | -4.65% | 27 | 50.6% ± 3.7 (703) | Too early to tell (42/60 days) |
-| News (word-list sentiment) | $101,405 | +1.41% | +11.45% | +11.22% | -5.49% | 38 | 50.5% ± 4.6 (461) | Too early to tell (42/60 days) |
-| Momentum (prices only) | $96,543 | -3.46% | +6.59% | +6.35% | -4.65% | 26 | 49.0% ± 3.5 (776) | Too early to tell (42/60 days) |
-| Equal weight, whole list | $90,190 | -9.81% | +0.23% | – | -10.94% | 26 | – |  |
-| Buy & hold SPY | $89,955 | -10.04% | – | – | -11.03% | 1 | – |  |
+| FinBERT reads the news (free AI) | $95,145 | -4.86% | +6.33% | +6.04% | -8.23% | 62 | 52.6% ± 3.8 (661) | Too early to tell (42/60 days) |
+| Hybrid (news + momentum) | $95,933 | -4.07% | +7.12% | +6.83% | -4.70% | 27 | 50.6% ± 3.7 (703) | Too early to tell (42/60 days) |
+| News (word-list sentiment) | $100,313 | +0.31% | +11.50% | +11.21% | -6.21% | 38 | 50.5% ± 4.6 (461) | Too early to tell (42/60 days) |
+| Momentum (prices only) | $94,621 | -5.38% | +5.81% | +5.52% | -5.38% | 26 | 49.0% ± 3.5 (776) | Too early to tell (42/60 days) |
+| Equal weight, whole list | $89,104 | -10.90% | +0.29% | – | -10.95% | 26 | – |  |
+| Buy & hold SPY | $88,813 | -11.19% | – | – | -11.19% | 1 | – |  |
 
 **Hit rate** is the share of up/down calls that were right, ± its 95% margin of error, with the number of graded calls in brackets. The **baseline** is the hit rate of always guessing the more common direction, never below 50%. No verdict is given before 60 graded trading days: calls on the same day move together, so a few weeks of good calls can be one lucky market move.
 

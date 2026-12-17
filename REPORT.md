@@ -1,15 +1,15 @@
 # Paper trading report
 
-_Through the close on **2026-12-15**. Every account started with $100,000 of fake money. This file is rewritten by every run._
+_Through the close on **2026-12-16**. Every account started with $100,000 of fake money. This file is rewritten by every run._
 
 | Strategy | Equity | Return | vs SPY | vs equal weight | Max drawdown | Trades | Hit rate | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| FinBERT reads the news (free AI) | $95,145 | -4.86% | +6.33% | +6.04% | -8.23% | 62 | 52.6% ± 3.8 (661) | Too early to tell (42/60 days) |
-| Hybrid (news + momentum) | $95,933 | -4.07% | +7.12% | +6.83% | -4.70% | 27 | 50.6% ± 3.7 (703) | Too early to tell (42/60 days) |
-| News (word-list sentiment) | $100,313 | +0.31% | +11.50% | +11.21% | -6.21% | 38 | 50.5% ± 4.6 (461) | Too early to tell (42/60 days) |
-| Momentum (prices only) | $94,621 | -5.38% | +5.81% | +5.52% | -5.38% | 26 | 49.0% ± 3.5 (776) | Too early to tell (42/60 days) |
-| Equal weight, whole list | $89,104 | -10.90% | +0.29% | – | -10.95% | 26 | – |  |
-| Buy & hold SPY | $88,813 | -11.19% | – | – | -11.19% | 1 | – |  |
+| FinBERT reads the news (free AI) | $95,172 | -4.83% | +5.38% | +5.32% | -8.23% | 62 | 52.6% ± 3.8 (661) | Too early to tell (42/60 days) |
+| Hybrid (news + momentum) | $95,319 | -4.68% | +5.53% | +5.46% | -5.31% | 27 | 50.6% ± 3.7 (703) | Too early to tell (42/60 days) |
+| News (word-list sentiment) | $99,721 | -0.28% | +9.93% | +9.87% | -6.76% | 38 | 50.5% ± 4.6 (461) | Too early to tell (42/60 days) |
+| Momentum (prices only) | $94,008 | -5.99% | +4.22% | +4.15% | -5.99% | 26 | 49.0% ± 3.5 (776) | Too early to tell (42/60 days) |
+| Equal weight, whole list | $89,856 | -10.14% | +0.07% | – | -10.95% | 26 | – |  |
+| Buy & hold SPY | $89,790 | -10.21% | – | – | -11.19% | 1 | – |  |
 
 **Hit rate** is the share of up/down calls that were right, ± its 95% margin of error, with the number of graded calls in brackets. The **baseline** is the hit rate of always guessing the more common direction, never below 50%. No verdict is given before 60 graded trading days: calls on the same day move together, so a few weeks of good calls can be one lucky market move.
 
@@ -28,38 +28,44 @@ _Through the close on **2026-12-15**. Every account started with $100,000 of fak
 
 ## Holdings and next orders
 
-- **FinBERT reads the news (free AI)**: AMZN (75.14 sh), AVGO (55.88 sh), DIS (157.02 sh), LLY (13.54 sh), V (43.47 sh); cash $0
-- **Hybrid (news + momentum)**: COST (18.52 sh), DIS (148.75 sh), LLY (13.26 sh), V (45.78 sh), WMT (157.18 sh); cash $2,021
-- **News (word-list sentiment)**: COST (19.11 sh), DIS (155.80 sh), LLY (14.55 sh); cash $41,172
-- **Momentum (prices only)**: COST (18.95 sh), DIS (153.84 sh), LLY (13.07 sh), V (45.79 sh), WMT (147.22 sh); cash $1,059
-- **Equal weight, whole list**: AAPL (14.50 sh), AMD (8.48 sh), AMZN (19.37 sh), AVGO (14.19 sh), BA (26.93 sh), COST (5.19 sh), DIS (46.06 sh), GOOGL (14.05 sh), INTC (54.41 sh), JPM (15.27 sh), LLY (4.24 sh), META (6.57 sh), MSFT (9.17 sh), NFLX (70.47 sh), NVDA (22.15 sh), TSLA (13.46 sh), UNH (13.07 sh), V (12.62 sh), WMT (43.96 sh), XOM (28.55 sh); cash $48
+- **FinBERT reads the news (free AI)**: AMZN (75.14 sh), AVGO (55.88 sh), DIS (157.02 sh), LLY (13.54 sh), V (43.47 sh); cash $157
+  - next open: AMZN 20%, AVGO 20%, LLY 20%, TSLA 20%, V 20%
+- **Hybrid (news + momentum)**: COST (18.52 sh), DIS (148.75 sh), LLY (13.26 sh), V (45.78 sh), WMT (157.18 sh); cash $2,170
+  - next open: DIS 20%, LLY 20%, V 20%
+- **News (word-list sentiment)**: COST (19.11 sh), DIS (155.80 sh), LLY (14.55 sh); cash $41,328
+  - next open: COST 20%, DIS 20%, LLY 20%
+- **Momentum (prices only)**: COST (18.95 sh), DIS (153.84 sh), LLY (13.07 sh), V (45.79 sh), WMT (147.22 sh); cash $1,213
+  - next open: DIS 20%, LLY 20%, V 20%
+- **Equal weight, whole list**: AAPL (14.50 sh), AMD (8.48 sh), AMZN (19.37 sh), AVGO (14.19 sh), BA (26.93 sh), COST (5.19 sh), DIS (46.06 sh), GOOGL (14.05 sh), INTC (54.41 sh), JPM (15.27 sh), LLY (4.24 sh), META (6.57 sh), MSFT (9.17 sh), NFLX (70.47 sh), NVDA (22.15 sh), TSLA (13.46 sh), UNH (13.07 sh), V (12.62 sh), WMT (43.96 sh), XOM (28.55 sh); cash $94
+  - next open: AAPL 5%, AMD 5%, AMZN 5%, AVGO 5%, BA 5%, COST 5%, DIS 5%, GOOGL 5%, INTC 5%, JPM 5%, LLY 5%, META 5%, MSFT 5%, NFLX 5%, NVDA 5%, TSLA 5%, UNH 5%, V 5%, WMT 5%, XOM 5%
 - **Buy & hold SPY**: SPY (128.98 sh); cash $0
+  - next open: SPY 100%
 
 ## Strongest news signals
 
-- **LLY** (Eli Lilly) news score +0.20
-  - Is Eli Lilly Stock’s Winning Streak Skill Or Luck? _(Trefis; words +0.29)_
-  - S&P 500 Stock in Focus: Eli Lilly (NYSE:LLY) Extends Foundayo Pill Into Diabetes Care _(Kalkine Media; words +0.00)_
-  - Lilly’s Foundayo Pill Wins FDA Approval for Type 2 Diabetes _(AskTraders.com; words +0.89)_
-- **MSFT** (Microsoft) news score -0.18
-  - Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI” _(unknown; words +0.00)_
-  - Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India _(unknown; words -0.46)_
-  - IndiGo shares fall after Microsoft outage disrupts flights _(NewsBytes; words -0.69)_
-- **XOM** (ExxonMobil) news score -0.16
-  - Is ExxonMobil Stock’s Dividend Safe After Oil’s Drop? _(Trefis; words -0.34)_
-  - S&P 500 Stock in Focus: Exxon Mobil (NYSE:XOM) Steps Into Guyana's Roraima Area _(Kalkine Media; words +0.00)_
-  - Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo _(unknown; words +0.00)_
-- **AVGO** (Broadcom) news score +0.10
-  - Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI” _(TIKR.com; words +0.00)_
-  - Will Broadcom Stock Rejoin the $2 Trillion Club in 2027? _(The Motley Fool; words +0.00)_
-  - Broadcom Paid 544M Shares for VMware; Now Worth $191B _(FourWeekMBA; words +0.00)_
-- **NFLX** (Netflix) news score +0.07
-  - Netflix director Richard Barton sells $55,871 in stock By Investing.com _(Investing.com Nigeria; words +0.00)_
-  - Netflix stock rises 2.17% before Xetra _(ad-hoc-news.de; words +0.34)_
-  - S&P 500 Stock in Focus: Netflix (NASDAQ:NFLX) Details TV-Led Plans for Film and Sports _(Kalkine Media; words +0.00)_
-- **INTC** (Intel) news score +0.07
-  - Intel Stock (INTC): Revenue, Foundry, Government Stake and News, Tracked _(FourWeekMBA; words +0.00)_
-  - What Could Go Wrong With Intel Stock? _(Trefis; words +0.00)_
-  - What Is Intel (INTC) Telling Investors About Alleged Government Pressure? _(unknown; words +0.00)_
+- **BA** (Boeing) news score -0.22
+  - Prediction: Here's What a $2,500 Investment in Archer Aviation Will Be Worth in 5 Years Now That It Owns 3 Boeing Businesses _(unknown; words +0.00)_
+  - Is It Worth Investing in Boeing (BA) Based on Wall Street's Bullish Views? _(unknown; words +0.54)_
+  - How to Play Boeing Stock as 777X Engine Woes Drag On _(unknown; words +0.00)_
+- **LLY** (Eli Lilly) news score +0.16
+  - Wrapped Eli Lilly Tokenized Stock (xStock): Funding, Investors, Team and Key Events _(CryptoRank; words +0.00)_
+  - Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors _(unknown; words -0.34)_
+  - Foghorn says Eli Lilly terminated collaboration agreement _(TipRanks; words +0.00)_
+- **WMT** (Walmart) news score -0.14
+  - Walmart makes tough store decision about holiday hours _(unknown; words +0.00)_
+  - Bond-Rotation Warning Puts Walmart (NYSE: WMT), Costco (NASDAQ: COST), And Starbucks (NASDAQ: SBUX) Valuations Under Pressure _(Foreign Policy Journal; words -0.46)_
+  - Walmart, Target and more offer deals on Christmas dinner essentials _(Good Morning America; words +0.00)_
+- **TSLA** (Tesla) news score +0.10
+  - ‘No Demand… No Awareness’: Gary Black Has a Blunt Warning for Tesla Bulls Betting on Robotaxi _(Benzinga; words -0.46)_
+  - Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter _(unknown; words +0.00)_
+  - Tesla Stock (TSLA) Falls 0.7% to $363.56 (Dec 16) _(Gotrade; words -0.34)_
+- **AAPL** (Apple) news score +0.10
+  - Apple Pulls Back on Vision Pro as Stores and Engineers Shift Focus _(Briefs Finance; words -0.29)_
+  - MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing _(Mitrade; words +0.36)_
+  - Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock. _(unknown; words +0.00)_
+- **XOM** (ExxonMobil) news score -0.10
+  - Exxon, partners approve $13.8B Papua LNG project (XOM:NYSE) _(Seeking Alpha; words +0.00)_
+  - ExxonMobil stock: Iraq deal targets 970,000 barrels per day _(AD HOC NEWS; words +0.00)_
+  - Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron _(TIKR.com; words +0.29)_
 
 See `docs/index.html` for the chart and full tables.

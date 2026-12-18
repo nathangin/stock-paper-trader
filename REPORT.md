@@ -31,7 +31,7 @@ _Through the close on **2026-12-17**. Every account started with $100,000 of fak
 - **FinBERT reads the news (free AI)**: AMZN (75.14 sh), AVGO (55.88 sh), LLY (13.54 sh), TSLA (51.32 sh), V (43.47 sh); cash $737
   - next open: AMZN 20%, AVGO 20%, LLY 20%, TSLA 20%, V 20%
 - **Hybrid (news + momentum)**: DIS (148.75 sh), LLY (13.26 sh), V (45.78 sh); cash $39,413
-  - next open: AVGO 20%, DIS 20%, LLY 20%, V 20%
+  - next open: AVGO 20%, DIS 20%, LLY 20%, META 20%, V 20%
 - **News (word-list sentiment)**: COST (19.11 sh), DIS (155.80 sh), LLY (14.55 sh); cash $41,328
   - next open: DIS 20%, INTC 20%, LLY 20%
 - **Momentum (prices only)**: DIS (153.84 sh), LLY (13.07 sh), V (45.79 sh); cash $37,718
@@ -44,28 +44,28 @@ _Through the close on **2026-12-17**. Every account started with $100,000 of fak
 ## Strongest news signals
 
 - **INTC** (Intel) news score +0.18
+  - Intel vs Marvell Technology, Best Tech Stock Investment 2027 _(RS Web Solutions; words +0.00)_
+  - CGC Landran Inaugurates Agentic AI Lab in Collaboration with Intel India _(unknown; words +0.00)_
   - Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy. _(unknown; words +0.00)_
-  - Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm _(unknown; words +0.00)_
-  - Intel (NASDAQ:INTC) Stock Jumps 9.2% - Should You Buy? _(MarketBeat; words +0.46)_
-- **AMD** (AMD) news score +0.14
-  - AMD executive Norrod sold $4.17M of shares (Form 4) _(Quantisnow; words +0.00)_
-  - Advanced Micro Devices (AMD) CEO Su sold 40,000 shares for $16.4M at an average $410.88 under a 10b5-1 plan _(Quantisnow; words +0.00)_
-  - Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm _(unknown; words +0.00)_
 - **AVGO** (Broadcom) news score +0.13
-  - If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire? _(The Globe and Mail; words +0.00)_
-  - Anthropic Will Be “$60 Billion for Broadcom Alone” by Fiscal 2028, per Stephanie Link. Time to Buy Broadcom? _(TIKR.com; words +0.00)_
-  - Broadcom Stock Could Extend Rebound Into 2027 _(Forbes; words +0.38)_
+  - Elon Musk's 2-word answer changes the SpaceX and Broadcom story _(unknown; words +0.00)_
+  - Broadcom Stock Gets A Fresh AI Revenue Boost _(Simply Wall St; words +0.29)_
+  - Why Nvidia, AMD and Broadcom Stocks Are Sliding After Hours Following Thursday’s Rally — and What Wall Street Sees Next _(TipRanks; words +0.10)_
 - **LLY** (Eli Lilly) news score +0.13
+  - What Could Eli Lilly (LLY) Gain From Its New AI Drug Discovery Deal? _(unknown; words +0.34)_
   - NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly _(unknown; words +0.00)_
   - Novo gets US approval for next-gen obesity drug in race with Lilly _(Reuters; words +0.46)_
-  - 2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk _(unknown; words +0.00)_
-- **BA** (Boeing) news score -0.10
-  - Does Boeing (BA) Trade At A Discount As Orders Clash With Delays? _(Simply Wall St; words -0.38)_
-  - Boeing (NYSE:BA) Shares Up 1.2% - Should You Buy? _(MarketBeat; words +0.00)_
-  - Boeing (BA) Increases Yet Falls Behind Market: What Investors Need to Know _(unknown; words -0.34)_
-- **TSLA** (Tesla) news score +0.10
+- **TSLA** (Tesla) news score +0.12
+  - Tesla Stock (TSLA) Rises 3.4% as Tech Stocks Rebound (Dec 17) _(Gotrade; words +0.64)_
+  - Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why _(unknown; words +0.38)_
   - Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue _(TIKR.com; words +0.00)_
-  - Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening _(TIKR.com; words -0.76)_
-  - Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027. _(unknown; words +0.00)_
+- **META** (Meta) news score +0.11
+  - Meta Stock Rises 3.8% as Tech Stocks Rally (Dec 17) _(Gotrade; words +0.69)_
+  - Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It _(unknown; words +0.00)_
+  - Meta Platforms (NASDAQ:META) Shares Climb 3.8% - Here's What Happened _(MarketBeat; words +0.34)_
+- **AMD** (AMD) news score +0.11
+  - Ocular Therapeutix Stock In Focus After Fast Track Nod For Wet AMD Drug _(Yahoo Finance; words +0.00)_
+  - Micron Q1 results impact on US chip stocks: Nvidia, AMD, Intel fall up to 3% ; what should investors watch ahead? _(Livemint; words -0.34)_
+  - Advanced Micro Devices (AMD) Gets 20% Faster AI Math On Existing GPUs _(unknown; words +0.00)_
 
 See `docs/index.html` for the chart and full tables.

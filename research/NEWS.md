@@ -34,11 +34,11 @@ Each cell is the average daily **rank IC** between the news score and the next d
 
 | News weight | lexicon | finbert |
 |---:|---:|---:|
-| 0.0 | -0.0161 (-0.5) | -0.0161 (-0.5) |
-| 0.25 | -0.0150 (-0.5) | -0.0196 (-0.7) |
-| 0.5 | -0.0151 (-0.5) | -0.0191 (-0.6) |
-| 0.6 (hybrid) | -0.0127 (-0.4) | -0.0185 (-0.6) |
-| 0.75 | -0.0194 (-0.6) | -0.0160 (-0.5) |
+| 0.0 | -0.0152 (-0.5) | -0.0152 (-0.5) |
+| 0.25 | -0.0142 (-0.5) | -0.0186 (-0.6) |
+| 0.5 | -0.0144 (-0.5) | -0.0182 (-0.6) |
+| 0.6 (hybrid) | -0.0120 (-0.4) | -0.0176 (-0.6) |
+| 0.75 | -0.0187 (-0.6) | -0.0153 (-0.5) |
 | 1.0 | +0.0201 (+0.5) | -0.0057 (-0.2) |
 
 ## Trading it
@@ -47,7 +47,7 @@ Each cell is the average daily **rank IC** between the news score and the next d
 |---|---:|---:|---:|---:|
 | News strategy, lexicon | -1.78% | -0.19 | -10.4% | 26.2x |
 | News strategy, finbert | +2.11% | 0.39 | -9.3% | 41.8x |
-| Equal weight universe (buy & hold) | -3.16% | -0.32 | -11.4% | 1.2x |
+| Equal weight universe (buy & hold) | -2.97% | -0.29 | -11.4% | 1.2x |
 | SPY buy & hold | -3.69% | -0.39 | -11.6% | 1.2x |
 
 About 60 trading days is a small sample: a Sharpe ratio over a few months is mostly noise. Use the IC t-statistics to judge the signal, and the live accounts to judge the bot.

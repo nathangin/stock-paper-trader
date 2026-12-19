@@ -43,29 +43,29 @@ _Through the close on **2026-12-18**. Every account started with $100,000 of fak
 
 ## Strongest news signals
 
-- **V** (Visa) news score +0.20
-  - What Visa (V) Got for Roughly $2.4 Billion _(unknown; words +0.00)_
-  - Visa (NYSE:V) Shares Climb 1% on Analyst Upgrade _(MarketBeat; words +0.80)_
-  - Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments _(unknown; words +0.46)_
-- **XOM** (ExxonMobil) news score +0.20
+- **XOM** (ExxonMobil) news score +0.21
   - ExxonMobil (NYSE:XOM) Stock Price Up 2.8% Following Analyst Upgrade _(MarketBeat; words +0.64)_
+  - ExxonMobil Holdings Corp. stock outperforms competitors on strong trading day _(MarketWatch; words +0.34)_
   - Exxon Mobil Shares Rise After Mizuho Securities Upgrade _(marketscreener.com; words +0.80)_
-  - Learn Why The Bull Case For ExxonMobil Stock Could Change Following Papua LNG Approval _(Simply Wall St; words +0.46)_
-- **LLY** (Eli Lilly) news score +0.17
+- **LLY** (Eli Lilly) news score +0.19
+  - FDA Approval for TRULICITY issued to ELI LILLY AND CO _(Quantisnow; words +0.76)_
   - FDA Approval for MOUNJARO issued to ELI LILLY AND CO _(Quantisnow; words +0.76)_
   - Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside _(unknown; words +0.24)_
-  - Eli Lilly (LLY) Could Be 10% Undervalued As AI Research Deal Meets Valuation Gap _(unknown; words +0.00)_
-- **AMD** (AMD) news score +0.11
-  - AMD stock rises 1.1% as Lux debut as first Genesis Mission system _(Traders Union; words +0.34)_
-  - Mubadala Paid $622M for AMD in 2007; It’d Be $24.9B Now _(FourWeekMBA; words +0.00)_
-  - Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening _(TIKR.com; words +0.00)_
-- **AVGO** (Broadcom) news score +0.11
+- **V** (Visa) news score +0.17
+  - Is $100,000 enough to obtain an E-2 visa in 2027 _(FinancialContent; words +0.00)_
+  - What Visa (V) Got for Roughly $2.4 Billion _(unknown; words +0.00)_
+  - Visa (NYSE:V) Shares Climb 1% on Analyst Upgrade _(MarketBeat; words +0.80)_
+- **AVGO** (Broadcom) news score +0.10
+  - ‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal _(unknown; words +0.00)_
   - Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report? _(unknown; words +0.46)_
   - Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening _(unknown; words +0.00)_
-  - Anthropic Overtakes Meta, TSMC and Broadcom Ahead of Nasdaq 100 Inclusion _(Benzinga; words +0.00)_
+- **AMD** (AMD) news score +0.10
+  - Wells Fargo rethinks AMD, Micron stocks ahead of 2027 _(unknown; words +0.00)_
+  - AMD stock rises 1.1% as Lux debut as first Genesis Mission system _(Traders Union; words +0.34)_
+  - Mubadala Paid $622M for AMD in 2007; It’d Be $24.9B Now _(FourWeekMBA; words +0.00)_
 - **INTC** (Intel) news score +0.09
+  - Chip Stocks Roar Back: AMD, Intel Power SOXX Toward Best Month Since June _(Stocktwits; words +0.00)_
   - What Intel (INTC) Told UBS About Server Chip Demand _(unknown; words +0.00)_
   - Is Intel Undervalued? Intel Stock (NASDAQ:INTC) Slips _(TipRanks; words -0.29)_
-  - Nvidia Paid $5B for Intel Shares; They’d Be $12.6B Now _(FourWeekMBA; words +0.00)_
 
 See `docs/index.html` for the chart and full tables.

@@ -103,12 +103,12 @@ _ANALYST = re.compile(
     r"upgrades?|upgraded|downgrades?|downgraded|double-upgrade|coverage|forecasts? (?:strong|for)|"
     r"issues \w+ forecast|expectations for|analysts? says?|strategists?|bullish|bearish|stance|favou?rite stock|"
     r"top pick|sees (?:[$€£]|USD |EUR )?\d+|sees (?:scope|potential)|upside|downside|(?:negative|positive) watch|"
-    r"turns? (?:cautious|constructive))\b",
+    r"turns? (?:cautious|constructive)|report (?:links|finds|shows)|(?:study|research|survey) finds)\b",
     re.I)
 _COMMENTARY = re.compile(r"\b(?:says?|said|warns?|warning|expects?|projects?|predicts?|flags?|forecasts?|sees?|"
                          r"weighs in|insists?|according to)\b", re.I)
 _MARKETS = re.compile(r"\b(?:stocks?|bitcoin|btc|crypto|gold|bonds|yields?|sell-?off|rally|rebound|"
-                      r"market volatility|volatility)\b", re.I)
+                      r"market volatility|volatility|the fed|dow|recession|economy)\b", re.I)
 
 
 def _broker_patterns(ticker, names):
@@ -118,7 +118,7 @@ def _broker_patterns(ticker, names):
     own = re.compile(
         r"\(" + t + r"\)|\b\w+:\s?" + t + r"\b|\$" + t + r"\b|\b" + t + r" (?:stock|shares)\b"
         r"|\b" + name + r"(?: & Co\.?)?(?:'s|’s)?\s+(?:\(\w+:\s?" + t + r"\)\s+)?(?:stocks?|shares|q[1-4]|"
-        r"(?:first|second|third|fourth)[- ]quarter|earnings|profit|revenue|results|ceo|dimon)\b"
+        r"(?:first|second|third|fourth)[- ]quarter|earnings|earn(?:s|ed)|profit|revenue|results|ceo|dimon)\b"
         r"|\b(?:upgrades?|downgrades?|upgraded|downgraded|reiterates|initiates|starts|resumes|rates)\s+" + name + r"\b",
         re.I)
     # the fund words are case-sensitive so that "JPMorgan to fund" stays news
@@ -147,7 +147,8 @@ _LAW_AD = re.compile(
     r"levi & korsinsky|bragar eagel|glancy prongay|kessler topaz|schall law|gross law firm|portnoy law|kahn swick|"
     r"johnson fistel|holzer & holzer|bernstein liebhard|berger montague|block & leviton|claimsfiler|"
     r"law offices of)\b"
-    r"|\b(?:a leading law firm|secure counsel|lead plaintiff deadline|class action (?:lawsuit )?deadline|"
+    r"|\b(?:a leading law firm|secure counsel|seeking to lead the (?:case|class action|lawsuit)|"
+    r"lead plaintiff deadline|class action (?:lawsuit )?deadline|"
     r"(?:investors|shareholders|stockholders) who "
     r"lost money|(?:shareholder|investor) alert|opportunity (?:for investors|to lead)|investors with (?:substantial )?"
     r"losses|reminds (?:\S+ ){1,6}investors|contact the firm)\b",

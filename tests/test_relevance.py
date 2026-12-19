@@ -176,3 +176,23 @@ def test_research_funds_and_retail_bystanders_are_offtopic(ticker, title):
 
 def test_a_retailers_own_recall_is_news():
     assert kind("COST", "Costco recalls Kirkland Signature cold brew over packaging defect") == "news"
+
+
+# Real headlines from Dec 13-19 2026.
+def test_lead_the_case_ads_are_junk():
+    assert kind("BA", "A securities fraud class action against Boeing sets a Feb. 2, 2027 deadline for investors "
+                      "seeking to lead the case.") == "junk"
+
+
+@pytest.mark.parametrize("title", [
+    "Dave Ramsey Warns About Sports Betting as JPMorgan Report Links Legalization to 25% Higher Bankruptcy Risk",
+    "The Dow Plunged 3,000 Points in 4 Days. JPMorgan Warns the Fed Could Make It Worse. Here's What to Do Now.",
+    "JPMorgan Warns the K-Shaped US Economy Could Spark a Broader Macro Shock",
+])
+def test_bank_research_and_macro_calls_are_not_bank_news(title):
+    assert kind("JPM", title) == "offtopic"
+
+
+def test_the_banks_own_profits_are_its_news():
+    assert kind("JPM", "JPMorgan Chase Earned a Profit in Both 2008 and 2009. History Says That's the Bank to Own If a "
+                       "Recession Hits.") in ("news", "opinion")

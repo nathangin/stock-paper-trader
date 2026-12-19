@@ -78,6 +78,13 @@ because one headline carries several companies' opposite moves; a retailer that 
 product is off-topic; and the word list now reads "dives", "nose-dives", "torpedoed" and "moves lower"
 (68 headlines rescored), while "deep dive", "yields dive" and the "Dive Deposits" newsletter stay neutral.
 
+From Dec 13-19, checked against 41,318 stored headlines: a company winning a case reads as good news
+("UnitedHealth defeats DOJ's $2.1 billion Medicare fraud case", "judge throws out fraud case against
+Boeing"; 11 headlines), unless it only asks for a dismissal or "fails to defeat" one; "suspends shipments"
+reads as bad news and the 737 MAX crashes as history; JPMorgan's research reports and calls on the Fed,
+the Dow or a recession count as research (7). "Outages" was tried and left out: for Costco and Walmart
+the tech outages of November were good news (panic buying), so the word reads both ways.
+
 The filter runs again on stored headlines on every run, so each fix applies to
 the whole history at once.
 

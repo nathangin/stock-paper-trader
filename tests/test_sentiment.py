@@ -144,3 +144,28 @@ def test_dives_and_moves_lower_are_bad_news(text):
 ])
 def test_history_and_names_are_not_moves(text):
     assert score_text(text) == 0
+
+
+# Real headlines from Dec 13-19 2026: a company winning a case is good news.
+@pytest.mark.parametrize("text", [
+    "UnitedHealth defeats DOJ’s $2.1 billion Medicare fraud case",
+    "Judge throws out DOJ's $2.1 billion Medicare case against UnitedHealth",
+    "Boeing Beats 737 MAX Fraud Suit From A Investment Fund That Never Bought Its Stock",
+    "Boeing 737 Max Fraud Lawsuit Tossed for Good After Investor Never Bought Stock",
+])
+def test_legal_wins_are_good_news(text):
+    assert score_text(text) > 0
+
+
+@pytest.mark.parametrize("text", [
+    "Court Rejects Meta’s Attempt to Dismiss Consumer Fraud Case",
+    "Tesla fails to defeat Autopilot lawsuit",
+    "Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny",
+])
+def test_legal_losses_and_halted_shipments_stay_bad_news(text):
+    assert score_text(text) < 0
+
+
+def test_asking_for_a_dismissal_is_not_a_win_and_old_crashes_are_history():
+    assert score_text("Dive Deposits: New venue, but JPMorgan still wants Trump suit tossed") == 0
+    assert score_text("Boeing board to meet with 737 MAX crash victims’ families under DOJ agreement (BA)") == 0

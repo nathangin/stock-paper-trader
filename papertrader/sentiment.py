@@ -67,6 +67,9 @@ PHRASES = {
     "payments dive": 0.0, "utility dive": 0.0, "healthcare dive": 0.0, "supply chain dive": 0.0, "cfo dive": 0.0,
     "moves lower": -0.6, "move lower": -0.6, "heads lower": -0.6, "trades lower": -0.5, "trade lower": -0.5,
     "creeps lower": -0.4, "drifts lower": -0.4,
+    "suspends shipments": -1.5, "halts shipments": -1.5, "suspends sales": -1.5,
+    # the 2018-19 737 MAX plane crashes are history, not a stock crash
+    "737 max crash": 0.0, "737 max crashes": 0.0, "max 8 crashes": 0.0, "crash victims": 0.0,
     # history lessons are not news ("The Advice Amazon Got During the Dot-Com Crash")
     "dot-com crash": 0.0, "dotcom crash": 0.0, "dot-com bubble": 0.0, "dotcom bubble": 0.0,
     # direction words whose meaning flips with the subject ("costs surged" is bad news)
@@ -167,10 +170,31 @@ def score_text(text):
     return math.tanh(_weights(lowered) / 2)
 
 
+# A company winning a case is good news, and the case words inside don't count against it: "UnitedHealth
+# defeats DOJ's $2.1 billion Medicare fraud case", "Boeing Beats 737 MAX Fraud Suit", "judge throws out
+# fraud case against Boeing", "fraud lawsuit tossed". "Fails to defeat ..." still reads as a loss.
+_LEGAL = r"(?:case|cases|suit|suits|lawsuit|lawsuits|charges|claims|complaint)"
+_LEGAL_WIN = re.compile(
+    r"(?<![a-z0-9])(?:defeats?|defeated|beats|escapes?|escaped|fends off|wins dismissal of)\s+(?:[^\s,;]+\s+){0,6}?"
+    + _LEGAL + r"(?![a-z0-9])"
+    r"|(?<![a-z0-9])(?:throws?|threw|tosses|tossed) out\s+(?:[^\s,;]+\s+){0,5}?" + _LEGAL + r"(?![a-z0-9])"
+    r"|(?<![a-z0-9])(?:[^\s,;]+\s+){0,3}?" + _LEGAL + r"\s+(?:[^\s,;]+\s+){0,3}?(?:is\s+|was\s+)?"
+    r"(?:tossed|dismissed|thrown out)(?![a-z0-9])")
+LEGAL_WIN = 1.5
+_SEEKS = {"wants", "want", "seeks", "seek", "seeking", "asks", "ask", "asking", "urges", "bid", "tries", "trying",
+          "attempt", "attempts", "motion", "moves", "hopes"}
+
+
 def _weights(lowered):
     """Sum of term weights in an already lower-cased piece of text."""
     lowered = " " + lowered + " "
     total = 0.0
+    for m in _LEGAL_WIN.finditer(lowered):
+        before = _TOKEN.findall(lowered[: m.start()])
+        if _SEEKS & set(before[-3:] + _TOKEN.findall(m.group(0))):
+            continue   # "JPMorgan still wants Trump suit tossed": asked for, not won
+        total += -LEGAL_WIN if _negated(before, len(before)) else LEGAL_WIN
+    lowered = _LEGAL_WIN.sub(" ", lowered)
     for phrase in _PHRASES_LONGEST_FIRST:
         pattern = re.compile(r"(?<![a-z0-9])" + re.escape(phrase) + r"(?![a-z0-9])")
         for m in pattern.finditer(lowered):

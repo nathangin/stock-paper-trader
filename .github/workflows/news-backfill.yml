@@ -67,6 +67,11 @@ jobs:
             echo "Nothing changed"
           else
             git commit -m "News research $(date -u +%F)"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push
+            # retry, so a dropped connection doesn't lose the run's results (Dec 18: one push couldn't reach github.com)
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin "${GITHUB_REF_NAME}" && git push; then break; fi
+              if [ "$i" = 5 ]; then exit 1; fi
+              echo "push failed (attempt $i); retrying"
+              sleep $((i * 10))
+            done
           fi

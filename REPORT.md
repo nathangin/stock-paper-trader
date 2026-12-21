@@ -33,7 +33,7 @@ _Through the close on **2026-12-18**. Every account started with $100,000 of fak
 - **Hybrid (news + momentum)**: AVGO (49.45 sh), DIS (148.75 sh), LLY (13.26 sh), META (26.84 sh), V (45.78 sh); cash $1,277
   - next open: AVGO 20%, DIS 20%, LLY 20%, META 20%, V 20%
 - **News (word-list sentiment)**: DIS (155.80 sh), INTC (349.98 sh), LLY (14.55 sh); cash $40,953
-  - next open: INTC 20%, LLY 20%, V 20%, XOM 20%
+  - next open: DIS 20%, INTC 20%, LLY 20%
 - **Momentum (prices only)**: DIS (153.84 sh), LLY (13.07 sh), V (45.79 sh); cash $37,718
   - next open: AVGO 20%, DIS 20%, LLY 20%, META 20%, V 20%
 - **Equal weight, whole list**: AAPL (14.50 sh), AMD (8.48 sh), AMZN (19.37 sh), AVGO (14.19 sh), BA (26.93 sh), COST (5.19 sh), DIS (46.06 sh), GOOGL (14.05 sh), INTC (54.41 sh), JPM (15.27 sh), LLY (4.24 sh), META (6.57 sh), MSFT (9.17 sh), NFLX (70.47 sh), NVDA (22.15 sh), TSLA (13.46 sh), UNH (13.07 sh), V (12.62 sh), WMT (43.96 sh), XOM (28.55 sh); cash $94
@@ -43,29 +43,29 @@ _Through the close on **2026-12-18**. Every account started with $100,000 of fak
 
 ## Strongest news signals
 
-- **XOM** (ExxonMobil) news score +0.21
-  - ExxonMobil (NYSE:XOM) Stock Price Up 2.8% Following Analyst Upgrade _(MarketBeat; words +0.64)_
-  - ExxonMobil Holdings Corp. stock outperforms competitors on strong trading day _(MarketWatch; words +0.34)_
-  - Exxon Mobil Shares Rise After Mizuho Securities Upgrade _(marketscreener.com; words +0.80)_
-- **LLY** (Eli Lilly) news score +0.19
-  - FDA Approval for TRULICITY issued to ELI LILLY AND CO _(Quantisnow; words +0.76)_
-  - FDA Approval for MOUNJARO issued to ELI LILLY AND CO _(Quantisnow; words +0.76)_
-  - Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside _(unknown; words +0.24)_
-- **V** (Visa) news score +0.17
-  - Is $100,000 enough to obtain an E-2 visa in 2027 _(FinancialContent; words +0.00)_
-  - What Visa (V) Got for Roughly $2.4 Billion _(unknown; words +0.00)_
-  - Visa (NYSE:V) Shares Climb 1% on Analyst Upgrade _(MarketBeat; words +0.80)_
-- **AVGO** (Broadcom) news score +0.10
-  - ‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal _(unknown; words +0.00)_
-  - Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report? _(unknown; words +0.46)_
-  - Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening _(unknown; words +0.00)_
-- **AMD** (AMD) news score +0.10
-  - Wells Fargo rethinks AMD, Micron stocks ahead of 2027 _(unknown; words +0.00)_
-  - AMD stock rises 1.1% as Lux debut as first Genesis Mission system _(Traders Union; words +0.34)_
-  - Mubadala Paid $622M for AMD in 2007; It’d Be $24.9B Now _(FourWeekMBA; words +0.00)_
-- **INTC** (Intel) news score +0.09
-  - Chip Stocks Roar Back: AMD, Intel Power SOXX Toward Best Month Since June _(Stocktwits; words +0.00)_
-  - What Intel (INTC) Told UBS About Server Chip Demand _(unknown; words +0.00)_
-  - Is Intel Undervalued? Intel Stock (NASDAQ:INTC) Slips _(TipRanks; words -0.29)_
+- **LLY** (Eli Lilly) news score +0.14
+  - Eli Lilly’s CEO, David Ricks, Just Announced Great News for Investors _(unknown; words +0.00)_
+  - Why Eli Lilly Stock Looks Risky and a Tough Competitor Seems to Be a Better Choice _(Barchart.com; words +0.00)_
+  - The FDA Approved Novo’s Glemway, and Novo’s Stock Still Fell. That’s Good News for Eli Lilly _(TIKR.com; words +0.15)_
+- **V** (Visa) news score +0.08
+  - Visa (V) Has Everyone Asking The Same Question _(Simply Wall St; words +0.00)_
+  - Visa (V) Could Be 76% Overvalued Following Governance Pressure at $428 _(JournalArta; words +0.00)_
+  - Visa (V) Could Be 76% Overvalued Following Governance Pressure _(unknown; words +0.00)_
+- **AMZN** (Amazon) news score +0.08
+  - Amazon Plans 20,000 AI Glasses for Drivers as Wearable AI Gains Momentum _(Coinpaper; words +0.50)_
+  - Amazon's Drone Pact, Cloud Expansion and a Raised Target Give the Stock a Lift _(AD HOC NEWS; words +0.46)_
+  - 63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon _(TIKR.com; words +0.00)_
+- **AVGO** (Broadcom) news score +0.06
+  - Broadcom's Jalapeño Financing Puts Balance Sheet on the Line as Wall Street Backs the Custom-Chip S _(AD HOC NEWS; words +0.00)_
+  - Broadcom stock sets December 21 ex-date for 0.72 USD dividend _(AD HOC NEWS; words +0.00)_
+  - Goldman Sachs Replaces Broadcom with Microsoft as Top Pick, Sets $640 Target _(BigGo Finance; words +0.00)_
+- **INTC** (Intel) news score +0.06
+  - Top AI stocks of 2026: Up to 111% returns; Micron to Intel - 5 chip stocks that outperformed in 2026 / List _(Livemint; words +0.00)_
+  - Intel Shares Drop Over 60% From 52-Week High: Is Turnaround Story Losing Appeal? _(TradingKey; words +0.15)_
+  - Intel Stock Has Rallied About 15% in 3 Days. Here's Where I Stand on It Now. _(unknown; words +0.46)_
+- **NVDA** (Nvidia) news score -0.05
+  - Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs _(unknown; words +0.00)_
+  - AI Investing Without Nvidia Stock? New ETF Targets the AI Infrastructure Debt Market _(Coinpaper; words +0.00)_
+  - Tokenized Nvidia stock gains 46,800 holders in 30 days, Token Terminal data shows _(Crypto Briefing; words +0.34)_
 
 See `docs/index.html` for the chart and full tables.

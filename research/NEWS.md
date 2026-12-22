@@ -47,7 +47,7 @@ Each cell is the average daily **rank IC** between the news score and the next d
 |---|---:|---:|---:|---:|
 | News strategy, lexicon | +0.57% | 0.16 | -10.4% | 26.2x |
 | News strategy, finbert | +3.71% | 0.62 | -9.3% | 41.5x |
-| Equal weight universe (buy & hold) | -0.49% | 0.03 | -11.4% | 1.2x |
+| Equal weight universe (buy & hold) | -0.48% | 0.03 | -11.4% | 1.2x |
 | SPY buy & hold | -2.03% | -0.17 | -11.6% | 1.2x |
 
 About 60 trading days is a small sample: a Sharpe ratio over a few months is mostly noise. Use the IC t-statistics to judge the signal, and the live accounts to judge the bot.

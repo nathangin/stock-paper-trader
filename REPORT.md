@@ -43,29 +43,29 @@ _Through the close on **2026-12-21**. Every account started with $100,000 of fak
 
 ## Strongest news signals
 
-- **XOM** (ExxonMobil) news score +0.16
+- **XOM** (ExxonMobil) news score +0.15
   - ExxonMobil (NYSE:XOM) Shares Climb 1% After Analyst Upgrade _(MarketBeat; words +0.80)_
   - ExxonMobil Holdings Corp. stock underperforms Monday when compared to competitors despite daily gains _(MarketWatch; words +0.00)_
   - ExxonMobil Wins First Bacalhau Cargo Since Brazilian Field Shutdown _(PrimeXBT; words +0.38)_
-- **GOOGL** (Alphabet) news score +0.14
-  - Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost? _(unknown; words +0.00)_
-  - GOOG Stock $288: Helium Reviews, Then a $396M Army Deal _(FinanceFeeds; words +0.00)_
-  - Wall St closes higher for fourth straight day as Alphabet, Meta climb _(Reuters; words +0.34)_
-- **V** (Visa) news score +0.12
-  - Visa and Ubisoft expand strategic partnership, bringing fresh gaming experiences and rewards to Asia Pacific _(unknown; words +0.29)_
-  - Visa (NYSE:V) Stock Price Up 1% on Analyst Upgrade _(MarketBeat; words +0.64)_
-  - Give the Gift of Dining Out with the New OpenTable Visa Gift Card _(unknown; words +0.00)_
-- **LLY** (Eli Lilly) news score +0.12
-  - Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy? _(unknown; words +0.00)_
-  - Eli Lilly (LLY) Won the Vote Overwhelmingly. Why Did It Still Lose? _(unknown; words +0.00)_
-  - Eli Lilly (LLY) Stock Could Trade At A Discount To Fair Value _(Simply Wall St; words +0.00)_
+- **AMZN** (Amazon) news score +0.14
+  - Vistra Stock Gains 6.5% on Amazon Deal as Analysts Reaffirm Buy Ratings _(TipRanks; words +0.34)_
+  - XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle _(unknown; words +0.00)_
+  - Amazon Stock on 12/21: Highest Close Since November 10 _(AktienCheck.de; words +0.00)_
 - **TSLA** (Tesla) news score +0.12
   - The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety _(unknown; words +0.00)_
   - Buffett Never Bought Tesla, Yet Berkshire Still Owns a Slice of SpaceX Through Alphabet _(BigGo Finance; words +0.00)_
   - A $40 Million Reason to Buy Tesla Stock Today _(Barchart.com; words +0.00)_
-- **AMZN** (Amazon) news score +0.11
-  - Amazon-backed Indian insurer Acko seeks $135 million in IPO issue _(Reuters; words +0.00)_
-  - Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner _(TIKR.com; words +0.00)_
-  - Cathie Wood Adds Archer After Air Taxi Stock’s Brutal Year, Trims Nvidia, Amazon, Palantir and Meta _(Benzinga; words +0.00)_
+- **V** (Visa) news score +0.12
+  - MoonPay rolls out stablecoin-powered Visa card service _(unknown; words +0.00)_
+  - Visa and Ubisoft expand strategic partnership, bringing fresh gaming experiences and rewards to Asia Pacific _(unknown; words +0.29)_
+  - Visa (NYSE:V) Stock Price Up 1% on Analyst Upgrade _(MarketBeat; words +0.64)_
+- **GOOGL** (Alphabet) news score +0.11
+  - Alphabet shares rally: How Google's Gemini Helium AI model is changing the game _(The Economic Times; words +0.46)_
+  - Dan Ives Sees Amazon, Meta, Microsoft and Google Leading 2027 AI Trade, Bets on Magnificent 7 Comeback _(Benzinga; words +0.00)_
+  - Alphabet Stock GOOG Extends Higher With $400 Wall Street Target, Huge Army Contracts and Gemini Launch _(FXLeaders; words +0.20)_
+- **LLY** (Eli Lilly) news score +0.11
+  - Eli Lilly and Co. stock up 2.06% at EUR 1,247.20 premarket _(AD HOC NEWS; words +0.00)_
+  - Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy? _(unknown; words +0.00)_
+  - Eli Lilly (LLY) Won the Vote Overwhelmingly. Why Did It Still Lose? _(unknown; words +0.00)_
 
 See `docs/index.html` for the chart and full tables.

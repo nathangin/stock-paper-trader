@@ -1,9 +1,15 @@
 {
   "benchmark": {
     "cash": 1.4551915228366852e-11,
-    "last_processed": "2026-12-22",
+    "last_processed": "2026-12-23",
     "name": "benchmark",
-    "pending": null,
+    "pending": {
+      "decided_at": "2026-12-24T07:27:56.856774+00:00",
+      "decided_on": "2026-12-23",
+      "targets": {
+        "SPY": 1.0
+      }
+    },
     "positions": {
       "SPY": 128.9810911987985
     },
@@ -14,9 +20,34 @@
   },
   "equal_weight": {
     "cash": 104.04980425304794,
-    "last_processed": "2026-12-22",
+    "last_processed": "2026-12-23",
     "name": "equal_weight",
-    "pending": null,
+    "pending": {
+      "decided_at": "2026-12-24T07:27:56.856774+00:00",
+      "decided_on": "2026-12-23",
+      "targets": {
+        "AAPL": 0.05,
+        "AMD": 0.05,
+        "AMZN": 0.05,
+        "AVGO": 0.05,
+        "BA": 0.05,
+        "COST": 0.05,
+        "DIS": 0.05,
+        "GOOGL": 0.05,
+        "INTC": 0.05,
+        "JPM": 0.05,
+        "LLY": 0.05,
+        "META": 0.05,
+        "MSFT": 0.05,
+        "NFLX": 0.05,
+        "NVDA": 0.05,
+        "TSLA": 0.05,
+        "UNH": 0.05,
+        "V": 0.05,
+        "WMT": 0.05,
+        "XOM": 0.05
+      }
+    },
     "positions": {
       "AAPL": 14.502114275911048,
       "AMD": 8.475332542075687,
@@ -46,9 +77,19 @@
   },
   "finbert": {
     "cash": 643.7656877240215,
-    "last_processed": "2026-12-22",
+    "last_processed": "2026-12-23",
     "name": "finbert",
-    "pending": null,
+    "pending": {
+      "decided_at": "2026-12-24T07:27:56.856774+00:00",
+      "decided_on": "2026-12-23",
+      "targets": {
+        "AMZN": 0.2,
+        "AVGO": 0.2,
+        "LLY": 0.2,
+        "TSLA": 0.2,
+        "V": 0.2
+      }
+    },
     "positions": {
       "AMZN": 75.1350635328183,
       "AVGO": 50.61308523020966,
@@ -63,9 +104,19 @@
   },
   "hybrid": {
     "cash": 1312.7753635485287,
-    "last_processed": "2026-12-22",
+    "last_processed": "2026-12-23",
     "name": "hybrid",
-    "pending": null,
+    "pending": {
+      "decided_at": "2026-12-24T07:27:56.856774+00:00",
+      "decided_on": "2026-12-23",
+      "targets": {
+        "AVGO": 0.2,
+        "DIS": 0.2,
+        "LLY": 0.2,
+        "META": 0.2,
+        "V": 0.2
+      }
+    },
     "positions": {
       "AVGO": 49.45071624940093,
       "DIS": 148.7503512851868,
@@ -80,9 +131,19 @@
   },
   "momentum": {
     "cash": 0.0,
-    "last_processed": "2026-12-22",
+    "last_processed": "2026-12-23",
     "name": "momentum",
-    "pending": null,
+    "pending": {
+      "decided_at": "2026-12-24T07:27:56.856774+00:00",
+      "decided_on": "2026-12-23",
+      "targets": {
+        "AVGO": 0.2,
+        "DIS": 0.2,
+        "LLY": 0.2,
+        "META": 0.2,
+        "V": 0.2
+      }
+    },
     "positions": {
       "AVGO": 47.86512071348672,
       "DIS": 153.84291434561973,
@@ -97,9 +158,16 @@
   },
   "news": {
     "cash": 40767.6863085324,
-    "last_processed": "2026-12-22",
+    "last_processed": "2026-12-23",
     "name": "news",
-    "pending": null,
+    "pending": {
+      "decided_at": "2026-12-24T07:27:56.856774+00:00",
+      "decided_on": "2026-12-23",
+      "targets": {
+        "DIS": 0.2,
+        "XOM": 0.2
+      }
+    },
     "positions": {
       "DIS": 155.79541009518624,
       "LLY": 14.545045601534786,

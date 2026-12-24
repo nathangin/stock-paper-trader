@@ -1,15 +1,15 @@
 # Paper trading report
 
-_Through the close on **2026-12-22**. Every account started with $100,000 of fake money. This file is rewritten by every run._
+_Through the close on **2026-12-23**. Every account started with $100,000 of fake money. This file is rewritten by every run._
 
 | Strategy | Equity | Return | vs SPY | vs equal weight | Max drawdown | Trades | Hit rate | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| FinBERT reads the news (free AI) | $100,084 | +0.08% | +6.10% | +5.15% | -8.23% | 66 | 53.2% ± 3.6 (724) | Too early to tell (46/60 days) |
-| Hybrid (news + momentum) | $97,465 | -2.54% | +3.48% | +2.53% | -5.45% | 31 | 49.9% ± 3.5 (763) | Too early to tell (46/60 days) |
-| News (word-list sentiment) | $100,758 | +0.76% | +6.77% | +5.82% | -6.76% | 42 | 52.2% ± 4.4 (502) | Too early to tell (46/60 days) |
-| Momentum (prices only) | $95,343 | -4.66% | +1.35% | +0.41% | -6.12% | 30 | 47.9% ± 3.4 (847) | Too early to tell (46/60 days) |
-| Equal weight, whole list | $94,937 | -5.06% | +0.95% | – | -10.95% | 26 | – |  |
-| Buy & hold SPY | $93,989 | -6.01% | – | – | -11.19% | 1 | – |  |
+| FinBERT reads the news (free AI) | $100,955 | +0.95% | +6.23% | +5.16% | -8.23% | 66 | 53.2% ± 3.6 (724) | Too early to tell (46/60 days) |
+| Hybrid (news + momentum) | $98,553 | -1.45% | +3.82% | +2.75% | -5.45% | 31 | 49.9% ± 3.5 (763) | Too early to tell (46/60 days) |
+| News (word-list sentiment) | $101,367 | +1.37% | +6.64% | +5.57% | -6.76% | 42 | 52.2% ± 4.4 (502) | Too early to tell (46/60 days) |
+| Momentum (prices only) | $96,429 | -3.57% | +1.70% | +0.63% | -6.12% | 30 | 47.9% ± 3.4 (847) | Too early to tell (46/60 days) |
+| Equal weight, whole list | $95,799 | -4.20% | +1.07% | – | -10.95% | 26 | – |  |
+| Buy & hold SPY | $94,729 | -5.27% | – | – | -11.19% | 1 | – |  |
 
 **Hit rate** is the share of up/down calls that were right, ± its 95% margin of error, with the number of graded calls in brackets. The **baseline** is the hit rate of always guessing the more common direction, never below 50%. No verdict is given before 60 graded trading days: calls on the same day move together, so a few weeks of good calls can be one lucky market move.
 
@@ -29,37 +29,43 @@ _Through the close on **2026-12-22**. Every account started with $100,000 of fak
 ## Holdings and next orders
 
 - **FinBERT reads the news (free AI)**: AMZN (75.14 sh), AVGO (50.61 sh), LLY (15.17 sh), TSLA (51.32 sh), V (43.47 sh); cash $644
+  - next open: AMZN 20%, AVGO 20%, LLY 20%, TSLA 20%, V 20%
 - **Hybrid (news + momentum)**: AVGO (49.45 sh), DIS (148.75 sh), LLY (13.26 sh), META (26.84 sh), V (45.78 sh); cash $1,313
+  - next open: AVGO 20%, DIS 20%, LLY 20%, META 20%, V 20%
 - **News (word-list sentiment)**: DIS (155.80 sh), LLY (14.55 sh), XOM (127.17 sh); cash $40,768
+  - next open: DIS 20%, XOM 20%
 - **Momentum (prices only)**: AVGO (47.87 sh), DIS (153.84 sh), LLY (13.07 sh), META (26.00 sh), V (45.79 sh); cash $0
+  - next open: AVGO 20%, DIS 20%, LLY 20%, META 20%, V 20%
 - **Equal weight, whole list**: AAPL (14.50 sh), AMD (8.48 sh), AMZN (19.37 sh), AVGO (14.19 sh), BA (26.93 sh), COST (5.19 sh), DIS (46.06 sh), GOOGL (14.05 sh), INTC (54.41 sh), JPM (15.27 sh), LLY (4.24 sh), META (6.57 sh), MSFT (9.17 sh), NFLX (70.47 sh), NVDA (22.15 sh), TSLA (13.46 sh), UNH (13.07 sh), V (12.62 sh), WMT (43.96 sh), XOM (28.55 sh); cash $104
+  - next open: AAPL 5%, AMD 5%, AMZN 5%, AVGO 5%, BA 5%, COST 5%, DIS 5%, GOOGL 5%, INTC 5%, JPM 5%, LLY 5%, META 5%, MSFT 5%, NFLX 5%, NVDA 5%, TSLA 5%, UNH 5%, V 5%, WMT 5%, XOM 5%
 - **Buy & hold SPY**: SPY (128.98 sh); cash $0
+  - next open: SPY 100%
 
 ## Strongest news signals
 
+- **DIS** (Disney) news score +0.22
+  - Three analysts raised their price targets for Disney shares ahead of 2027. What convinced them? _(Oninvest; words +0.24)_
+  - Disney World’s $499 perk sends loud message on consumers _(unknown; words +0.00)_
+  - Palantir, Disney Among 9 Qualifying To Join Best Stock Lists _(Investor's Business Daily; words +0.00)_
 - **XOM** (ExxonMobil) news score +0.15
-  - ExxonMobil (NYSE:XOM) Shares Climb 1% After Analyst Upgrade _(MarketBeat; words +0.80)_
-  - ExxonMobil Holdings Corp. stock underperforms Monday when compared to competitors despite daily gains _(MarketWatch; words +0.00)_
-  - ExxonMobil Wins First Bacalhau Cargo Since Brazilian Field Shutdown _(PrimeXBT; words +0.38)_
-- **AMZN** (Amazon) news score +0.14
-  - Vistra Stock Gains 6.5% on Amazon Deal as Analysts Reaffirm Buy Ratings _(TipRanks; words +0.34)_
-  - XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle _(unknown; words +0.00)_
-  - Amazon Stock on 12/21: Highest Close Since November 10 _(AktienCheck.de; words +0.00)_
-- **TSLA** (Tesla) news score +0.12
-  - The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety _(unknown; words +0.00)_
-  - Buffett Never Bought Tesla, Yet Berkshire Still Owns a Slice of SpaceX Through Alphabet _(BigGo Finance; words +0.00)_
-  - A $40 Million Reason to Buy Tesla Stock Today _(Barchart.com; words +0.00)_
-- **V** (Visa) news score +0.12
-  - MoonPay rolls out stablecoin-powered Visa card service _(unknown; words +0.00)_
-  - Visa and Ubisoft expand strategic partnership, bringing fresh gaming experiences and rewards to Asia Pacific _(unknown; words +0.29)_
-  - Visa (NYSE:V) Stock Price Up 1% on Analyst Upgrade _(MarketBeat; words +0.64)_
-- **GOOGL** (Alphabet) news score +0.11
-  - Alphabet shares rally: How Google's Gemini Helium AI model is changing the game _(The Economic Times; words +0.46)_
-  - Dan Ives Sees Amazon, Meta, Microsoft and Google Leading 2027 AI Trade, Bets on Magnificent 7 Comeback _(Benzinga; words +0.00)_
-  - Alphabet Stock GOOG Extends Higher With $400 Wall Street Target, Huge Army Contracts and Gemini Launch _(FXLeaders; words +0.20)_
-- **LLY** (Eli Lilly) news score +0.11
-  - Eli Lilly and Co. stock up 2.06% at EUR 1,247.20 premarket _(AD HOC NEWS; words +0.00)_
-  - Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy? _(unknown; words +0.00)_
-  - Eli Lilly (LLY) Won the Vote Overwhelmingly. Why Did It Still Lose? _(unknown; words +0.00)_
+  - What ExxonMobil (XOM) Doubters Got Wrong _(Simply Wall St; words +0.00)_
+  - ExxonMobil Holdings (XOM) Jumps 0.3%, GF Score 72/100 _(GuruFocus; words +0.46)_
+  - ExxonMobil stock wins one-million-barrel Brazil oil cargo _(AD HOC NEWS; words +0.38)_
+- **WMT** (Walmart) news score +0.11
+  - Walmart (NASDAQ:WMT) Shares Unloaded by Rep. Kevin Hern _(MarketBeat; words +0.00)_
+  - Is Walmart (WMT) Overvalued After 0.3% Rally? _(GuruFocus; words +0.46)_
+  - Walmart’s $2.4B Profit Swing Is Mostly One Robot Stock _(FourWeekMBA; words +0.20)_
+- **AVGO** (Broadcom) news score +0.10
+  - Burry Buys Broadcom in Bulk Two Days After Exiting Nvidia Stake, Calls It 'Winner of AI Localization' _(BigGo Finance; words +0.00)_
+  - 'Big Short' Investor Michael Burry Dumps Nvidia, Buys Broadcom _(news.sbs.co.kr; words -0.38)_
+  - Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum _(unknown; words +0.20)_
+- **TSLA** (Tesla) news score +0.09
+  - Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000 _(unknown; words +0.81)_
+  - Tesla Stock (TSLA) Rises 0.5% to $394.02 (Dec 23) _(Gotrade; words +0.34)_
+  - What Happened to Every Major Tesla Stock Prediction for 2026? _(Coinpaper; words +0.00)_
+- **AMZN** (Amazon) news score +0.08
+  - Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization _(unknown; words +0.20)_
+  - The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives _(unknown; words +0.00)_
+  - Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know _(The Globe and Mail; words +0.00)_
 
 See `docs/index.html` for the chart and full tables.

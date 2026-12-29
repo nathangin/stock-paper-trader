@@ -47,25 +47,25 @@ _Through the close on **2026-12-28**. Every account started with $100,000 of fak
   - Netflix: It Makes Sense To Stay Bearish _(Seeking Alpha; words -0.54)_
   - Netflix (NASDAQ:NFLX) Stock Falls 1.5% - What's Next? _(MarketBeat; words -0.34)_
   - Michael Burry Warns Netflix Could Be Headed for a ‘Big Dumb Deal’ _(Benzinga; words -0.46)_
-- **INTC** (Intel) news score -0.09
+- **AVGO** (Broadcom) news score +0.10
+  - Broadcom stock gains 2.32% to EUR 380.63 before Xetra _(AD HOC NEWS; words +0.34)_
+  - US AI Stocks: Nvidia, Broadcom, AMD and Micron on 28 Dec _(Univest; words +0.00)_
+  - UBS, Erste Group Reinforce Broadcom's Growth Outlook as AVGO Stock Reclaims $400 Level _(FXLeaders; words +0.24)_
+- **INTC** (Intel) news score -0.08
+  - AI Stocks Recover From Early Selling Pressure: How Nvidia, Broadcom, AMD and Intel Stocks Progressed on Wall Street _(Kotak Neo; words +0.00)_
   - Intel (NASDAQ:INTC) Shares Up 2.4% - Time to Buy? _(MarketBeat; words +0.00)_
   - Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower _(unknown; words +0.24)_
-  - Intel Stock (NASDAQ:INTC) Gains amid New Chip Export Law _(TipRanks; words +0.34)_
-- **AVGO** (Broadcom) news score +0.09
-  - US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained _(Livemint; words -0.34)_
-  - UBS and Erste Group Reinforce Broadcom’s Growth Outlook as AVGO Reclaims $400 _(FXLeaders; words +0.24)_
-  - Broadcom (NASDAQ:AVGO) Stock Jumps 1.4% - Here's Why _(MarketBeat; words +0.46)_
-- **BA** (Boeing) news score -0.09
+- **BA** (Boeing) news score -0.07
+  - Boeing hissesi yüzde 0,81 düşüşle günü tamamladı _(Borsatek; words +0.00)_
   - Widebody Orders Might Change The Case For Investing In Boeing (BA) _(Simply Wall St; words +0.00)_
   - Archer Aviation (ACHR) Stock: Boeing Deal, Defense Expansion and Cash Burn Shape 2027 Outlook _(unknown; words +0.24)_
-  - Deadline Alert: The Boeing Company Investors Have Until _(GlobeNewswire; words +0.00)_
 - **XOM** (ExxonMobil) news score +0.07
+  - Exxon Mobil rekor kâra yaklaşmaya hazırlanıyor _(Borsatek; words +0.00)_
   - ExxonMobil Holdings (XOM) Up 0.8%, GF Value Says Overvalued _(GuruFocus; words +0.00)_
   - Exxon Mobil Corporation (LSE: 0R1M) Stock Price, News & Analysis _(kalkine.ca; words +0.00)_
-  - ExxonMobil Holdings Corporation Rises Amid Global Energy Market Interest _(재경일보; words +0.34)_
-- **V** (Visa) news score +0.05
-  - Visa (V) Down 0.1% but Still Overvalued _(GuruFocus; words +0.00)_
-  - Why Visa Stock Is Pacing Its Best Year Since 2019 _(Barron's; words +0.00)_
-  - Top Analyst Reports for Apple, Visa & Cisco _(Zacks Investment Research; words +0.00)_
+- **TSLA** (Tesla) news score -0.06
+  - Judge Closes $40M Musk-Tesla SEC Settlement Fund _(TipRanks; words +0.00)_
+  - Musk Keeps SpaceX Tesla Merger in Play for 2027 _(cwibc.co.id; words +0.00)_
+  - U.S. judge closes $40 million fund from Musk, Tesla SEC settlement _(unknown; words +0.00)_
 
 See `docs/index.html` for the chart and full tables.

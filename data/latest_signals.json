@@ -1,8 +1,52 @@
 {
   "asof": "2026-12-28",
-  "decided_at": "2026-12-29T03:54:24.158068+00:00",
+  "decided_at": "2026-12-29T08:22:09.771489+00:00",
   "headlines": {
     "AAPL": [
+      {
+        "published": "2026-12-29T08:08:00+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.859,
+          "lexicon": 0.0
+        },
+        "source": "Blockchain News",
+        "title": "Apple (AAPL) Stock Price Prediction: $344.24 Holds Above Support as Q4 Guidance and Memory Costs Set the Tone",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2JYU3dBZ2lPZzBVOHlRcU5hZTdEcE1MSzB3Yi1waDRKTXdvWHhtV3RJcmVZN3VOY2JyNnlfMlhBb3pvUVBiLUVOdlZLTFMzZWhzUDh4bDhwOFZNcDJvblNDRkpzWTFqNk9zeTBOOVZQZER5LW9nQ2lRWXJ3VlF2ck5abC1FMWxDQW12U3RxMklHMmpoZ2c?oc=5"
+      },
+      {
+        "published": "2026-12-29T08:04:03+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0489,
+          "lexicon": 0.0
+        },
+        "source": "Seeking Alpha",
+        "title": "Apple Is Winning The Smartphone War, But At What Price? (AAPL)",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjB1MTU4WFgxaGVSUzUwNkNGbDloLUtraURkUFBBdWdiNW1Od0lMUVJkTE5kOWwzbFJuZHJhVS1OVngxOW01ZzFnOERkT0JRQVpKamhrR1BxM0puX2dTajFmSWZ3UWhVaFhpdkFRTXh3WUZTTndqMmotazVnMWhuNUVSQV96VEdWbXE5VEhOOTZUM0lKa1A0T3NB?oc=5"
+      },
+      {
+        "published": "2026-12-29T08:00:00+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.9302,
+          "lexicon": 0.3799
+        },
+        "source": "TradingView",
+        "title": "Key facts: Apple's $136B FCF record; $86B buybacks, capex down 30%; iPhone flaw may be exploited",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGJzVDQzd2YyYWdCNUt3REN1U0Zxb2ZPZXY0QTlmNW83QTFrZkNoTW4wZ2JBT1ZzTTFENTFLZmpWWkI1RkxaMC1kY2M3NlhYbHNQQW9yanYtREQxek52SUdZWVo3WmhTeWUxaExndEdxXzdiaWZiQzZFV3JzeTd1YkNwWVU3VXhIaXY5QjZqcHRtUERjbmxCeGg3M1JWal85b1NGWDg3OGdPVmR3SnJibWhmNThwVzFTMnRoMG5FV25EOElDU2lUand0WEp5VkNuLUtBd0JqMUZlY1l0T05fZng4eXFxQQ?oc=5"
+      },
+      {
+        "published": "2026-12-29T04:49:31+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.724,
+          "lexicon": -0.4621
+        },
+        "source": "TipRanks",
+        "title": "Mizuho Names Bloom Energy (BE) Its ‘Top Stock Pick’ for 2027 amid Early Nvidia, Apple and Micron Warning",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1h1cVBJbXpLNFZNaTFNLUNYQjl1N1V0c3FaT2I4RWJ6SUNGWklTZjVwVEIxSXlEVE5YTndhWVQyUzU0ZjZXOXhrVXJJU0t5aGFvMGl5S25ia3VDQjg5S3VWRnhVYTNGNklxMXkxV2kyM2FRZ1lwclZRTFBFOXNDR1dHWHljZ0diaExHYW9DeHZjMTZHbXFlTWRMME5ObnhoM0xJTDRqbXc5OWppd19EMXhQOE1fdWlYLWw3RGZTTnpLbEtUQmxwVQ?oc=5"
+      },
       {
         "published": "2026-12-29T02:21:43+00:00",
         "reasons": {},
@@ -13,53 +57,31 @@
         "source": "",
         "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
         "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-29T01:26:23+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.8604,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-        "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-29T00:36:44+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.097,
-          "lexicon": 0.0
-        },
-        "source": "KuCoin",
-        "title": "Securitize Pays Apple Dividend in USDC on Solana, Traced to 20 Wallets",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdS1VamtsMURtOVplR1ZmT2p5TkVraWZIVDNYYkJMazdldmVpaUN0Tzh6SlhEbl9uckpKVlpaVFR2Yk5YTmU3dHpOQ1BacXlMbF9fQmJraU5zal9GWjR1SVVBaUZvSDBhSjlFWENaZG5UNGJGWWswNUxFelFjYndXYWl6UDFBcnl1RkhyN3hZVTFYVk5DR2U5SEZhbHMtTjM5dkVUdnFR?oc=5"
-      },
-      {
-        "published": "2026-12-29T00:19:50+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.9418,
-          "lexicon": -0.2913
-        },
-        "source": "",
-        "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T23:16:06+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.8569,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-on-track-to-be-top-gainer-among-mag7-in-2026-this-analyst-thinks-siri-ai-could-decide-its-2027-performance/cNduRXaRaa0?.tsrc=rss"
       }
     ],
     "AMD": [
+      {
+        "published": "2026-12-29T05:18:48+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0348,
+          "lexicon": 0.0
+        },
+        "source": "Kotak Neo",
+        "title": "AI Stocks Recover From Early Selling Pressure: How Nvidia, Broadcom, AMD and Intel Stocks Progressed on Wall Street",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWZhWHdXLXl3aTY0bXhfdTg4TmhvV0VRYUFjSFgyb3h3T3V2dHVySWFjNEYtNGRrM3I1S0tmb08zWGF2S0lWRlgxSktCSmNvTmI1MHc2ME5vTXZxbFpHTzBtVkhFdDQ2ZzJycnBQNGl0ck11SVZyMHpudlkzQktfYTdhZjNjc3ZQemdjSVdHRnFvaXhLdzhIWTJmRC1uNU8tenIzaFp3dEpsUDNfRVRZSlVsYnQ3SWRXdEFvQUFXdUdDZHdoQ080ZV8yZU5iSXNuMERtTW40UHdsUTF2enMxNXdVcC1EN3RlMnVoRlpRQQ?oc=5"
+      },
+      {
+        "published": "2026-12-29T04:21:22+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0667,
+          "lexicon": 0.0
+        },
+        "source": "",
+        "title": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html?.tsrc=rss"
+      },
       {
         "published": "2026-12-29T03:09:34+00:00",
         "reasons": {},
@@ -83,40 +105,62 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa2hyMzJfTGNfQUFyTUFnWWR5bmkzUzAzOGdHdGU0dFdxMnZWVlp5R1hHVXplV0kwYWNCdWdpTm5FRzhQXzdEaXlRbDBmU1RYNnYyc2RzLTdfS0NoYXFqYjZfU01LMHpDYkRrdHFFSEYtaFQyZGZFMGYzNDJPRUR5SGpDRUN6SWxTRzAyR3dDVWRaUEE?oc=5"
       },
       {
-        "published": "2026-12-29T00:51:52+00:00",
+        "published": "2026-12-29T01:25:41+00:00",
         "reasons": {},
         "scores": {
-          "finbert": -0.146,
-          "lexicon": 0.7163
-        },
-        "source": "Stocktwits",
-        "title": "Nasdaq, S&P 500 Futures Pause After Record AI-Driven Rally: AMD, META, BABA, GME, HOOD, GRAB, VKTX Stocks In Focus",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTlB1LUJjazNsQy1oLS11cjUxcEluZms5TkdnUjRVR21UVVJreUYyYU5jOWc2OC02NkpvYVZiU0c4MVVTejhNbWVPYWp1eDFyNWNxa3c2SG9qV0lmOXk5SlNXcjNocFZ0V2NDT1MxMmwxQXA0d0p0X1haZHpDam5BS29obWlmM0xuc19xVnVaaDRQWUpCZ1FSa1FwMU9QMUZiWElqQ3JPZGVSMWJjeW1kSjFLSXNKZmxReTRWRmNoZWQwODE5QWFKNHRicHczREtPcVdaeTNQa0hqZE13WDBBbHVjWm9fV1RaZ0I2WFpOcnBZVGM3MzFydVlyczc?oc=5"
-      },
-      {
-        "published": "2026-12-29T00:51:25+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.882,
-          "lexicon": 0.4621
-        },
-        "source": "GuruFocus",
-        "title": "Advanced Micro Devices (AMD) Jumps 0.6%, GF Score 88/100",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWk02bEdwREhUQklTVmlSektKeFV1ZXRURndFVk5rWlQyYTU0d0Y2NG9Gb2VNZXNGbXZ2a2Q0OGc5RVBiaTNyWXM4YzJ2QTg3YzhTUXZXVjVTVUh4VkRtM1FDODEyR3NLelpOSnkxSjd1QlJ4a0o4Tk1DQWpjSHRRZVVTaUdfeG03ckdtTDF1N0I3RzQ?oc=5"
-      },
-      {
-        "published": "2026-12-28T23:11:33+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.264,
+          "finbert": -0.0336,
           "lexicon": 0.0
         },
-        "source": "BeInCrypto",
-        "title": "AMD Stock Investors May Have a Much Cheaper Alternative in 2027",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16c0daMmU2LW4wWk5Oc3BhdElJSnVady00OVBWOTByY2gtUThKWnNBYzlFSl9nV0Y0VEhaNjg4c3hycEZaVnQ1ZlNsY3BpOS1mQWZxenpBZ1JYMXVYQ2lTeXF1ODd6V1FYdVVua19qOVBQQVdXVkNR?oc=5"
+        "source": "Yahoo Finance UK",
+        "title": "AMD Dec 2026 317.500 put (AMD261230P00317500) stock price, news, quote and history",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZelJtZ2s2QVpIcm5XZ2JOZmlGcE1Wby1EQ3ViQ0hYS0U2UHRFNTNIWVVuLXYxVExvVHJicjBpOUJqdXpiNFdwd2hmYzcydEhkcWk1WUlCVmtQNTZmSVRmRmN3YjA?oc=5"
       }
     ],
     "AMZN": [
+      {
+        "published": "2026-12-29T08:14:00+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.902,
+          "lexicon": 0.3799
+        },
+        "source": "blockchain.news",
+        "title": "Amazon (AMZN) Stock Price Prediction: $274.34 Holds Above Key Averages as AWS AI Momentum Meets Stretched Near-Term Momentum",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdWd6WDF2cVI4V0VqaVFiZW1kY3lrOFBacDIySlEzZVl5a2hNX2xyODg4LUVrRUxPaWdrdGdoVFo1RkJDVnM2NkpGZU1rXy04UEI2akNWXzgxRGhnbm1aSWZULUhLb3lybEVVWVdGdkJyYmUzMVdwdkNjN1V4OFpXWmFQdWlmeFhrOUxlTzZVeV96Q3dLcWpfaA?oc=5"
+      },
+      {
+        "published": "2026-12-29T07:39:02+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.9222,
+          "lexicon": 0.0
+        },
+        "source": "AD HOC NEWS",
+        "title": "Amazon.com Inc. stock at EUR 256.90, up 0.41% before Xetra",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1RlMVdxVGNPVUFlN200TVF2MnprQjd3TjROTTN6X0ZRMG9LaUI3RDBrZjNFM3pFUVZGY0ZGSGJXRVpjVjBUbkNHdlRoSmQxQTdWQzBhcTZLbzMyOWdYcWtHdmtjejUwTVZDX2JBaU14Yk0zQWdmY2NjX1Y3bHg5NERQUXBMMnNqc1o3dmxuUW9ydDJobll2c09CcDlSZ2c1ZjF4azBMa01vVGNBaDZoYkpJelp2U0lXLTI2c3Rn?oc=5"
+      },
+      {
+        "published": "2026-12-29T03:43:36+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0625,
+          "lexicon": 0.0
+        },
+        "source": "Borsatek",
+        "title": "Amazon 80 milyar dolarlık kredi limitine erişecek",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtdTdhN29DRHp0al9xdTJWUWMxZEpJWUV0Z1NmeGp3Qi1YZ05DWWVzZGpiOW9BRHFPV1MwRG1TY0dQT2p6dFJfRzZ5UG1abm9JLXN5LVNEY3pnTVA4Rk0yMG5halZyYWdOVVRFbXo0d1BZN1Vu?oc=5"
+      },
+      {
+        "published": "2026-12-29T03:00:00+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.9455,
+          "lexicon": -0.3364
+        },
+        "source": "Gotrade",
+        "title": "Why Is Amazon Stock Down? AMZN Falls 0.1% to $274.04 (Dec 28)",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzBoMTVDeWZBeC04T2tYZng2OWFkVS1FWVd1OVQtanA1Uy1sUXUyMjVXOVhuQkFTVU5WT2JkWjNCWVpkdXNRY1RuT2w5bnk5Qm81RlpqQ01tYkJoSktDTnBudXhLVG1KdWJqeFdMamIxOEszUkVzbXpXTjVhQ1JNag?oc=5"
+      },
       {
         "published": "2026-12-29T00:27:01+00:00",
         "reasons": {},
@@ -127,53 +171,53 @@
         "source": "The Globe and Mail",
         "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQc2ZEclZWOWE0RjFrSVM4RDk1aGFPbFJPR3pFMVlTdWNORmtpWEY5TDIxMkdkbEg3cmE4QTRIeEgwNlFwaWw3YXV6VGlYV0lxU2VkY29CazkzOWZKRU1Ka2syLU5XNjFySm92RGpOT0kwZFhndmVnMVRLUGdZRVpsTmR0SjVybFZSWnFDQVlLVGJYQy1kUnMwNkozdEdzR0VvaXFiX0czYi01YWMxTFczNjJsY2Z2WE5lOTRjQ3BobG5lSGlWS00zWGJEa3lfQkpnWFNwODRtM2tWdnFoTWNEYXRjQ0loZ3BFa1RIMW5WQVB2R2s?oc=5"
-      },
-      {
-        "published": "2026-12-28T23:11:47+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.0337,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T22:42:32+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.0953,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-        "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T21:52:01+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.9526,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
-        "url": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T21:47:27+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.0974,
-          "lexicon": 0.0
-        },
-        "source": "Barchart.com",
-        "title": "Citadel CEO Ken Griffin Says AI Is ‘Almost Certainly’ a Bubble But His Regret From the Last One Is Selling: ‘I Just Wish I Had Kept My Amazon Stock’",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPLU1DaDY2VmdaTW5tWWtfUW4tMU9CT3lYRFVVUW5kaUtsTjEyVDdYTWpMVllRd0lTbkh2UFBPX1cycGktdW1WeUEwdkxjZG5KaDdIRnhmcUhFSGJEc0pMS1VTUnFPUG9NRXJDNzNVZGFNbEJvUFJ2VXZtTzFyUHkxZnpEUmtMNWpKYmpQY09ud2pqZ3hlbjkxZjJhZ2pfN1ZEanpuS2NGNkprTmQ1ZUpuZTU5OEJFQnIzcFVsQV9KSWdiTERMR0txWGM5SWpnd2hrMXdsTWJXRE5uTXhubnQ0b0JFNGtkVVFEdzlaSmcxQm1JblhKWmJLNXN2WndKMTZpdXduZi1wU1JmZWhhTmZITjI5WU85dw?oc=5"
       }
     ],
     "AVGO": [
+      {
+        "published": "2026-12-29T07:34:45+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.8792,
+          "lexicon": 0.3364
+        },
+        "source": "AD HOC NEWS",
+        "title": "Broadcom stock gains 2.32% to EUR 380.63 before Xetra",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSDdvT0cxMENjbEpoTkZNSjAteGF0VExJZlFhdFQxcDZrTHEyUFRDUWxoOXMwbnJ5dlpYdzZnZVpHci1iVDB4SjAzMDFFVElSTWh6YUMzcU1OLXU0RHlWRTViTTVlbmd6VW1pX0VZY010NTFDWEQ5emNEZzZBcUVVWFBtUGZEZ1N4cUNxeld5clBpLXRNU0NSYzZLb1J6N0pydWN6STV1U21ZUHVSMWtJN1hTQ3NIY3NGb1E?oc=5"
+      },
+      {
+        "published": "2026-12-29T06:40:23+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.0073,
+          "lexicon": 0.0
+        },
+        "source": "Univest",
+        "title": "US AI Stocks: Nvidia, Broadcom, AMD and Micron on 28 Dec",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeXNWZnBYeW5SQXJhZXozS0RoUmI3MVcxRU54T1FGdVdKYlo2djM3OWxaVVg2UGJOOW43Q0pQSWZocldoNVVtR0dmRW83aTN1NG1vaGV0MlI0MGJjcmg1cE95NkRoUHFUWnBTdVkxX0JOYU5idGptY0pJU1ByOVNUNFo3cDh6MEotck9RMmMyNm9HekFkbzhGNmc3dW1fR0lHMDQ3amlfRTN4cXRoQ0F0S25sWVRSRklQQkpteGJFRWRqOTdnTVVReEcwMElia2lZcmM0bnln?oc=5"
+      },
+      {
+        "published": "2026-12-29T05:29:39+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.7109,
+          "lexicon": 0.2449
+        },
+        "source": "FXLeaders",
+        "title": "UBS, Erste Group Reinforce Broadcom's Growth Outlook as AVGO Stock Reclaims $400 Level",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaVdEejhkd1ZZcHVKRy1XcXJHMzRXZUE2dHpwSnFibFIybGxBTzN3TW9rQzR0WE5oVjlzeXR0YmdGc19NNGF5Y2l4STVsUEpvRmsySjlnTFhvcVdoMXpJQl9WQWxmRFpQaTJyQ1ZFUXl6TVZoY0w1cC01UTFtaWNwVkEwclV6dFdhdTdhaXR0RnVhYzM3Q01UU2ViT1VVOUtmdmNGZ2lXTVpfNjF0RVZsQ2RZajNRM0ZuRTQwR0c4LTFTU1VpSTB6Rm9n?oc=5"
+      },
+      {
+        "published": "2026-12-29T05:18:48+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0348,
+          "lexicon": 0.0
+        },
+        "source": "Kotak Neo",
+        "title": "AI Stocks Recover From Early Selling Pressure: How Nvidia, Broadcom, AMD and Intel Stocks Progressed on Wall Street",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWZhWHdXLXl3aTY0bXhfdTg4TmhvV0VRYUFjSFgyb3h3T3V2dHVySWFjNEYtNGRrM3I1S0tmb08zWGF2S0lWRlgxSktCSmNvTmI1MHc2ME5vTXZxbFpHTzBtVkhFdDQ2ZzJycnBQNGl0ck11SVZyMHpudlkzQktfYTdhZjNjc3ZQemdjSVdHRnFvaXhLdzhIWTJmRC1uNU8tenIzaFp3dEpsUDNfRVRZSlVsYnQ3SWRXdEFvQUFXdUdDZHdoQ080ZV8yZU5iSXNuMERtTW40UHdsUTF2enMxNXdVcC1EN3RlMnVoRlpRQQ?oc=5"
+      },
       {
         "published": "2026-12-29T03:09:34+00:00",
         "reasons": {},
@@ -184,53 +228,20 @@
         "source": "Livemint",
         "title": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
         "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2pLb2U2Xy00QnduS2J0VGN0cEN3dFM5dEtPZk52UEl3UWxmVXZmRF80QzU3TGtoYmM1SXFPcVdkVWRPYXJUM1NSbWthTTVZX1RwSXpvSFZ1VW9DWXBmSFQxY2JGUXE4MEg2aFhBTlZiZ1VIVjgwaFpqYjFWWl9FVnN0XzVGUzFETFMtVk01VlJQUTFzN2NldkdLUGVXSXNDZENhTDJ4d2hacHBZeThDT05XbFB1MERsSVRWTjEtQ0dwazctSlpzNGlJRXEwYXY0ZmpKREtEb2xzemlUZVFsTWlOTWY4R2MyMGJuMENYTFR1cjFNSVpKM1lVSlBteWNkYnZkVmNaMVJuMTM1ZFdmdtIBlgJBVV95cUxORjdSTGJ2b3Y3V3AzWTFtSnNKYS01ZE5jZkF5NnI2ZFRhOTdGM3VCOENoejNpMGZNcTZGSU9OckVLSGgzOTdfUmFaemlpUnkyZVp0MHlKZEtybm9SeHkwajlmcnE5aHVWSTFRRWJVLXZFcU9uRnFjbDRYbTktQjNzVUV5Xy12QnFSOUFfc1d6Um9FcnRjMG1aUGtVUFQ5RFhSZEhqa2U5bEd5Zmlpd0VXNy02Q0dqNG51Zk94R2NmS1JBWUplb042RDlxTF81bmNCQ01BbnJ4V3ZIMHpqMUlwTnM5MEZETnktMGRHSW5MWlBNeFlUaDRTRDBTTldqRGt2MldMbXZHQzE4elU2aVhWVzBmanhBdw?oc=5"
-      },
-      {
-        "published": "2026-12-28T23:48:42+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.8222,
-          "lexicon": 0.2449
-        },
-        "source": "FXLeaders",
-        "title": "UBS and Erste Group Reinforce Broadcom’s Growth Outlook as AVGO Reclaims $400",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbU1MVjRraUptVE1ITDExcDhLdVRvV190d3ZYTFF5UXl0Vnd0MEh3MHR6WVU0WDM4X0VjeFZubE5lSFYtOXF4ZUtsR1JCaGJ6cmZrTDlYOXJTUThtNE5tVVY0WWpfT3ZkVVpLZUVGWGFNZVJ6SHVSZUNELXdwX09YZWN1TnRTSmVLODBHbkk1TlVLVzM2YTBFVk5ETHkwc1dTOU1VMElWWXhFRFdNdGRvdlhSQnBNX2VNS2c?oc=5"
-      },
-      {
-        "published": "2026-12-28T23:02:41+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.505,
-          "lexicon": 0.4621
-        },
-        "source": "MarketBeat",
-        "title": "Broadcom (NASDAQ:AVGO) Stock Jumps 1.4% - Here's Why",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkUxWkMzbmJhZllIOWczdk04cDlBX01HOWdmZnpwd3dveHhzUGQyay1uZGJ2VjJ1eE1tOEgtWUhyV3NuMGZUYXJiTzRmRjN0UHM2dDQ4RHlTZURFc0JIb0dsbklsU2wyZXg2Y0NvWWJGVTZybmdDQTA4QW5QdEFWbmRybFExUDRtVTlGTHRMeWJMY09BZlAxTXJBV2ZINGlxT1JkTnkxYkM?oc=5"
-      },
-      {
-        "published": "2026-12-28T21:36:17+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.0827,
-          "lexicon": 0.1974
-        },
-        "source": "Techi",
-        "title": "Nvidia vs Broadcom stock: same $9.31 profit a share, a third of the price",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fdk5tN1ZoaXFVX2VkdGdzUGxBbXZvU0hsdEpmTEEzVVNGZGZmMVcxNHVUVVN6R2Q1WVRXS1RaZlkwOU4zclJWUGh6TWtBTER4TzBuRHdyMVI5UGNKdlRHQ1lNRFVPYnBTaXFEQ3VYeXFSaXREenMtcjQyQQ?oc=5"
-      },
-      {
-        "published": "2026-12-28T20:44:51+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.0171,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "Dear Broadcom Stock Fans, Mark Your Calendars for January 1",
-        "url": "https://www.barchart.com/story/news/9457541/dear-broadcom-stock-fans-mark-your-calendars-for-january-1?.tsrc=rss"
       }
     ],
     "BA": [
+      {
+        "published": "2026-12-29T03:06:00+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0444,
+          "lexicon": 0.0
+        },
+        "source": "Borsatek",
+        "title": "Boeing hissesi yüzde 0,81 düşüşle günü tamamladı",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrZXVjeUp3RFBTMnVlYUZRSWVkVTBORUgyRktGeGNrUndyRkRIQnlwRW1KT0dvenV0QzJuOVIzd3ZLXzd6MVJURDIxUkhHZlNIc3BXTTVLUHJna245YVJrOWxha2otV2FKTjlWUmcyRmRodw?oc=5"
+      },
       {
         "published": "2026-12-28T21:09:23+00:00",
         "reasons": {},
@@ -274,17 +285,6 @@
         "source": "MSN",
         "title": "Boeing stock sinks 30% in 2026",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcENaNThhSVlPam15Tmd6Y0h3VFQ3UDM4UXlwWHBac1o0S3NXbkVWZkFfUXJZRUFISWtlTVZ4cW1yVDJVSlNPUmFyYkdyR2xDWmNIWllsUE1HM205Ym4tRDNTanlSYUJ2cHFoNFJqR0RFb3JubFNCMHJrYWhxRmxBOE81eTBJWEhnVTBvTlZMU1ppU3Y1MktTTC1PMnZzZkdqVVVWRThSMklBMWdHd2pJ?oc=5"
-      },
-      {
-        "published": "2026-12-28T18:45:32+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.9622,
-          "lexicon": -0.2913
-        },
-        "source": "TipRanks",
-        "title": "Boeing Stock (NYSE:BA) Slips amid a Major 2027 Ahead",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNE1vbFhRRkVuN1diWHUyM2xmSE9HeDlEam4xcVdCTndsOGtqTjFyd1Q5d2dtQW1vcV9Za19FNldPQTNaUFl0UWhfVk90Yjkya2JFTmxxVzFSaW5fZHowQWNjZmc2dFY1VmQ0dDV3eDllVk5sQjVfV2dJYjlzeHhMdUZnQWh1UQ?oc=5"
       }
     ],
     "COST": [
@@ -346,6 +346,28 @@
     ],
     "DIS": [
       {
+        "published": "2026-12-29T04:26:42+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.8695,
+          "lexicon": 0.0
+        },
+        "source": "아시아경제",
+        "title": "Xplus Partners with Disney Korea... 'Toy Story' Keyrings Hit E-Mart Stores",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kdFh5Z19uc2R2NmI2dFYxRTFTV1BZbFRMWVpYb0ptX0QwRmFEQmFwc2dPZjlBc1EzSkdOY29zM3VjSXNYQ3dlaUh1S3BHS3h2NkJ6Sm1LVnA2YU16SlBMYy1hb1RWOE45dngxTWtaWW1ualVYcGVJbE9UWQ?oc=5"
+      },
+      {
+        "published": "2026-12-29T03:43:00+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.926,
+          "lexicon": -0.2913
+        },
+        "source": "EBC Financial Group",
+        "title": "Disney Stock Slips 0.71% as Doomsday Lifts Studio Box Office Past $6B",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGw5a2psRWpzSHBQWm1zUW9vSXVIRUxDSmpRSU9PQ3YtWjlSVzAwNE9FWWh2WXJQYzN6X3hSbzRvOUpmdEVCMVh0M3VQQW5DQVNxR05jR3dYMzgzMTNpQUF2OUZ4YWJOLUlTWWlmbWNuajVxVmJfOWtBQjAtSGk5NEM0WQ?oc=5"
+      },
+      {
         "published": "2026-12-28T19:56:48+00:00",
         "reasons": {},
         "scores": {
@@ -357,6 +379,17 @@
         "url": "https://www.barchart.com/story/news/9457111/morgan-stanley-says-disney-is-safe-from-ai-why-dis-stock-just-hit-a-52-week-high?.tsrc=rss"
       },
       {
+        "published": "2026-12-28T19:29:30+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.057,
+          "lexicon": 0.0
+        },
+        "source": "Borsatek",
+        "title": "Disney sağlık sigortasında eş kapsamını daraltıyor",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YNmZTNlkyblBvcHlrU2lkSjJYaGpVNWhUcXRjS2dJSHh6enM2My1ZZjdkbXJqYTRwb0ZMVlZESy1EVk9EaFBhQTBmUGdoaFZmS2xxSU42TEt6QTNHaUthLU4zMUluT3BKNldheTJqU3o?oc=5"
+      },
+      {
         "published": "2026-12-28T19:15:27+00:00",
         "reasons": {},
         "scores": {
@@ -366,42 +399,53 @@
         "source": "Yahoo Finance",
         "title": "Disney's healthcare cuts expose a growing nightmare for American workers",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0NyelJEc1p5ZVlzc1JwLV9vVXIyVEY4U25oaTRxd1pZT1o5Mmd1OHNvcTF6dUg2WW8xSEZ6ZFBqQ1pzMEI1MXBDNHM3bE1RRktrQ0dMNXlScEpOTEdVN1dBX0tOanRtRG1VMU5yZWtoWS1YeVY1WFBSZHlvNGVjWmZzaktPbHV6UDFkYTVRMWJPZXdIVFQ1WXF1QnQ3UDJEb3p6RDVlYXdRcWV5U0R1ajNQTXFBdlVnUDhtOGdyR00zSlZKdnE0?oc=5"
-      },
-      {
-        "published": "2026-12-28T19:12:17+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.8918,
-          "lexicon": 0.3364
-        },
-        "source": "Finviz",
-        "title": "Disney Stock Signal Could Mean More Gains in 2027",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUNJZGQtNzMwVjBlX0FUaGVNOXFncUlXWURNUVphZ0FOMk03bDBXc0Zyd2xvVmROM0p2SjRUZDdZc25zNV9SQUhtSHBKSmFvZ2trMmh1ZUVTQUtzbVNWaUJLSTI0eVM3VGhxWGlXMHpZRWVYemJQMFNWZ2QzS1Rwb2NZTGR1cVk?oc=5"
-      },
-      {
-        "published": "2026-12-28T19:09:05+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.1771,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "The Call Walt Disney (DIS) Bulls Got Right",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/call-walt-disney-dis-bulls-190905879.html?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T18:14:26+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.0254,
-          "lexicon": 0.0
-        },
-        "source": "Seeking Alpha",
-        "title": "Disney's hot streak may continue with the Super Bowl on tap (DIS)",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVU1NdlFaRGxvS1hKUUlHaW1kMC1ra2w0Uk9nU2ZpemVVNFowV3N3cXRBakw2VzA1NTQwaWlsT3NtVTg0V0NQWDhKMzFLYWg3UUd5SEJ2R2dNZ0hqZnRXUDBKV25MN1YxSHc0MUZRYkcxN0ltSk80UjgwOFFpWTc3RHF6Sk14VUY5THJWUERudjNZWUZSclJNTk5GWng?oc=5"
       }
     ],
     "GOOGL": [
+      {
+        "published": "2026-12-29T07:26:24+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.5862,
+          "lexicon": 0.0
+        },
+        "source": "TradingKey",
+        "title": "Google AI Catches Up With OpenAI and Anthropic Again: Can It Regain Wall Street’s Favor in 2027?",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbDVPV3d2TkktamY5QTNWdEw3Qk4tY3o5OXlXc05NdTI3Rl90Q2RiMTFaM280NWJKWDlaMlcwUlRCazNmLUhfUGtEMWJ4TkVfbjh0YjktTE9pUUQ5WUp1LWhGNUNReXhSV3pTLTY5Rkx4UW1wV09wVmlDN2dXYnM2Z1R0aXc4N3NPSjVjRVkwRFRNbE9ocjRrSGw0NndEVS1nekY1alEzNjRrdUpJZzBFUW0wVjdFcXBxd01QNjdRZEVKQQ?oc=5"
+      },
+      {
+        "published": "2026-12-29T06:49:22+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.431,
+          "lexicon": 0.0
+        },
+        "source": "The Economic Times",
+        "title": "Alphabet Stock: Why Google parent shares are under pressure",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQajNpMHFSNE1qaDBhdlBVeUkwb3JFZ1owMTVJVW9VWFJDNFNhMWpoOXFPMVFLNmU4Rl9fVlRON0VpZFhaTVUwdzRjajZDT01CSDgxWW5uSlJrWkoxcUpXcVdtd0ZxYlRjRm9nbll1OUtOSEpLeE4wd0NtZEJyZ3hOVkVBQkl6S21nVWJBM3JzUmxtS01XVUU1LXJWeFh5SFY2dkhVWXI2d2VQU3Q0N19FYzcwQ3lCRWtGYVlRT1BOYXZtQlo4T09YVm9lczIxTm1zZ3l3QWlZWmFhZkliUlFj?oc=5"
+      },
+      {
+        "published": "2026-12-29T05:43:21+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0499,
+          "lexicon": 0.0
+        },
+        "source": "HDFC Sky",
+        "title": "How to Invest in Google (Alphabet) Stock from India",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVWFpY04wYnRidVpCUDhjQmY4NFFKZmlRZmliTEhZQjlOV1cyUFJ0eFZEbkxKZzZfV3Z3RTZwc2RIWkswNHJHeFhIRWpjWmg5S2hsZmtaaGhtcVlBSmVyWno1Wko5enJ5Sy02VVRtTmpDd3dDLTJIMkQ5MDlRZ0lhZlozQTRHZw?oc=5"
+      },
+      {
+        "published": "2026-12-29T05:29:16+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.7348,
+          "lexicon": 0.0
+        },
+        "source": "",
+        "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss"
+      },
       {
         "published": "2026-12-29T00:23:21+00:00",
         "reasons": {},
@@ -412,53 +456,20 @@
         "source": "",
         "title": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
         "url": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T22:30:00+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.198,
-          "lexicon": 0.0
-        },
-        "source": "TIKR.com",
-        "title": "AI Agents Will Handle “the Majority of Transactions” by 2029, Predicts Marissa Mayer. That’s Great News for Alphabet",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVjlrMndxNEI5aTlja29tNXFCUjJ2RGI3Z2NEZGwzOHJna2ZlR3dOTTk0VjMtR2pHN0N5VzdwYkxVVDk4aEM3a0F0Y0VudDlKemxaLVFrRl9EeTFjTUdlYWNHay1HM3IwdWgxdXl3ZXhPZDc3NEhCRGhvQWcxUVBSN1RDNjdQUHNLc3BReUJ2MC1pZVE0NS05QkZJV2ttVnZsUk1nZmxhYzIyZUNkVlNQNUdDZTJ1TmRZSkJVYjIzNmUwQXZaV1ZnZTVDVlk1TEVFVkx3?oc=5"
-      },
-      {
-        "published": "2026-12-28T21:08:16+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.0173,
-          "lexicon": 0.0
-        },
-        "source": "Investing.com India",
-        "title": "Form 4 Alphabet Inc Class A For: 28 December By Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXlFZURnRXg0NjVneFBSRGlDOW80YUJMWll2NmlQdWFld3htdldhbklob3hqbEo5bUJiM0x2M0lJMVB0S2t3YWtGTlEwOEpLUmFLaHAtTFpVVm9pbTFnNkQ2R3RZa1gtYnpkRUp5ckN6N05SY1JKM3I4WHZSX3BDQ0NRR0tvYmhUMjRmRzF2UVFidTFiTVo1ajdhd3RXRWR3WU04c2tScw?oc=5"
-      },
-      {
-        "published": "2026-12-28T20:46:35+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.8558,
-          "lexicon": -0.3799
-        },
-        "source": "Investing.com",
-        "title": "Why is Alphabet stock sliding today?",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT013MU9vdTBSSEYwUXlZdzg1RUc0bnh5OVdXbW1kc2hLMUNqU0h3TXlld08xWTlSaWc3enN4dUk2ZEx6clpxRlo1R0I3RVNkS0ZlMDNiQXNnZ0Y4Q0ZrUjIxNExTR0xNVFRoY01RbHQxMG0xeHhsSWdOMDdmdWdRUEdDZS0zUGlqejB2VjRnRGoxdzBfR2ljOGxFazZPdw?oc=5"
-      },
-      {
-        "published": "2026-12-28T20:32:55+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.6907,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "Google's Gemini Crackdown Reveals a Bigger Threat",
-        "url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html?.tsrc=rss"
       }
     ],
     "INTC": [
+      {
+        "published": "2026-12-29T05:18:48+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0348,
+          "lexicon": 0.0
+        },
+        "source": "Kotak Neo",
+        "title": "AI Stocks Recover From Early Selling Pressure: How Nvidia, Broadcom, AMD and Intel Stocks Progressed on Wall Street",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWZhWHdXLXl3aTY0bXhfdTg4TmhvV0VRYUFjSFgyb3h3T3V2dHVySWFjNEYtNGRrM3I1S0tmb08zWGF2S0lWRlgxSktCSmNvTmI1MHc2ME5vTXZxbFpHTzBtVkhFdDQ2ZzJycnBQNGl0ck11SVZyMHpudlkzQktfYTdhZjNjc3ZQemdjSVdHRnFvaXhLdzhIWTJmRC1uNU8tenIzaFp3dEpsUDNfRVRZSlVsYnQ3SWRXdEFvQUFXdUdDZHdoQ080ZV8yZU5iSXNuMERtTW40UHdsUTF2enMxNXdVcC1EN3RlMnVoRlpRQQ?oc=5"
+      },
       {
         "published": "2026-12-28T23:22:49+00:00",
         "reasons": {},
@@ -502,20 +513,20 @@
         "source": "재경일보",
         "title": "Intel Shares Edge Lower Amid Policy Changes Regarding AI Chip Exports",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlYjNNSlI3Uk9DUHN6cGtRWmZmRDlIRDFOQm1tWWt1WUU0UlBlTzh4cmY2bHdJUDkzNE03eE1OV093M0hSU2c4cWdoSjByd2ZuY3FiUmJmYVBCYjdiaDFudWhn?oc=5"
-      },
-      {
-        "published": "2026-12-28T16:58:21+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.9552,
-          "lexicon": -0.3799
-        },
-        "source": "",
-        "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-        "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html?.tsrc=rss"
       }
     ],
     "JPM": [
+      {
+        "published": "2026-12-29T04:49:15+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.8797,
+          "lexicon": 0.3364
+        },
+        "source": "CNBC TV18",
+        "title": "IIFL Finance shares can rise as much as 66%, says HSBC; JPMorgan flags a key overhang",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSC13dWM4d1ZIUmtidzlTOW5rclo1dnJuOHVUdU5PTnlvaHZCSnQ1VTl4OV9JbTRTa3U4bjhWZE5FX0twZzlyTzNzMDBUdmlSckdVOHpYejBMTzU3SVB5YUJ0S1Q4WEQzek40ZU1sdHR4bThPZlVmVTNiZkV6T0VocWpqaXg5c0JFNjJSdE5ZZmZsN2RVdU9GQ0lSeVZWdXE3SnVadENHcThQeFNCY19TOXRjTHRSWXFteVU1LWdaUGx6eGxoZXpWY1JZWkhqeXlSZTJKZUJoc28tSUnSAeABQVVfeXFMUGliN3dkeHNGeFRVeVgzYjNVNjFzRWZFWW9RU1ZyUUN0c0pBUGpqLXptSDloZS10dUhoeEstQnVYVWk5b1M4eWpER0g5RWNhcncyYm5HY0FzemVrbTc3TllJQTRQRXN0QVhqOU5LTFZLTlRWamZpd01RYW1WWEdOREtWQUdtTFRkeU5GYnN4T05jQTh1VEotdG9PRS1yZVhrWWtVM1d6eHVrcGtaTWpSeXB1elJMYkpLcTFiSEswV2JtU3k2b2d5dW9TWm1BVEtKMnVNNzEyTDdpaHZpUmRmbHM?oc=5"
+      },
       {
         "published": "2026-12-29T02:24:54+00:00",
         "reasons": {},
@@ -559,20 +570,20 @@
         "source": "Quantisnow",
         "title": "JPM: SEC Form FWP filed by JP Morgan Chase & Co.",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVi02dzFOLVRZTzV6dXZOc295WjYteUI3Qkw5MTV5VGtRMlJqMlF2ZURBUVQwb0x1YmxmSWJzbHU4RXV1R0toYUg1UVEzVkIzSm1OeDBSaGZxTGp4cnBNcUhISjExYmJTV3NjQkpEX0FvSE51S0dqMmtoN3ltcU9XeWJfVjZVTDJveUpB?oc=5"
-      },
-      {
-        "published": "2026-12-28T21:30:00+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.0296,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "Alcon to Present at 2027 Annual J.P. Morgan Healthcare Conference",
-        "url": "https://finance.yahoo.com/healthcare/articles/alcon-present-2027-annual-j-213000466.html?.tsrc=rss"
       }
     ],
     "LLY": [
+      {
+        "published": "2026-12-29T06:04:38+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.5046,
+          "lexicon": 0.2449
+        },
+        "source": "",
+        "title": "Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-stock-may-060438384.html?.tsrc=rss"
+      },
       {
         "published": "2026-12-29T00:30:28+00:00",
         "reasons": {},
@@ -616,20 +627,42 @@
         "source": "",
         "title": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
         "url": "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T19:46:40+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.1203,
-          "lexicon": 0.1974
-        },
-        "source": "FourWeekMBA",
-        "title": "Eli Lilly Stock (LLY): $77M of Profit a Day Through Sept. 30",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHVMalFPU0FxMVpvRmdqdFBLYXVQOG9kNDdIajlxTjE0R0pabE0yd1hWcUlpa1QxMVJ1OThOOEFSQlJVYXZyUlUxbXRDaDJXVGUwTVZoSC1MLUVZX0dwODk0aGRZTlkyeUpaVHpmWnIySnV6bkdLcm1QZG5TYmFxLTFWMThtUFNJZFluTTRB?oc=5"
       }
     ],
     "META": [
+      {
+        "published": "2026-12-29T08:12:00+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.7574,
+          "lexicon": 0.0
+        },
+        "source": "blockchain.news",
+        "title": "Meta Platforms (META) Stock Price Prediction: $729.53 tests resistance as analysts split on AI cost pressure",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzVLekNVa1ZGUDdfNVJVeU0tX2djc25Lcm04M1NxWnk1cUJFY25QQnNBei1qMGxqM3k2ek9FZEtTLVBVVUZqR01WQktpMXdXTnJJbUVYQmpUbkNUb3BzSnk4OUh4MDg3Vm9vWTc0U1lmSHMzRk84ZUd3aDlQdXBjOTgyUmNJUmd3WDdJNVppMVVKbkY3V0JxZUkzT05KeG03NVE?oc=5"
+      },
+      {
+        "published": "2026-12-29T07:36:57+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.7744,
+          "lexicon": -0.3799
+        },
+        "source": "",
+        "title": "Opinion: A Capex Slowdown “Actually Ironically Benefits the Spenders.” Microsoft and Meta Holders Could Come Out Ahead",
+        "url": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx&.tsrc=rss"
+      },
+      {
+        "published": "2026-12-29T03:15:00+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.9511,
+          "lexicon": -0.5717
+        },
+        "source": "Gotrade",
+        "title": "Why Is Meta Stock Down? Shares Fall 1.1% as Big Tech Slips (Dec 28)",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iU1lnRXRCNmtxWkVkTW13VnlHLVV4S1RsMWFzZTR5anNiTGUtek1PeC1kdEh3bnl2OS1KV2xzU29uOHJtcWVteE83OVJWMlV3RVAzMk5qZUdYSE1WMzRMekhqa3NKOUN4ZUcxMmhwdDlyMmtEUUJ3Tng0Rk5XQQ?oc=5"
+      },
       {
         "published": "2026-12-29T01:17:25+00:00",
         "reasons": {},
@@ -651,42 +684,53 @@
         "source": "GuruFocus",
         "title": "Is Meta Platforms (META) a Bargain After 1.1% Drop?",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1N2Rkx4dy14eDJTb0hVS1Q3My0yUjk0aFBsRlp4REItWkp5SVBCQTdqS1p2eHdXN2hDUEZ0SzRLYU5TR1VRLURaOEYzSWlid29ZWUdhZFFfNzZyQV9fVUdSQkxLaDBZRWVqYXBXOXlhQ25ycVBneWhYVmVGdUtCUV9ieG5WSXZWQzd6ZWp3?oc=5"
-      },
-      {
-        "published": "2026-12-28T23:02:41+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.9244,
-          "lexicon": -0.3364
-        },
-        "source": "MarketBeat",
-        "title": "Meta Platforms (NASDAQ:META) Stock Falls 1.1% - Should You Sell?",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSG9zVGpqYUV6eGNfeXVVa2NoOWlKTjNuWWJuSUhrWHF1dlozbTZQWV9QeDFXOEVmbXkxRjE2TzAyX3l6ZUxPbXJPRDVJQkI0MzNxS1o3NTlfRnV0czl0LXNPU3pnVWFEekpZOXBnVmlIaEhKU05Ia0pJNmFkRm1CV0RQS0liejNwaHlkT2xydEJhUmlBc0dkSndNY1MzX2FtTjBPdlZDdUg4ck50ZTdfN1d4V3lYdjFV?oc=5"
-      },
-      {
-        "published": "2026-12-28T20:39:02+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.0909,
-          "lexicon": 0.3364
-        },
-        "source": "",
-        "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
-        "url": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T18:20:16+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.9227,
-          "lexicon": -0.3364
-        },
-        "source": "Benzinga",
-        "title": "Why Is Meta Stock Falling Today? Tech Weakness Weighs On Shares",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2lNSnNvdHNocGY3ZXRLWFRPRVFzRmtLakZiVS1zZWlzeU1aZTE1RWdCRjQ5TlBoM1praURQVGdsbXhheG9fOVgwZmx3Zkl0Q0ZPV1paNl9qS3R6ZGRvcW5FekJFam05LVMweFVkYkxiMnAtY3d4YlhfN0J5eUJZUjVWZHZQR0laTXVtVmNqdnpTaFRoUjRKRkJQbVpvbnpmS1J0QWhaTEJESGp5NVc2bUhTbl9kT2xLaGFQeWQyNTU?oc=5"
       }
     ],
     "MSFT": [
+      {
+        "published": "2026-12-29T08:11:15+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.8845,
+          "lexicon": 0.3799
+        },
+        "source": "Blockchain News",
+        "title": "Microsoft (MSFT) Stock Price Prediction: JPMorgan’s $625 target meets a low-volume rebound",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS0JCQjRodDU2b2lkMHFtQ2FWN0g3d0tRVndDbTN0Zm03NmFRVW4xa1ZVWVhlSDJWY2VmVndWY3F2R19sbHlHS3ltZ2ltRzhqLTgxbHoxazFyYi1lYUxpWDJnR29VUUJJTm9FSXlsdWs5ek1fTV9aakN6UDVISUl3SHhkSEZESkFVTGprdXJQdjNJQlRNTFhMeC1wb0E1SW5u?oc=5"
+      },
+      {
+        "published": "2026-12-29T07:58:27+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.7744,
+          "lexicon": -0.3799
+        },
+        "source": "TIKR.com",
+        "title": "Opinion: A Capex Slowdown “Actually Ironically Benefits the Spenders.” Microsoft and Meta Holders Could Come Out Ahead",
+        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxORmdmRmxnZW5taEw5NllQeEpYLWFMVVl3RGtENG85SmNZME1MTk9IVzhhNDY3c01ZaDE0V0VmRE4zVFFGTlJReEh2WnRhVUJ2LXQtUE1NdjlKemdLbGp0NGUyWm1qNHpzMWxOVDBURlhITEV4bFJ3OVFIbHYwR2xiQ0U0T0ZOWWJ0RUhfTm43elBIQTdwbl94Z1RfdHJucHBtQ05ISU96X0R4UGlFVmhVNi1lU1VBMlJMQUxMVXdBZXB2Y3M2YzFJbnd0TFB6LU44ZkVVel9ROHZBbnhMN0NtbkdfRjUyamt3YlhnaG9OcldZS2lXWXFPZUpMc3VNMEJ6UU12aEFLVW11N0hDRzd6aFEyR0JEVHpwdTRv?oc=5"
+      },
+      {
+        "published": "2026-12-29T03:44:36+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0393,
+          "lexicon": 0.0
+        },
+        "source": "Borsatek",
+        "title": "Microsoft hisseleri yılı ekside kapatmaya hazırlanıyor",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mNlVjemI5NzZQMFY0TEtiSl9XNG5udmdwV0V0dWI3WGJBQUZXX0x2QndPRUNQM0dueFZUNnBCNTZXOTdGVWxZT1huam4wb2lIdk1abHpXQS16N2xBVm51dUpQNE1IX0luM3liMnpDMHJFTU81ZndxeFBYQWM?oc=5"
+      },
+      {
+        "published": "2026-12-29T02:19:54+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.061,
+          "lexicon": 0.0
+        },
+        "source": "Moneycontrol.com",
+        "title": "Microsoft, Elevation Capital, DHL-backed delivery platform FarEye files IPO papers for 4.81-crore-share...",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZDNONnRKUHIwaHdrVjFWNUlSVmpTT1pQQjdLTGZnTzFoeVdZZ0J0NlpHSHFiVHAwcjB6VV9RdDNaMXVmQTVQc0NxRVN4Tlk4ZkJOXzVQSTFnbnQ4ZDJRcmhLUDZ4M2NyMUVheHNoRXk4aHJ0NzNrVUVZdFEwRWxxS2tRdnhCMEcxU1loMUZqTTBtZ0ZOaXN5eG1GU0JtM0h5U0RVcUtfLUtrQmsta3hfQ01pMjdUbF9QMzVBSlRpWGdqQ0JzNEpqb1hSU24zN252a19uZERadi1fNkZ4Y1NrdXp0a3p2Z1kyLXZWeTloc25ZOS0zeDFMZF9R0gH_AUFVX3lxTFBaWVBNVUNrdHVSMGhOMUwzNTVxNnVUcEx2eDU3Sk9jY05CTC1EUVg1YnFhd2RrMnd5YnA1XzhUYWJ2cEdaWlBuVGZWX09MVGwyakZHaW4xY0g4TVo5TW1MMnotYmRucW1DSnU4b3ljUmlzcFBTbFBCNURCeTZ1a25jaVM5eGJDN3dwTFBVcVVwMkFHbWlJSzl5VTB5MnotTTEtdHlxVm9RVEM3VFRuZ0EzNkJYVG8tTVE1QkVFSllnLVJhWjlCWm9DZ3diVHdpNG44QnRGRHlXX2lDaWRvNi1lUDNhOUx6NGI0b25Oay01cThZaTdvWEVXRHdwMGNabw?oc=5"
+      },
       {
         "published": "2026-12-29T01:28:08+00:00",
         "reasons": {},
@@ -697,50 +741,6 @@
         "source": "FourWeekMBA",
         "title": "Microsoft Stock (MSFT): $40 a Share Is OpenAI, on Paper",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IRVBLQVNfWUJTS1RDUXdkdU1yQ2FubkxrT0pDSjJkNnowVG9ySXdlM2VYQlJHdEd6MGdVaGhObVQtV09yVUduYlhicmcxZDhPaVlKdjFOekVNZlgwbFRXcXdPTE1ZVHJZXy1ubXk3dk5IdFMzdE9B?oc=5"
-      },
-      {
-        "published": "2026-12-29T01:03:00+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.4314,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
-        "url": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T22:08:26+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.0573,
-          "lexicon": 0.0
-        },
-        "source": "Barchart.com",
-        "title": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTjRBMGdRc0tiWXZMdmdkd2hIN3dBQmM5Y1hqZEs1ZFkzRUZuVWYxcVlxYk15MTB3U1J5VUgydDd2RWVTLUJYNnFCUGxFdGZ5dEpxLW1hbG1hX3ZsZGI3TWtmUzQtejd2QTlDT0c1Z3drVkdQaWZVdEhKdmRGTE5jWkFBREtHOXR4dTM4YjNQWVo1Qm1jY0xrcDdvX0xWZVhDR3YyRHd4SklsYlZsVzQ2VFlZWDVkVVdYUUZxb2R3djZwRUp1UjFERkt6YXlPeVhMR0w1UFVONEFKREVuYkJMQ1dSUTVaTXNhcU9HRkVn?oc=5"
-      },
-      {
-        "published": "2026-12-28T20:04:31+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.9321,
-          "lexicon": -0.2449
-        },
-        "source": "Benzinga",
-        "title": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What's Going On? - Microsoft (NASDAQ:MSFT)",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdDF2Rk81dFc2TGdlTS1CQmJ5Yk1fb1I4YUlyVkpTVlNpZmstQV9TSG90YWlVeHNpeTg4MXdTZUhmTE1Oa0dDd3ByczRnVC12MkY5aVdjbHVSNmRCUDBHWVI1ODlPakRUNHRjZkhpQTNDN0dXR21iWXB2ejJDdFZwRlNFaERtQjlNNkJLX19FT3RQcVYxd0JtVFFmdlhESHBsTUd0STV4NkFXMUZ0QlZLSWxsQ3FROF9WRHBnYkMtRUNHTjZO?oc=5"
-      },
-      {
-        "published": "2026-12-28T19:39:10+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.1485,
-          "lexicon": -0.4621
-        },
-        "source": "Blockonomi",
-        "title": "Microsoft (MSFT) Stock: Nadella Warns AI Industry Must Deliver Real Results",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTNmU3Q4cGo4MEhQaUlJVzNlVncyQ1NpWDVadzdGYTVLblJLaW9GYno5cEZIS1cwSllsWG9MVFVBbFMza25zTlNYTV9HQXNjWkVWZzNYY2t3N3RiTXpKb3FnbFJ0ZGYxZzdUMFpKMk5zRHllZ09JMmtsaHF5ZUVyaml4ZjRVZnA1cmtuUk9aV3hJME1YcVZHRjRKQWk?oc=5"
       }
     ],
     "NFLX": [
@@ -802,119 +802,152 @@
     ],
     "NVDA": [
       {
-        "published": "2026-12-29T03:30:00+00:00",
+        "published": "2026-12-29T08:00:02+00:00",
         "reasons": {},
         "scores": {
-          "finbert": -0.7968,
+          "finbert": 0.7709,
           "lexicon": 0.0
         },
         "source": "The Motley Fool",
-        "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFFFaExUSzBtQXg2WHVJeHgxY0lYNkd3N2hnNWVFRzVQcW5admpFSE5qYXVJT1M3enRmeUs3Z0UwRDJ1QmtJV3lEZVNhcDloZ1RkUWE3a1NXTmtXZDhmcGtkZzYwaGloRDhtZF9rbldERVNmc21qODJFd0pqQ2REUFFybTlzbzIwcVRTQ0hfTTJFWGlMcXRueGU4MlVzbEhaTXQzYXN3ZWR1ZmZMcnd2YjExTHgxSGJNNVdfRFBCNWlMR3N3S0FSSFVFWkc0TFExejNoSUVuWWVSdHZBWDg1TmxvVUhBQQ?oc=5"
+        "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHBmUjAzQWNyZlVfZFZxaXBxUnk1YmhITnlNUDNRLW5RSFFsUEdxS05kWXplVk93WXRxZDExOUtaNlNBTlNWdzROMkh5VjF6NDIwMDh6dHE5NVpVZm1uV0c2TTN5c3V2ZUlwWWhXVnlIUkw1WTViVDUwVmtYX0RJcnhjUTRDcWdRRkszVElNMDFFblBWLWRib1psVGo1SXJ1NVZteHJGOEhNVGZweWJN?oc=5"
       },
       {
-        "published": "2026-12-29T03:03:00+00:00",
+        "published": "2026-12-29T07:43:36+00:00",
         "reasons": {},
         "scores": {
-          "finbert": 0.0029,
+          "finbert": -0.4414,
+          "lexicon": 0.0
+        },
+        "source": "Invezz",
+        "title": "Nvidia stock faces a New Year’s Day test after Trump’s latest China decision",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2JXdENDTkhuXzZlWXZDamE3NTJ1QVFOcXluYklCWWVhdkNISFF1LWJZXzFwZV9HU3R0ZDhMVmJ4TWZCOGxoQlJWZHBGUGNocXhObllTRmNkQnIxLUROaHlDUk5icjVlVTE2a0tibEgwVUFDeHNKQVhKLUFaWE5tcXZWRkxLdlc4dGFSUmx3UGJMZC13X3RaN1doSDdBY3c5cTVfVExtclVrNS0xSXNvQmsyWGktd1E?oc=5"
+      },
+      {
+        "published": "2026-12-29T05:45:10+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.8415,
+          "lexicon": 0.0
+        },
+        "source": "Benzinga",
+        "title": "Michael Burry Says Nvidia Trouble Threatens AI Buildout - NVIDIA (NASDAQ:NVDA)",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON0Jnc1AxZEo1Y214T0xUZHh1dlpUbXlMY3pISEZaUFlCZjZ4THFFbFhHNTZxZGtXMk5OYUgwVEh2RGVrM0ZBZ294UG90ZzV1ZUQ2SjZuVktneUZXak9nLTdTOG82c1I0cDZkOGlOM2NYTzZQMG8zTHpFb24tNnRrNWwtTWFCTlVCSHNIaUdRaFVMeGdPZ09BWDNLZm1FeFBkNU9YT3h4N1JTNnVWaFdjeDBhb3FwSFFlQW94VWdRRjZHaUxwa1E?oc=5"
+      },
+      {
+        "published": "2026-12-29T05:29:16+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.7348,
           "lexicon": 0.0
         },
         "source": "",
-        "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
-        "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss"
+        "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss"
       },
       {
-        "published": "2026-12-29T02:45:39+00:00",
+        "published": "2026-12-29T05:20:02+00:00",
         "reasons": {},
         "scores": {
-          "finbert": -0.9346,
+          "finbert": 0.6221,
           "lexicon": 0.0
         },
         "source": "",
-        "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
-        "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-29T01:20:03+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.0398,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
-        "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-29T00:59:11+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.0041,
-          "lexicon": 0.0
-        },
-        "source": "Britannica",
-        "title": "NVIDIA scandal",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tTE90Z0pMMmJWWGJzcTFwc3JjYlNpQTFfYkN3TTItSmJpMG9PNXhyU19oNUpRckVOS3Z0WUZuYzNTVlhpdERyOTg0R3k1WDNnMnNCN09ON1N4Zk0?oc=5"
+        "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+        "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss"
       }
     ],
     "TSLA": [
       {
-        "published": "2026-12-29T01:50:01+00:00",
+        "published": "2026-12-29T07:18:45+00:00",
         "reasons": {},
         "scores": {
-          "finbert": 0.0046,
+          "finbert": -0.8026,
+          "lexicon": 0.0
+        },
+        "source": "TipRanks",
+        "title": "Judge Closes $40M Musk-Tesla SEC Settlement Fund",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV3I4NFJaSTZhMnpDQ3FiSmJlbGhNT2U3U3MtRllFSTQxbVhpNXVaYm5PazJXSEZjb3BCM3JuR2NHR3hDeDd4NWZKVmVfbk9tSnZFc3loRVF2NjZ4ZTY0SlJkNUpkSzB1T1dNOW80UHViZmRQeUhSWUVLQXFVeGh2OEh3cw?oc=5"
+      },
+      {
+        "published": "2026-12-29T07:14:30+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.1014,
+          "lexicon": 0.0
+        },
+        "source": "cwibc.co.id",
+        "title": "Musk Keeps SpaceX Tesla Merger in Play for 2027",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lZGZoN1JfQnBHWUp0T3JHN2RwVk1ubzVjbE9UcVBLc0w1a0dvQ2pkNzdSWl9rRWVyc3dqVTFYVVk4ZW1SbndvNFkxeGJEdzBCbHVoalh2elI1TmM?oc=5"
+      },
+      {
+        "published": "2026-12-29T05:08:06+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.7673,
           "lexicon": 0.0
         },
         "source": "",
-        "title": "Should You Buy Tesla Stock Before Earnings?",
-        "url": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/?.tsrc=rss"
+        "title": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html?.tsrc=rss"
       },
       {
-        "published": "2026-12-29T01:34:12+00:00",
+        "published": "2026-12-29T04:22:07+00:00",
         "reasons": {},
         "scores": {
-          "finbert": 0.0075,
-          "lexicon": 0.0
-        },
-        "source": "shattered.io",
-        "title": "Judge Closes Musk-Tesla SEC Fund: $41.53M to 3,350",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORm9VLWpfVFFRcWZEdXlJWHZFaTFlRFdlNGYyT0FEaTYtY3F4cnhhSDhYMjl0NkcxUlVpNU5MOU1sWjdmOThHdHRRcHBISm1kRUpCdU9vMWpFUGhuc0ZvUjNpd1FEd1lvMXRnQ1dMYWhKbURWbEY4R2VMWk5BT1Y4eUtwSHRKS2JrY3NWaGNrZ0NveUU?oc=5"
-      },
-      {
-        "published": "2026-12-29T01:07:30+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.3881,
-          "lexicon": 0.0
-        },
-        "source": "Investing.com South Africa",
-        "title": "Oracle, Tesla among market cap stock movers on Monday",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejZrZ0VTcDNmUW9JSGktYmtBd2FwTmxGUmhrSHVUYUgza0JqLVZ1ajdvSl9wSnJtcDBaR3hfQzV3M1IxWFZOVVM4cjNJd3dpdEN2WjAtLUpaZHBsaWJJUmVlMGhzbGx5c2ZYQWxZZUtpODZQLXZfd3pSSXdyaGpSVzJMUURZeHF3WmpNV1RoZXpOWWQ1ekpDU2ctWGlrRWZXZ18yR1J2Y2hLOUJJeXBjU1kzMA?oc=5"
-      },
-      {
-        "published": "2026-12-29T00:23:21+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.6403,
-          "lexicon": 0.0
+          "finbert": 0.0029,
+          "lexicon": -0.2449
         },
         "source": "",
-        "title": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
-        "url": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj?.tsrc=rss"
+        "title": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
+        "url": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-uk-energy-042207432.html?.tsrc=rss"
       },
       {
-        "published": "2026-12-28T23:24:20+00:00",
+        "published": "2026-12-29T03:00:00+00:00",
         "reasons": {},
         "scores": {
-          "finbert": 0.3461,
-          "lexicon": -0.1489
+          "finbert": -0.9569,
+          "lexicon": -0.6351
         },
-        "source": "TIKR.com",
-        "title": "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU2c5QzVKLXJzRkYtU1JsQVdpWURHbXNYYXc0ZnkxRkJ6eWl5aDZyaEc5Y2YzMEJWMG54S0lRMmNzbFZWbEM4bjFqQ1dRX1g0eWtJZmpCUXFkc3JFUFJidEFFT3JoRVdxN3EtdVF0TmgwTHV2RXVodE1KM2w0MU5TOWZWTGJNZWdfX0Q1TXQ0RlBrOHBzQUJvQXpnQm9QZ3RlbHY5cFdjNU5ZMTJ2bEZxSUJNSzJwWVh1OU9FT1Z5d183RlZ4ank0NXBwLWF0S18z?oc=5"
+        "source": "Gotrade",
+        "title": "Tesla Stock (TSLA) Falls 2.0% as EV Stocks Slide (Dec 28)",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zQkUxNFpiTzNtRVdqUG9NS0NpTkNtMUFOSkVLa1VrS0dweGhUakdOUWE1cGdCd0EwRW5vSXZZV28wMHdrQm1oLXMwM2dRdTI1Y0Y2aGlYX2Q2cTkycUhvcnJ3NFJrY0xLSGY4SXA2V2FoRDVvaktSUVU3S3RKakk?oc=5"
       }
     ],
     "UNH": [
+      {
+        "published": "2026-12-29T08:18:53+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0078,
+          "lexicon": 0.0
+        },
+        "source": "TipRanks",
+        "title": "UnitedHealth Stock Forecast: What Options Traders and Wall Street Expect From UNH Ahead of Q4 Earnings",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmt4SVEtMDd2cVRxNlJvRU5wd2xNUGd4SWJGeS1FREZqYXhyUjlJQnZ5MjlWVk9IdFZxWUJONGhVU1VJR0pJY3VENnBPNEctYVZlLWZYT1RVTEtRRGxacEl6eVVUNnVJZldJY3VfdHVXSHQ4a3EwRVBsaktJMC16TUZpU1J5ZTFfdU5wV2h1bjBXMlpaZ21JVUtHZXJtTm5xWXVBY3JDX2VzUE53b3N1QWw5dHNKeU4wV3R2RW9HX1F3Mm5rMk1UdktBNA?oc=5"
+      },
+      {
+        "published": "2026-12-29T07:35:03+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.9248,
+          "lexicon": 0.0
+        },
+        "source": "AD HOC NEWS",
+        "title": "UnitedHealth Group stock at EUR 332.50, up 0.57%",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVlvTjhTOU1ENktZdHR1Sl9JNUJ1dVBjaHJVY0NZN1ppQnY5RkFIelB4WEYyaWZKandFcnVpOWZYNThtMEpRVlc0aXB2V2ZkdTNTTC02dmNLa3R0cVVjUW9JWTRNeTFtZ01TQURwWUZqZk9kakRlTW53NGpKOVJhUXhZaEhmVVJWWXl6NkItWU1hVzVGRDU0bk1pV0VrcWQ5Xzh2X2pwVWpBTEotMHlESGt3?oc=5"
+      },
+      {
+        "published": "2026-12-29T05:13:41+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0203,
+          "lexicon": 0.0
+        },
+        "source": "Pluang",
+        "title": "UnitedHealth makes an unsolicited $28-a-share o...",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWXRVbzY2eFpNWHplYkpOY3ZQWlJMaExySzFkMUZPWHR5ZlpnT3BQdElIYU5wNEtvb2hyVUtCa0lvNXB4cHNJSVlHMGgteXhGLWhDWVJoNjlJM25qSUUtWW11dzliTGJSYWNWUnppdjVkcXhtWnFGaEczUzNDd3FEVmJlUExlWWp4MmhSbDcwZw?oc=5"
+      },
       {
         "published": "2026-12-29T01:00:29+00:00",
         "reasons": {},
@@ -927,51 +960,29 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXRMRFE4VUJ6MzhHTGpiYlYzWnV3SWNtYzhwTzlxeFJ3Ynd4M1RnUXpJOHZnb3Y5Z05XTk94MGNab25keDN2dmk2UGY4YUdxMzdKR3hYTlJia3NDeUs4MHgzN2JzNFMtelRRbVZUam41TFUzd3U5eUgzUFlDZ09pR1lSNC1TQnVYOUZQS2tGTDBJcEE?oc=5"
       },
       {
-        "published": "2026-12-28T23:29:17+00:00",
+        "published": "2026-12-29T00:08:29+00:00",
         "reasons": {},
         "scores": {
-          "finbert": 0.1101,
-          "lexicon": 0.6351
-        },
-        "source": "Seeking Alpha",
-        "title": "UnitedHealth And Surgery Partners: The Surgery That May Heal UnitedHealth (Upgrade) (UNH)",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXZvOUYydzJKTlJCbzVtbHprRVJEejdiM09SRVN6aUFwQkZWWl8xRDRsRTA3Uk5DMXM3VTcyZjZpUzZMU19pcEdkYTBYeHkwZkVwSFRuRHZnVVZxZTQwUzNQcG9TVmd6WUh5RXkxS18zdVdrY2pzWVZrZW03Ykh6SDdlcm9LaVRGMW5qYi1nU1hnc2hwWHNudlhiVVhYa3hmZzdiTWh2SERBb2xGQnBLaHlQWER1VXZLYkhfR3hB?oc=5"
-      },
-      {
-        "published": "2026-12-28T21:07:40+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.9173,
+          "finbert": -0.075,
           "lexicon": 0.0
         },
-        "source": "",
-        "title": "UnitedHealth (UNH) Stock May Look Reasonable After Higher Bid News",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-stock-may-look-210740027.html?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T20:28:57+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.9357,
-          "lexicon": 0.0
-        },
-        "source": "",
-        "title": "Surgery Partners Says UnitedHealth Proposal Could Lead to Superior Offer to HealthSpan Deal",
-        "url": "https://finance.yahoo.com/healthcare/articles/surgery-partners-says-unitedhealth-proposal-202857522.html?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T20:11:53+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.0964,
-          "lexicon": 0.0
-        },
-        "source": "Simply Wall St",
-        "title": "UnitedHealth Group (UNH), Why Is It Back In The Spotlight?",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaHBnUDJFSUdwSUpoZXdsRFgwNTdHYXpDSTBoMmwydXFMY1EzZndGcUxYWDFrWTRGenBNSmZOZk5PU1JxNU13SFVXamtWZDFIdUNhSWY1bXYzZ1FpRnVUV1pCS0NJLVhvaWtraW9xMEdhM2VadHRERkI5OW45bG5pazFYbTR6QjlXOHN2cHdPYkE2TnVXVG0wbFg2S3BDaTFFRkY0bF8yUkM4dkFOa0dtRTh6eEdzX21WdjN4cVFqSTc1d0VHTjFkZTNpVW7SAdIBQVVfeXFMTlFEdEoteFpXSVY3WnNSeHFYSXU4ZS05a0dFR3dnZXJjeHNtenBta3Z6OEx5Tm1xR3ZVVi14RUZZNzg5U1RWNFYwUjNuNGpjd1R1cmk1OTYzaUoxTV9uQjNadG5oMGdsNUZoSGNlZEZZMGdha29XaW9VektSNEhURWhrMlFsOUQtNk1TM09FZ1h2dXJ4aFZObnJhQzNycGUxWjNiMndabGhSVkFPakxjcW84ZkFFdWdiS2J4akVnWXJkSkgtdm1SVmRGZjlnQzdoNzZR?oc=5"
+        "source": "StockTitan",
+        "title": "UnitedHealth Group Director Garcia Gets Quarterly Stock Grant",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDc4TXlsaWxKX2FJNjJoaUN5T2FJam03VlFJLVhuMGxsVUdkVHlzczZnNWdiTFk0WlV3QVNSQl9aaWhoT0xGZkpIYkoxdWdpRkdiRldIMnB1cWZ2MzdxV2h1aVBQdTA2RXVhRHBlTnR1YVRyRGl6eDFTdk9rQ0QydUpnazhEYkJreXJnVEljazh3Z2cydlVXendZbUFyVUZWQm5PbEIzbEVJQ3FUQlc5Y28yUlczUQ?oc=5"
       }
     ],
     "V": [
+      {
+        "published": "2026-12-29T07:18:25+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": -0.1045,
+          "lexicon": 0.0
+        },
+        "source": "Business Standard",
+        "title": "South Korea eases visa rules for Indians with HDFC, ICICI, SBI credit cards",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeDlaU3JVMGtuMVZLYW9YM3AwTWdsbmd2aHdHX1VRMkRMSWQxTGRTU2xhaDVBd0JadEV0Z3A1Q0VuMnUwMnV1RmRxNTVnSkpPeGtiZTMyZ1lCRm1heF9hUHFBRndvUkxORDRfWFFvQnIyN2Q2MXJxYjFTc3hEX0FEd0VBSmx2TldNSE9jQUM3WUZ5SGM0U3dFWnZnYUlPSnVjVkJ3MVZocmpyY3VkSGREUjY4RlBtUS1acjJxdlMtTFhDQ1hXMVI1TEtBQzFYR3hBREVtQTln0gHbAUFVX3lxTE1tWVVaTmZrZUVkdDlnc3NlLTBPMWpsaVF3UDdJMS1seWFQenlDSHY1NFdEUkhHbkQ3VEVjbFBPX2xOZnNDMHB5elU0WWF5YkZsWjR6UHNsb1d4UE9yUzZEWUNIalhNVTNjdnBiTldfY2lGbHJVMWJlNlNubE5sWW9RVzVDVVZKbXdEYThjc3pUZHF6R0JyRG9vUk96THhrc2hCcWltbE1MN2ZkcnczZW5odVpoLUFsWVY0N3dnZEVPLVg4MzBCMGZDaGZNeWZHWlRHQUxsaS1YQVBIUQ?oc=5"
+      },
       {
         "published": "2026-12-29T00:51:24+00:00",
         "reasons": {},
@@ -1015,20 +1026,20 @@
         "source": "",
         "title": "Visa (V) Targets Telehealth Payments With A New Risk And Authentication Suite",
         "url": "https://finance.yahoo.com/healthcare/articles/visa-v-targets-telehealth-payments-180543969.html?.tsrc=rss"
-      },
-      {
-        "published": "2026-12-28T17:24:11+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.1605,
-          "lexicon": 0.3799
-        },
-        "source": "TIKR.com",
-        "title": "Visa Just Hit a Record High After a 24.5% Run Since September: Take Profits, or Buy More?",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcy1vSnUwSlJoSTJra0NMa0JmbmdpMWhmRzY0SHQtLVFVeFljYmRNclpyS3cwSDhaeHY3ZnR4M3hsU2syWFV0eVNyME9uZ2xrMXQ3aVVlR0pzNi02NGloc180WE0yN3V6NDFjaXhPOVNFNmRRaDM1RnhMUnN3Q2xnN3FqdTlzcGdTa1ppZzVDVVZKajZ3aXlsZjFMVWhIU2p5X2t0S2hRSDQyTkEwY2JFVg?oc=5"
       }
     ],
     "WMT": [
+      {
+        "published": "2026-12-29T04:24:32+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.1357,
+          "lexicon": 0.5005
+        },
+        "source": "Simply Wall St",
+        "title": "Will Digital Profit Gains Change Walmart (WMT) Stock Narrative",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3BNb084UWRRcWVjSDQxUTh0WTZQUnB5M3BzNjdXZ1N3QnNQb085WnhVRmVuTlBhMUhaZXJCajVoZzVkTzA2LVowRjc2UGJGbzctUUZvUkRhaWliNWtWM3ZURk1zOVBocDBHRnZ0WnJBTjZGaXhxOGVSQ19PMnBZbkpPMkZmTEFsak5TMTJrVGE1S0FwNk94VVJ5bk9Mb0JHRXZiOTdTWGdhTGt2VXpwWlYxMC13MjRweUtsM1kta25hWC1MU1ZqWDktNUtqSFFQ0gHWAUFVX3lxTE4tVXcyTXVpTWprZXBzWWxaS1NaLXNuLXZSMUF1TWwtSkR5SS1oanJoZ3JyS3hGSG55UkRuNXBoaURDWHhST25Zd2N3a194M09qc2FBVVA0Zi1pMHA3bHd4Q0hNSFFmMkFsNkNySW5mNW82ejB5Y0w0dkpVNWVMdWh5QnM2Ul9yWEZWQ3RteWtnb1l5MFFyUWVldFhJSlFQQUt6OUpfRS1SY1ZuV1BGdVpzcFd2SHRQSldtVVlzWEpFYWVPYnhPa1U3RUc3M3NnaE96TkFXYVE?oc=5"
+      },
       {
         "published": "2026-12-29T00:51:25+00:00",
         "reasons": {},
@@ -1072,20 +1083,20 @@
         "source": "TIKR.com",
         "title": "Walmart Is Up 10.6% in 2026 While Target Soared 57.1%. Its Cash Flow Is the Catch",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzlkd3lSNnJGSDAzNlVuYVIzTDU2ME5hQVB1dkVFcjBJeUNzbDUzaWd2RXRkUVlRY2dTcHN2dVEwN3ZuQmY1aDBjQS1sXzZfRHBNSUl2Q0ZKWV96Ujg1aGVNRF9QM2RNSDY3WUUwZ3ZhOGRiWElPR1hZZHRZUTU1azA4NkpCWVp3NjA4X0ZOODZKNm4wMjVqQkZ4NmxhTlJhZWdLakFlYw?oc=5"
-      },
-      {
-        "published": "2026-12-28T18:10:59+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": -0.4272,
-          "lexicon": 0.0
-        },
-        "source": "InvestorPlace",
-        "title": "Walmart Upgraded, Ross Stores Downgraded: Updated Rankings on Top Blue-Chip Stocks",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMDAzcEEzdjlaSHFGYW9JYlRQN3o0eDIxTnh1b1NDVjNvenpCZ2ZRZU92VEs3cm9TdE1IV3FzQWJWYUVtbHp5dTdzUnVPS3g3TmlBcC1ZXzZ6STdGMjRTOEF2bjJ1aUZHYjZrOXJ1TU1iYlpRdHdEbGNUeEFYd2kyeTdXb0dZZGxrU1o4?oc=5"
       }
     ],
     "XOM": [
+      {
+        "published": "2026-12-29T02:20:00+00:00",
+        "reasons": {},
+        "scores": {
+          "finbert": 0.0442,
+          "lexicon": 0.0
+        },
+        "source": "Borsatek",
+        "title": "Exxon Mobil rekor kâra yaklaşmaya hazırlanıyor",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QaWtTUmhiZHhSZmRZNzh1OFFXamZMUDQzdU1fblZrTkdDTWhoalJaOWpnX3BBYk9kNjdMQnU0OFhpdnBGZWZSLUoyd0xMODh0UzZRY0VpZUNaN0w3RmxQSE5zRnZFTlZhcE1iVw?oc=5"
+      },
       {
         "published": "2026-12-29T00:51:25+00:00",
         "reasons": {},
@@ -1129,17 +1140,6 @@
         "source": "bsinews.id",
         "title": "ExxonMobil Targets Production Growth as Oil Prices Decline",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QalVSc2p3TXVRSll5V01VUm01cjFvTE5HNnBoS0lUcGlXcUdnMm9FQUpiYnF2V2ZLaXd2LUFrZUVTc19ueFEteXdvcENqS215c21xVjluemUzX0ZhRzFjb1Z1M29zazZISFA4aUxB?oc=5"
-      },
-      {
-        "published": "2026-12-28T15:21:37+00:00",
-        "reasons": {},
-        "scores": {
-          "finbert": 0.8786,
-          "lexicon": 0.2449
-        },
-        "source": "Demokratis.co.id",
-        "title": "ExxonMobil Targets Production Growth as Oil Prices Ease in 2027",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxZDUxS2trdlhGb1JxTnRuY3BNc2dKcjJuZENscWxpZFc5TTVGRlRMSUtpeDRoQ3lpV195dklUYTNkM1B6YnEtWV96T2JhS3NUOXRYRWFqV281ZDZla1BvS2FDaGdjNjNQaVZWV05Jand3aXRiUmc?oc=5"
       }
     ]
   },
@@ -1177,26 +1177,26 @@
     },
     "finbert": {
       "scores": {
-        "AAPL": 0.0196,
-        "AMD": -0.0222,
-        "AMZN": -0.038,
-        "AVGO": 0.1292,
-        "BA": -0.223,
-        "COST": 0.094,
-        "DIS": -0.1058,
-        "GOOGL": -0.0707,
-        "INTC": -0.2788,
-        "JPM": 0.0453,
-        "LLY": 0.1496,
-        "META": 0.0307,
-        "MSFT": -0.0316,
-        "NFLX": -0.1821,
-        "NVDA": -0.1492,
-        "TSLA": -0.105,
-        "UNH": 0.3406,
-        "V": 0.1027,
-        "WMT": -0.0767,
-        "XOM": 0.4348
+        "AAPL": 0.0285,
+        "AMD": -0.0093,
+        "AMZN": -0.0344,
+        "AVGO": 0.1652,
+        "BA": -0.2161,
+        "COST": 0.0557,
+        "DIS": -0.155,
+        "GOOGL": -0.0469,
+        "INTC": -0.2533,
+        "JPM": 0.0883,
+        "LLY": 0.0948,
+        "META": -0.0286,
+        "MSFT": 0.0413,
+        "NFLX": -0.1783,
+        "NVDA": -0.0867,
+        "TSLA": -0.1783,
+        "UNH": 0.3337,
+        "V": 0.0672,
+        "WMT": -0.0856,
+        "XOM": 0.3646
       },
       "targets": {
         "AVGO": 0.2,
@@ -1208,26 +1208,26 @@
     },
     "hybrid": {
       "scores": {
-        "AAPL": 0.0034,
-        "AMD": -0.0167,
-        "AMZN": 0.1207,
-        "AVGO": 0.2548,
-        "BA": -0.1754,
-        "COST": 0.0975,
-        "DIS": 0.3017,
-        "GOOGL": -0.033,
-        "INTC": -0.1564,
-        "JPM": -0.1009,
-        "LLY": 0.0864,
-        "META": 0.1416,
-        "MSFT": -0.133,
-        "NFLX": -0.0269,
-        "NVDA": -0.1117,
-        "TSLA": -0.0193,
-        "UNH": 0.0069,
-        "V": 0.2767,
-        "WMT": 0.0725,
-        "XOM": 0.0399
+        "AAPL": -0.0002,
+        "AMD": -0.0059,
+        "AMZN": 0.1137,
+        "AVGO": 0.2581,
+        "BA": -0.1664,
+        "COST": 0.0967,
+        "DIS": 0.2952,
+        "GOOGL": -0.0325,
+        "INTC": -0.1507,
+        "JPM": -0.0988,
+        "LLY": 0.0975,
+        "META": 0.1096,
+        "MSFT": -0.1298,
+        "NFLX": -0.0265,
+        "NVDA": -0.1175,
+        "TSLA": -0.0236,
+        "UNH": 0.0049,
+        "V": 0.2692,
+        "WMT": 0.0885,
+        "XOM": 0.0401
       },
       "targets": {
         "AVGO": 0.2,
@@ -1270,26 +1270,26 @@
     },
     "news": {
       "scores": {
-        "AAPL": 0.0543,
-        "AMD": -0.0383,
-        "AMZN": -0.0181,
-        "AVGO": 0.09,
-        "BA": -0.0883,
-        "COST": 0.0217,
-        "DIS": -0.0062,
-        "GOOGL": -0.018,
-        "INTC": -0.0943,
-        "JPM": 0.0128,
-        "LLY": 0.0164,
-        "META": 0.0167,
-        "MSFT": -0.0219,
-        "NFLX": -0.1038,
-        "NVDA": -0.0052,
-        "TSLA": -0.0493,
-        "UNH": 0.0196,
-        "V": 0.0548,
-        "WMT": -0.0013,
-        "XOM": 0.0685
+        "AAPL": 0.0482,
+        "AMD": -0.0202,
+        "AMZN": -0.0297,
+        "AVGO": 0.0954,
+        "BA": -0.0733,
+        "COST": 0.0204,
+        "DIS": -0.017,
+        "GOOGL": -0.0171,
+        "INTC": -0.0848,
+        "JPM": 0.0163,
+        "LLY": 0.0348,
+        "META": -0.0367,
+        "MSFT": -0.0166,
+        "NFLX": -0.1032,
+        "NVDA": -0.0149,
+        "TSLA": -0.0564,
+        "UNH": 0.0163,
+        "V": 0.0424,
+        "WMT": 0.0253,
+        "XOM": 0.0689
       },
       "targets": {
         "V": 0.2,
